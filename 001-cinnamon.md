@@ -1808,6 +1808,7 @@
 - [ ] [<code>nemo-ui-utilities.c: Fix double free in nemo_make_action_uuid_for_path() (#3905)</code>](https://github.com/linuxmint/nemo/commit/365c80e5d73b444c1d6b0977af2f04bad2acc026)
 - [ ] [<code>action-layout-editor: Fix actions-tree.md to match the current format (#3912)</code>](https://github.com/linuxmint/nemo/commit/f722aacc8e852e74495280e6d4b88f3beb79328a)
 - [ ] [<code>nemo-action.c: Fix action visibility on the desktop view</code>](https://github.com/linuxmint/nemo/commit/04f92dea5a7fb358e555aed4a05508efd89e68af)
+- [ ] [<code>actions: Fix a crash after closing a window or places sidebar</code>](https://github.com/linuxmint/nemo/commit/25cc317061d708171d79a0ae5b5b39e95562829d)
   - <sub>Tags: <code>master.mint27</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.6.0 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.6.0...HEAD)
