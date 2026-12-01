@@ -865,8 +865,10 @@
 - [ ] [<code>automountManager.js: Don't play sounds on drive connect/disconnect</code>](https://github.com/linuxmint/cinnamon/commit/484cc6a136b051d71b06791e4bb3dd04c1518241)
 - [ ] [<code>panel.js: Allocate zones inside the panel's content box</code>](https://github.com/linuxmint/cinnamon/commit/d12a43fc88237c74c90d40bee0026bd4034af3a4)
 - [ ] [<code>cinnamon-settings.py: Update icon names for mintsysadm.</code>](https://github.com/linuxmint/cinnamon/commit/f6a4c04bf5e45efab84fd5e41eef8a5b2dacb6c3)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>l10n: Update POT</code>](https://github.com/linuxmint/cinnamon/commit/7d7c3b20605e954b6cd832694e186d830a15a803)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.6.0 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.6.0...HEAD)
 
