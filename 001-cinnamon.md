@@ -1256,6 +1256,8 @@
 
 #### [mint-l-icons](https://github.com/linuxmint/mint-l-icons): [9d3ea71d980fc9744c85c5e5b2dcb10bedbe0fc3 → HEAD](https://github.com/linuxmint/mint-l-icons/compare/9d3ea71d980fc9744c85c5e5b2dcb10bedbe0fc3...HEAD)
 
+- [ ] [<code>Restore window-*-symbolic icons removed in 13899a91d742</code>](https://github.com/linuxmint/mint-l-icons/commit/03cd10ca0295422e079e3bec58ecf80620a4da9c)
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
 
@@ -2075,12 +2077,8 @@
 #### [pix](https://github.com/linuxmint/pix): [3.4.14 → HEAD](https://github.com/linuxmint/pix/compare/3.4.14...HEAD)
 
 
-#### [python313Packages.python-xapp](https://github.com/linuxmint/python3-xapp): [3.0.5 → HEAD](https://github.com/linuxmint/python3-xapp/compare/3.0.5...HEAD)
+#### [python313Packages.python-xapp](https://github.com/linuxmint/python3-xapp): [3.0.6 → HEAD](https://github.com/linuxmint/python3-xapp/compare/3.0.6...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/python3-xapp/commit/6866a0ee3f260ec6ec5fdcf7f2f7f1208f74fa7d)
-- [ ] [<code>3.0.6</code>](https://github.com/linuxmint/python3-xapp/commit/d40865c8729f0d0459d6deac4df5e219a2e9a042)
-  - <sub>Tags: <code>3.0.6</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [warpinator](https://github.com/linuxmint/warpinator): [2.0.8 → HEAD](https://github.com/linuxmint/warpinator/compare/2.0.8...HEAD)
 
