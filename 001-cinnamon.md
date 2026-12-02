@@ -48,8 +48,11 @@
 - [ ] [<code>cinnamon-settings.py: Update icon names for mintsysadm.</code>](https://github.com/linuxmint/cinnamon/commit/f6a4c04bf5e45efab84fd5e41eef8a5b2dacb6c3)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>l10n: Update POT</code>](https://github.com/linuxmint/cinnamon/commit/7d7c3b20605e954b6cd832694e186d830a15a803)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>cs_screensaver.py: Update the strftime url</code>](https://github.com/linuxmint/cinnamon/commit/1152531540567df3d3449195f0be64ad4c01a7dd)
+  - <sub>Keywords: <code>usr</code> <code>subprocess</code></sub>
+- [ ] [<code>popupDialog.js: Keep centered dialogs centered when their size changes</code>](https://github.com/linuxmint/cinnamon/commit/ef3485c7e2116df9735a05f9fe15db9dd4e12497)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -72,6 +75,7 @@
 #### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.2...HEAD)
 
 - [ ] [<code>csd-media-keys-manager.c: Fix touchpad toggle when no mouse is present (#484)</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/fdcc00809acc240b72b01556f9e3ac18ab87e8f7)
+- [ ] [<code>power: Re-check lid and idle policy when the battery state changes</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/eaa91c3010bafe44c9cdf9e5e3a83da8b403a908)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.2...HEAD)
