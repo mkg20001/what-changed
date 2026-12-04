@@ -142,6 +142,9 @@
 - [ ] [<code>action-layout-editor: Fix actions-tree.md to match the current format (#3912)</code>](https://github.com/linuxmint/nemo/commit/f722aacc8e852e74495280e6d4b88f3beb79328a)
 - [ ] [<code>nemo-action.c: Fix action visibility on the desktop view</code>](https://github.com/linuxmint/nemo/commit/04f92dea5a7fb358e555aed4a05508efd89e68af)
 - [ ] [<code>actions: Fix a crash after closing a window or places sidebar</code>](https://github.com/linuxmint/nemo/commit/25cc317061d708171d79a0ae5b5b39e95562829d)
+- [ ] [<code>filter: Disable sorting controls while the filter bar is active</code>](https://github.com/linuxmint/nemo/commit/dc9a3c09ec07d5f418fb807309a7cf0d262bce07)
+- [ ] [<code>nemo-icon-canvas-item.c: Highlight the same match that was ranked</code>](https://github.com/linuxmint/nemo/commit/531f9d7d2e409d03c95a2d393f04580808d69111)
+- [ ] [<code>mime-actions: Only add the opened image to recent files</code>](https://github.com/linuxmint/nemo/commit/053f9580f7dc5b3e00583a841d5e351dcb3b1077)
   - <sub>Tags: <code>master.mint27</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
