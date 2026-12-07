@@ -69,10 +69,11 @@
 - [ ] [<code>network applet: don't list each VPN twice after a VPN switch (#14123)</code>](https://github.com/linuxmint/cinnamon/commit/b69eb013f08be718b7a95862d42d6cf1371f4e0d)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>gwl: Don't re-add a window the tracker has dropped</code>](https://github.com/linuxmint/cinnamon/commit/66041debd88a38ea9c2411ebb7966bf8b8abae60)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>network applet: Don't notify twice for one connection event</code>](https://github.com/linuxmint/cinnamon/commit/9b5d0ace6a1a9ef75822abe0fd5b82517d4084d2)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>screensaver/pam-helper: Exit when cancelled before the PAM prompt</code>](https://github.com/linuxmint/cinnamon/commit/c8368fa7ea043b89043a3377b944491d75094175)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -87,6 +88,7 @@
 
 - [ ] [<code>Update bug report template to refer to Cinnamon for 6.8.</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/297881d4c68a92efb31a1eb5d9d1f72503c56726)
 - [ ] [<code>Fix bug report title</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/46945e405a207e2a174a0ef3022031eb7502e5ee)
+- [ ] [<code>pam-helper: exit when cancelled before or during a PAM conversation (#530)</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/b7bf27fd369120e4e054406e944cd0625d0e8a0a)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.0...HEAD)
@@ -169,6 +171,7 @@
 - [ ] [<code>meta-cursor-renderer-native.c: Allocate HW cursor buffers at the DRM</code>](https://github.com/linuxmint/muffin/commit/81826267c853bceef8b8a32ac802e913d45b51df)
 - [ ] [<code>xwayland: Terminate Xwayland on shutdown</code>](https://github.com/linuxmint/muffin/commit/20bb5cd40e0323f3268330150652df402292e693)
 - [ ] [<code>meta-wayland-pointer: Don't silently update the pointer actor on repick</code>](https://github.com/linuxmint/muffin/commit/1a8b8f6df31cf275f52f932adc4113954176442c)
+- [ ] [<code>sound-player: Don't gate sounds on the event-sounds key</code>](https://github.com/linuxmint/muffin/commit/d122caf0df8ad0c1c0b3370dfcdd8f09facaa013)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.5 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.5...HEAD)
