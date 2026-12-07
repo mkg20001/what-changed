@@ -73,7 +73,9 @@
 - [ ] [<code>network applet: Don't notify twice for one connection event</code>](https://github.com/linuxmint/cinnamon/commit/9b5d0ace6a1a9ef75822abe0fd5b82517d4084d2)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>screensaver/pam-helper: Exit when cancelled before the PAM prompt</code>](https://github.com/linuxmint/cinnamon/commit/c8368fa7ea043b89043a3377b944491d75094175)
+- [ ] [<code>cinnamon-looking-glass: Don't lose the startup id when launched again</code>](https://github.com/linuxmint/cinnamon/commit/5b96c9d95b64eedb9170cdfa78a8529044f4ab1e)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -126,6 +128,7 @@
 
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
 
+- [ ] [<code>Gtk3: Add theme_unfocused_selected_bg|fg_color</code>](https://github.com/linuxmint/mint-l-theme/commit/50756cfe2b1551cfe42b224f9dcf48a4a383c14b)
 
 #### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.6 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.6...HEAD)
 
@@ -134,7 +137,9 @@
   - <sub>Tags: <code>2.4.7</code></sub>
 - [ ] [<code>dialogs: Fix bottom corners</code>](https://github.com/linuxmint/mint-themes/commit/81464528476962ef963acf83c46f6d1741930897)
 - [ ] [<code>2.4.8</code>](https://github.com/linuxmint/mint-themes/commit/168c6f99aa9eaa0f7cfeca3d20bb2a1c4ec53c04)
-  - <sub>Tags: <code>2.4.8</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>2.4.8</code></sub>
+- [ ] [<code>Mint-Y/gtk3: Add theme_unfocused_selected_bg|fg_color</code>](https://github.com/linuxmint/mint-themes/commit/a8163614b532b54e196f5b78bc5ca14badcf62ef)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.1 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.1...HEAD)
 
