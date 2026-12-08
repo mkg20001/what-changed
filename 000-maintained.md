@@ -2416,6 +2416,7 @@
 - [ ] [<code>unittest: fix checks that could pass incorrectly (#25266)</code>](https://github.com/netdata/netdata.git/commit/95c15122544dfa15bfcb663b4cb8c674b9ee8626)
 - [ ] [<code>feat(health): alert on Azure file share quota usage (#25299)</code>](https://github.com/netdata/netdata.git/commit/0adcce63350bcc99802642688203ab4f5567d7b3)
 - [ ] [<code>Regenerate integrations docs (#25300)</code>](https://github.com/netdata/netdata.git/commit/9ad91ac71cabf37f8204221d22f21f4c5c669829)
+- [ ] [<code>[ci skip] Update changelog and version for nightly build: v2.13.0-384-nightly.</code>](https://github.com/netdata/netdata.git/commit/561a35222e24ca6822b7f2e7fff10832964a83bb)
 
 #### [netplan](https://github.com/canonical/netplan): [1.2.2 → HEAD](https://github.com/canonical/netplan/compare/1.2.2...HEAD)
 
@@ -2437,6 +2438,7 @@
 - [ ] [<code>sriov: disable autoprobe before setting sriov_numvfs (#622)</code>](https://github.com/canonical/netplan/commit/4b8cf834897029ab27483d10dc8d866efbea2bf3)
   - <sub>Keywords: <code>subprocess</code></sub>
 - [ ] [<code>docs: add Netplan release instructions to README (#624)</code>](https://github.com/canonical/netplan/commit/241306a711258aaa8667bbc011db9662f605e491)
+  - <sub>Tags: <code>1.2.3</code></sub>
 
 #### [nexa](https://github.com/qualcomm/GenieX): [refs/tags/v0.2.73 → HEAD](https://github.com/qualcomm/GenieX/compare/refs/tags/v0.2.73...HEAD)
 
@@ -5388,7 +5390,10 @@
 - [ ] [<code>fix(sdk): map 128 MiB compute chunks on IQ9 NPU</code>](https://github.com/qualcomm/GenieX/commit/9edbeaa9813407df28e5e6c74459b73b8dba4190)
 - [ ] [<code>fix(sdk): keep pipeline parallelism off on HTP</code>](https://github.com/qualcomm/GenieX/commit/230730fb024f079dd224ab2302de92bc9d769d42)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
+- [ ] [<code>feat(sdk): default llama.cpp Hexagon matmul to W8A8 INT HMX</code>](https://github.com/qualcomm/GenieX/commit/f5273a14c0afebc839fcdfe1b6cde02c50b76641)
 - [ ] [<code>style(sdk): reflow select_iq9_npu_devices comment for clang-format</code>](https://github.com/qualcomm/GenieX/commit/e227b36d5c43c2efcf6ba610c196e027d0096517)
+- [ ] [<code>feat(sdk): pin llama.cpp Hexagon FWHT default to off</code>](https://github.com/qualcomm/GenieX/commit/5da53cf83623a9abe2c9e3a55202614c45cf4376)
+- [ ] [<code>style(python): wrap set_llama_cpp_hexagon_config docstring</code>](https://github.com/qualcomm/GenieX/commit/40756a0702809f34dd679b7b87cb6cf5dfe018ab)
 - [ ] [<code>chore(sdk): bump llama.cpp to 74e7f4465</code>](https://github.com/qualcomm/GenieX/commit/57ee030d1a5c9a3406aa9e18eced1b2c957fb827)
   - <sub>Tags: <code>v0.12.2-alpha.1</code></sub>
 - [ ] [<code>chore(sdk): bump llama.cpp to 56354d960</code>](https://github.com/qualcomm/GenieX/commit/258a4716e67cda2294745b02816024ede52497a5)
@@ -5397,6 +5402,9 @@
 - [ ] [<code>fix(server): parse Qwen3-Coder tool calls without the opening tool_call tag</code>](https://github.com/qualcomm/GenieX/commit/d38192d3c8d879a37e537f4d8f24ac995a3bb524)
 - [ ] [<code>feat(sdk): accept prompt_utf8 in geniex_llm_forward_logits</code>](https://github.com/qualcomm/GenieX/commit/0d356d1b9c0dd0ff525be9a5a512464f3f65297c)
 - [ ] [<code>feat(sdk): tokenize prompt_utf8 forward_logits input in the qairt plugin</code>](https://github.com/qualcomm/GenieX/commit/43fc850f615276eb5048c684d0484962373dafd9)
+- [ ] [<code>Merge pull request #1712 from qualcomm/fix/npu-ubatch-ladder</code>](https://github.com/qualcomm/GenieX/commit/c40b688458a7ffb37a814b49208edd714008a159)
+  - <sub>Tags: <code>v0.13.0-rc.1</code></sub>
+  - <sub>Files: <code>CMakeLists.txt</code></sub>
 > Dropped odoo17 - no appropriate URL found OrderedDict({'attr_path': 'odoo17', 'home_url': 'https://www.odoo.com/', 'src_url': 'https://nightly.odoo.com/17.0/nightly/src/odoo_17.0.20250506.zip', 'urls': ['https://nightly.odoo.com/17.0/nightly/src/odoo_17.0.20250506.zip'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
 
 > Dropped odoo18 - no appropriate URL found OrderedDict({'attr_path': 'odoo18', 'home_url': 'https://www.odoo.com/', 'src_url': 'https://nightly.odoo.com/18.0/nightly/src/odoo_18.0.20260420.tar.gz', 'urls': ['https://nightly.odoo.com/18.0/nightly/src/odoo_18.0.20260420.tar.gz'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
@@ -47591,6 +47599,194 @@
   - <sub>Keywords: <code>exec</code></sub>
 - [ ] [<code>fix: keep ClawRouter siblings usable after a model policy denial (#215142)</code>](https://github.com/openclaw/openclaw/commit/e58ffe93dc1f5673b057c091049df87ec6a5d6a4)
 - [ ] [<code>improve(codex): reduce allocations when retaining request context (#215237)</code>](https://github.com/openclaw/openclaw/commit/2223a4ac3ff8e28cd7743edb9f425fbf89a57055)
+- [ ] [<code>fix(ci): retain native stacks for Telegram worker compiler crashes (#215044)</code>](https://github.com/openclaw/openclaw/commit/7928e6743b14e8f0e61465353269a679c7bdc0f9)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>improve: let agents search the web without a discovery call</code>](https://github.com/openclaw/openclaw/commit/0ffa02826db792d87e0f58593414595725bd36a6)
+- [ ] [<code>fix: list ElevenLabs voices in large workspaces (#215124)</code>](https://github.com/openclaw/openclaw/commit/fce105c5c1476a4d5c899018571e2304cc6b5c01)
+- [ ] [<code>docs: correct the PR count in the 2026.12.4 patch release notes (#215239)</code>](https://github.com/openclaw/openclaw/commit/8f66dc819052a5b87267df716697e88d9a615117)
+- [ ] [<code>perf(agents): let the attempt catalog reuse the hook wrappers tools already bound (#215259)</code>](https://github.com/openclaw/openclaw/commit/e9d43bd48f95b1e073df7fed94baa7857129c482)
+- [ ] [<code>perf(doctor): stop copying whole plugin dependency trees for Doctor contracts (#215126)</code>](https://github.com/openclaw/openclaw/commit/dcffb423fc1b72d524d19ef1a0c50eea476984b2)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>fix: keep fractions intact when copying chat with the keyboard (#215166)</code>](https://github.com/openclaw/openclaw/commit/91995286176577d17220561448905327b87b5693)
+- [ ] [<code>fix: preserve saved vLLM and SGLang limits when rerunning setup (#212814)</code>](https://github.com/openclaw/openclaw/commit/99bcad06516b1579e1fdd640389b8e050fb099e5)
+- [ ] [<code>fix: keep Macs paired with their Gateway after a reboot (#215149)</code>](https://github.com/openclaw/openclaw/commit/ea362d00d63ae320d2a9d55ef9e3e9f01071d422)
+- [ ] [<code>fix: explain unavailable model discovery without blaming the server (#212836)</code>](https://github.com/openclaw/openclaw/commit/f26498b16a55a7b7eedadbea7e826f77d73730c0)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: extract text from legacy Office downloads (#215152)</code>](https://github.com/openclaw/openclaw/commit/d54096b4ee4d694f27af4feb28346a78bf27f053)
+- [ ] [<code>fix: keep silent ACP replies out of chat (#215146)</code>](https://github.com/openclaw/openclaw/commit/5f2aee1c40341dd761045b743b4ae52221b20d3e)
+- [ ] [<code>fix: export meeting notes when the stored summary JSON is unreadable (#215134)</code>](https://github.com/openclaw/openclaw/commit/93a1eb4e23a124e8b8112decf0c70b51da22ba73)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: preserve oMLX image settings and discovered model capabilities (#212348)</code>](https://github.com/openclaw/openclaw/commit/1839d6b4b3f978598d39004d259ce7b9e5c5ce9a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: show when saving an API key moves a model to metered billing (#215279)</code>](https://github.com/openclaw/openclaw/commit/205a897213721dc27cd487db94ec0a78f1a45c18)
+- [ ] [<code>fix(wear): stop turns started on another device before the first reply text (#215119)</code>](https://github.com/openclaw/openclaw/commit/1d75ea1f9a80225b0baa88fb68878b486fa3756e)
+- [ ] [<code>fix(slack): keep forwarded quotes when replying in a thread (#215177)</code>](https://github.com/openclaw/openclaw/commit/c75c178f5a471f3a3501b94565cbde56c25e3787)
+- [ ] [<code>fix: keep questions from paused helpers (#215092)</code>](https://github.com/openclaw/openclaw/commit/1800217e738103a1e38de2e7c2488b8673d97f1b)
+- [ ] [<code>feat: let agents participate selectively in group conversations (#159478)</code>](https://github.com/openclaw/openclaw/commit/a209782ad190c75f6ff01e7a9f4ad7a1c409f287)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: let plugins identify completed CLI turns (#215174)</code>](https://github.com/openclaw/openclaw/commit/f2fdf39e1bdcf35ffb57c9508b8564b6acf0e4f0)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(ios): correct the chat test for nested tool calls during an active turn (#215196)</code>](https://github.com/openclaw/openclaw/commit/290bf200fbc59ee2793f255cbbf64eb9408f7964)
+- [ ] [<code>fix: recover stopped Quick Chat sends after reconnecting (#215169)</code>](https://github.com/openclaw/openclaw/commit/a5bc59952db3f237fbaa322c52c9357efb1f5511)
+- [ ] [<code>fix: tell TUI users when to pair a disconnected device again (#215203)</code>](https://github.com/openclaw/openclaw/commit/bb88c9d18f3a57b5a33785fd829c8b669b879c0c)
+- [ ] [<code>fix(workers): retire lost cloud workers during reclaim (#215274)</code>](https://github.com/openclaw/openclaw/commit/02d887168d7bf8bea18aafa7f0a4580cbcee2958)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: avoid false live model switch error after accepted session model patch (#213041)</code>](https://github.com/openclaw/openclaw/commit/27eff3d11b0ae1c63bd00b65d3c27455cc775031)
+- [ ] [<code>fix(agents): keep progress_card inside Code Mode so cards update with real work (#215226)</code>](https://github.com/openclaw/openclaw/commit/91f6136a06c6e59df8e5de5f8750d7a205f205e2)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix: clear old topics when setting automation recipients (#215197)</code>](https://github.com/openclaw/openclaw/commit/d783169e242f7f0ea7ee17d705400910fec18899)
+- [ ] [<code>fix(agents): attach SYSTEM_RUN_DENIED to immediate exec denials (#210044)</code>](https://github.com/openclaw/openclaw/commit/01b1d94122d961209e5ad49478c0ad9ebeff1ca9)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>docs: define which source comments to keep (#215294)</code>](https://github.com/openclaw/openclaw/commit/2f50492cab7532ecb920867db9329cfe3dd65235)
+- [ ] [<code>fix: stop Windows Gateway startup without errors or restart delays (#215137)</code>](https://github.com/openclaw/openclaw/commit/382bf6c09e6bcbfda6064daff366ac09e88150d9)
+  - <sub>Keywords: <code>command</code> <code>commandline</code></sub>
+- [ ] [<code>fix(agents): do not seed the bootstrap ritual in subagent runs or their completion wakes (#215222)</code>](https://github.com/openclaw/openclaw/commit/df4ac50604a60d64c9a2d29adc9299038e604bb6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: keep deferred screen guidance conditional</code>](https://github.com/openclaw/openclaw/commit/e30c09efe549245001d7c8723c5939b8d6befd05)
+- [ ] [<code>fix: check edited watchers without stale busy delays (#215211)</code>](https://github.com/openclaw/openclaw/commit/b01ba2aea89d25adccc4c8d0ec1cd4f46260de74)
+- [ ] [<code>chore(groq): remove comments covered by reasoning tests (#215295)</code>](https://github.com/openclaw/openclaw/commit/b290805fcb3bf4a48ee91cc4e2aa7428713ddfe3)
+- [ ] [<code>fix: keep internal attempt markers out of model requests (#215307)</code>](https://github.com/openclaw/openclaw/commit/441e3b7d8a4a47ab738f4cb4f239ea8056b69ca5)
+- [ ] [<code>fix: keep session recall working when other chats write during a search (#205652)</code>](https://github.com/openclaw/openclaw/commit/0751e746a8bb90f90a25dd7856503a1e6960a36f)
+- [ ] [<code>fix: keep macOS Quick Chat model changes with their conversation after reconnecting (#215101)</code>](https://github.com/openclaw/openclaw/commit/2ffd2aaf4b578fb608dc983eff53a3b4d6fde6e7)
+- [ ] [<code>fix(discord): keep slash replies with more than ten attachments (#215225)</code>](https://github.com/openclaw/openclaw/commit/8465771aa3a9d65b8b004ded1f12d7d30b172e5e)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(codex): avoid failure warnings when Codex finishes a reply (#215228)</code>](https://github.com/openclaw/openclaw/commit/3de327c9f5722706110be6c47298fb4021b68190)
+- [ ] [<code>chore: remove redundant comments from model usage cost tests (#215313)</code>](https://github.com/openclaw/openclaw/commit/c84186e5599be4a22203893119796df0478c4f9e)
+- [ ] [<code>fix: reveal Chat Find matches inside table equations (#215251)</code>](https://github.com/openclaw/openclaw/commit/3a4b079bead04378c04f548e3f592422efa3b476)
+- [ ] [<code>chore(ui): remove explanatory comments from clipboard copying (#215299)</code>](https://github.com/openclaw/openclaw/commit/1af5cf8fbc27843a234e906f03ba1c9aa05eecc6)
+- [ ] [<code>fix: honor sandbox roles for saved command automations (#215308)</code>](https://github.com/openclaw/openclaw/commit/8cb64a7d19aac259a7367b90acb841286eb18422)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(linux): codify packaged runtime smoke expectations (#215297)</code>](https://github.com/openclaw/openclaw/commit/34adcb05b93b2d588c46ee47f16e5b93c0bcfeff)
+- [ ] [<code>chore(release): close out 2026.12.4 on main (#215265)</code>](https://github.com/openclaw/openclaw/commit/5277124fbf37a5c8e70d8cfc2bbf9389932b3a40)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(knowledge): use Granola search_meetings in Learn from Granola (#215342)</code>](https://github.com/openclaw/openclaw/commit/76b54e707270b253b2b20b42f72eba2d9bde6fd2)
+- [ ] [<code>fix: preserve literal attempt markers in model prompts (#215337)</code>](https://github.com/openclaw/openclaw/commit/ccf1e92f63f7c2b9bc89c2a09ce4852e3cf720fd)
+- [ ] [<code>fix(browser): let one-shot runs exit while the extension relay listens (#215331)</code>](https://github.com/openclaw/openclaw/commit/2fc5a4c3dfd6371d2f9cb9a9274f61b7254b584b)
+- [ ] [<code>fix: give agents accurate tool and presentation guidance (#215346)</code>](https://github.com/openclaw/openclaw/commit/4135c13689600cb78c10acadbaa82c5c751efacf)
+- [ ] [<code>fix: honor explicit Full access across session approvals (#215255)</code>](https://github.com/openclaw/openclaw/commit/a9abb6a3dfd0031bc8d4d525f5f29d32565eaa27)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>fix: keep update status working before the Gateway starts (#215231)</code>](https://github.com/openclaw/openclaw/commit/07cf8c42e41334238a221929a8eb13f4919cce2c)
+- [ ] [<code>fix: show why node auto-update cannot check databases (#215244)</code>](https://github.com/openclaw/openclaw/commit/69fb391f512792c991c95bd04875e5029a789342)
+- [ ] [<code>fix: keep exit-triggered automations armed after Run now (#215270)</code>](https://github.com/openclaw/openclaw/commit/8bdce29954a7ee44aa14d1522343884f087605f1)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>chore(ui): refresh control ui locales (#215372)</code>](https://github.com/openclaw/openclaw/commit/a16f870fff977faf6d3b4cca17464594d7037298)
+- [ ] [<code>fix(update): run CLI commands from a Git checkout before its prepared release starts (#215329)</code>](https://github.com/openclaw/openclaw/commit/5b1cf1b8b72c77674e8c7308867030dab6fe44a7)
+- [ ] [<code>fix: align Daybreak browser checks with the recovery switch (#215355)</code>](https://github.com/openclaw/openclaw/commit/cca70c01038a5fe811b6763a75e1354a549f8d52)
+- [ ] [<code>fix: let Codex images retry with the agent's default chat model (#215267)</code>](https://github.com/openclaw/openclaw/commit/124559143b1b98bb77a99979fe200b7615af8422)
+- [ ] [<code>fix: restore avatar recovery browser test coverage (#215281)</code>](https://github.com/openclaw/openclaw/commit/fb5d81611da6b47805934db2cacfe6d368db33f7)
+- [ ] [<code>fix: authenticate Ollama images with the default vision URL (#215282)</code>](https://github.com/openclaw/openclaw/commit/a21037c0340861ef30a6986b437de095b18f4c6e)
+- [ ] [<code>fix: restore the session cohort CI bound check (#215260)</code>](https://github.com/openclaw/openclaw/commit/220bb6309bb51e0cdf67e3e768c5e36de18854d3)
+- [ ] [<code>fix: let Doctor recover after a container stops during Gateway restoration (#215001)</code>](https://github.com/openclaw/openclaw/commit/d45d6cd4441175efc924ddf9f2e8fd85cab86474)
+- [ ] [<code>fix: keep requested versions and recovery guidance in Updates failures (#215086)</code>](https://github.com/openclaw/openclaw/commit/bbc5f026f8c213d4bcc71ab04bf274e0cb78edd6)
+- [ ] [<code>fix: enable local memory during managed llama.cpp setup (#215289)</code>](https://github.com/openclaw/openclaw/commit/1887429e51060ce889fa4439c21920a33303777a)
+- [ ] [<code>fix(android): unblock release qualification (#215300)</code>](https://github.com/openclaw/openclaw/commit/b3a66f5386a346922ccf1536e17fa25c9aaad8af)
+- [ ] [<code>fix: honor requester access when restarting watched commands (#215363)</code>](https://github.com/openclaw/openclaw/commit/0a5cc3dccfeb94233794a8c6c499711a98f375f1)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>fix(ios): restore the test for Gateway cookie scope (#215322)</code>](https://github.com/openclaw/openclaw/commit/b882079b5882baa804ce9b02b7c83bef7c9b2f66)
+- [ ] [<code>fix: stop managed GitHub checks from leaving D-Bus daemons (#215305)</code>](https://github.com/openclaw/openclaw/commit/9ca0be49af49f32ddf4c0e5f4db9c7f30b71666c)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(setup): activate verified sign-ins when setup installs the provider plugin (#202459)</code>](https://github.com/openclaw/openclaw/commit/c213e522bab02078ec00ba9b748f5e68cfb1eee1)
+- [ ] [<code>fix: validate restored drawer Search in responsive tests (#215336)</code>](https://github.com/openclaw/openclaw/commit/27099f962cad7167ccbe0dfc8d508ee213b46e4c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>docs: list update captures and Doctor migration originals in Secrets on disk (#209774)</code>](https://github.com/openclaw/openclaw/commit/455e9ad5219b0f405bad10df4b8fcc3324840006)
+- [ ] [<code>fix(doctor): preserve shared archive cache during scoped state runs (#212356)</code>](https://github.com/openclaw/openclaw/commit/c8deeffd954fdb9ee7e35b6ee3f280c3fd604b93)
+- [ ] [<code>fix(wear): show when an accepted notification reply fails (#215312)</code>](https://github.com/openclaw/openclaw/commit/ab3f6967397c13a9dff802d5a5963f0cac5e0c5a)
+- [ ] [<code>fix: keep waited child replies available during writer handoff (#215004)</code>](https://github.com/openclaw/openclaw/commit/fdf703c3d9c75ed70bf02682c7a8f66e631c5663)
+- [ ] [<code>fix(workers): recover finalization after node reconnect (#215376)</code>](https://github.com/openclaw/openclaw/commit/d72159c3e2b5c62e343c8f120eeeffd8f5c7999a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>improve: make the community invitation Discord-only</code>](https://github.com/openclaw/openclaw/commit/f269e9ce3e8aacd8f4dbfd6062da897b2361ce23)
+- [ ] [<code>fix(agents): retry tagged JSON tool calls written as text (#215391)</code>](https://github.com/openclaw/openclaw/commit/c584d79831aa01c83ed29ba0e055410bba5007cd)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(usage): read latency fields without returning whole transcript bodies (#215390)</code>](https://github.com/openclaw/openclaw/commit/bf788aad799b918156229ee467e5840678e0c1b6)
+- [ ] [<code>fix(workers): keep refills within capacity and cancel stalled reserve setup (#215356)</code>](https://github.com/openclaw/openclaw/commit/9f232a4df397e31d9502feb4504ef6799a9068a4)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(update): prepare the first package-to-dev switch like every other dev update (#215277)</code>](https://github.com/openclaw/openclaw/commit/21cb916ae7aa13928e9f3365af7d5905ee826fb8)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: keep separate desktop installs paired with the Gateway (#215324)</code>](https://github.com/openclaw/openclaw/commit/5bbfc0efc8380cace8329978c43cb5d18c95fe19)
+- [ ] [<code>fix(acp): reopen chats past legacy messages without IDs (#215367)</code>](https://github.com/openclaw/openclaw/commit/be566f7ad48430231affdcf5a24651f0df74fdae)
+- [ ] [<code>fix: list ElevenLabs voices with a saved API key (#215365)</code>](https://github.com/openclaw/openclaw/commit/29a37d273120413c8d635a2f63f1137fff67375d)
+- [ ] [<code>fix: keep both photos in batched Telegram cross-chat replies (#215338)</code>](https://github.com/openclaw/openclaw/commit/507d1f2f97406d2f1291f6c116e01eb8302155c7)
+- [ ] [<code>docs: clarify contribution counts in the 2026.12.4 patch notes (#215368)</code>](https://github.com/openclaw/openclaw/commit/04b2f9079e288de72d8ec0a87fdecebd2082e5ba)
+- [ ] [<code>fix: keep saved ElevenLabs speech choices working (#215163)</code>](https://github.com/openclaw/openclaw/commit/297efce06b09bbc6bbe60534dc01d6b3203b8617)
+- [ ] [<code>fix: let attached sessions steer a busy session's running turn (#215384)</code>](https://github.com/openclaw/openclaw/commit/787ea4907e9df5c6ff23477892f546c7dd041cd2)
+- [ ] [<code>fix: send automation reports to newly selected Telegram topics (#215400)</code>](https://github.com/openclaw/openclaw/commit/1ef637730131c818a76aabb8f5194eadfca5ae5d)
+- [ ] [<code>fix: respect inherited memory limits when budgeting Gateway work (#215311)</code>](https://github.com/openclaw/openclaw/commit/dcb7aecc52a68f94a10243d35eab6f444c42a34d)
+- [ ] [<code>fix: find rendered equation symbols in chat (#215072)</code>](https://github.com/openclaw/openclaw/commit/6b1aec0657bf700fd99fab437436cdc9c7e40cf5)
+- [ ] [<code>fix: keep session context menus beside the clicked row (#215306)</code>](https://github.com/openclaw/openclaw/commit/cac3897bbd10d1eeec52d73fa58f14aa772ee440)
+- [ ] [<code>fix: clone projects without downloading old file contents (#215387)</code>](https://github.com/openclaw/openclaw/commit/c2b4ee72c3ff4baf1cc2bd33af1b8e8b200add20)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Revert "fix: detect capability aliases when scanning skills (#205275)" (#215419)</code>](https://github.com/openclaw/openclaw/commit/7d5ccd587e0dbbd1a2e5b2fc9da69787069449cf)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix: keep TUI session-picker choices across startup (#215361)</code>](https://github.com/openclaw/openclaw/commit/4bf56e40b490d3f48c5b16a5b9744d3fe54610e7)
+  - <sub>Tags: <code>release-publish/4bf56e40b490-1796706683</code></sub>
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: avoid replaying watcher events when enabling run once (#215173)</code>](https://github.com/openclaw/openclaw/commit/c71d61ca3d70d9d4645d78ae3410f3232e656942)
+- [ ] [<code>fix: keep unsent drafts when chat refresh fails (#215371)</code>](https://github.com/openclaw/openclaw/commit/cc493c6556f0dcffa2de9456a71a27f8235f9828)
+- [ ] [<code>fix: retain success receipts for automatic upgrade checks (#215375)</code>](https://github.com/openclaw/openclaw/commit/d63d075341aa70c0aca27bac2fe3e1850067f35e)
+- [ ] [<code>fix(ui): stop the New Session start arrow spinning after a start finishes (#215426)</code>](https://github.com/openclaw/openclaw/commit/9838a8f505086681ada78672564a2cbce5d127af)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(whatsapp): preserve ad details when users reply with text (#215388)</code>](https://github.com/openclaw/openclaw/commit/af27b3aee29bc387395bc4e3f96a2ed51f0732f3)
+- [ ] [<code>chore(ui): refresh control ui locales (#215417)</code>](https://github.com/openclaw/openclaw/commit/39b4b5ad625c0d5ef7b810e00a411feb2e76352e)
+- [ ] [<code>fix: isolate XDG config in Doctor service authority tests (#215425)</code>](https://github.com/openclaw/openclaw/commit/583820870e2183d030f94e18f5ce9e993cc73d49)
+- [ ] [<code>fix: make legacy refusal tests wait for the child (#215416)</code>](https://github.com/openclaw/openclaw/commit/938519407ec49a57100070ce0f158819c03742a4)
+  - <sub>Tags: <code>release-publish/938519407ec4-1796712258</code></sub>
+- [ ] [<code>fix(a2a): agent card advertises http:// behind a trusted TLS-terminating proxy (#197702)</code>](https://github.com/openclaw/openclaw/commit/d3bd0a2c7522de05d0033f6078ff895c1835a664)
+- [ ] [<code>improve: speed up chat switching with an expanded sidebar (#215353)</code>](https://github.com/openclaw/openclaw/commit/5b150b922d43ba988dd4cb64d182642345decfd1)
+- [ ] [<code>fix: explain how to resend a watch reply when its chat is offline (#215213)</code>](https://github.com/openclaw/openclaw/commit/64f568c11083d6e184afa20ebac7c0c74dc90568)
+- [ ] [<code>docs: clarify two details in the 2026.12.4 patch release notes (#215440)</code>](https://github.com/openclaw/openclaw/commit/8b3e73435450b33048fd23ceceba6a3c084449f8)
+- [ ] [<code>fix: repair Android qualification and scheduled release notifications (#215349)</code>](https://github.com/openclaw/openclaw/commit/8856e2fc5c81563cc8c073d01be1d288ab08bd43)
+- [ ] [<code>fix: preserve equations when chat selections start inside links (#215321)</code>](https://github.com/openclaw/openclaw/commit/c7e0ac50940f69e261c8be5e2bd4ece8d2718740)
+- [ ] [<code>feat(release): notify security after extended-stable publication (#215420)</code>](https://github.com/openclaw/openclaw/commit/1b55f579ba283a810134507082574c5e1461c057)
+- [ ] [<code>fix: retry the backup after an idle model selection (#215248)</code>](https://github.com/openclaw/openclaw/commit/9c54b4a23c4d15c6c642bc2a62c97ab882387ece)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: honor group sender restrictions for WhatsApp approvals (#215131)</code>](https://github.com/openclaw/openclaw/commit/f481ce8fdcb2c01c60478ae320c4d50321fda1fb)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: recognize native-command Codex providers in model status (#215130)</code>](https://github.com/openclaw/openclaw/commit/1930248fbcaec19a069f9debd2cac0ae4f8c991e)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(workers): continue lost-worker sessions on matching prepared reserves (#215451)</code>](https://github.com/openclaw/openclaw/commit/8d18818d4be22db9387ac082af13ea12bbaf4276)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>fix: keep Twilio calls answering after a Voice Call reload (#215449)</code>](https://github.com/openclaw/openclaw/commit/21736155892d02778bfbefb30b97ccd8f3e7914c)
+- [ ] [<code>chore(i18n): refresh native locales (#215471)</code>](https://github.com/openclaw/openclaw/commit/584a0c63f566866df4015120f68ff60961e9eed6)
+- [ ] [<code>improve: reduce repeated work when switching chats (#215465)</code>](https://github.com/openclaw/openclaw/commit/c166565954237439d4dce60de7e899e8a58e51ca)
+- [ ] [<code>fix: use the editing device for changed watched commands (#215441)</code>](https://github.com/openclaw/openclaw/commit/d9472723b11efc5bac20bce7825e1b5f731e0df4)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: make Home and End work in tmux pagers (#215430)</code>](https://github.com/openclaw/openclaw/commit/8c6545540d5890e8ece0c34840f66ee1e834fc90)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix: switch a stopped macOS Gateway to Bun without starting it (#214091)</code>](https://github.com/openclaw/openclaw/commit/2193532a156f39f39e0b7a3f89de2b6e368d1203)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(release): reject stale notes before signing candidates (#215481)</code>](https://github.com/openclaw/openclaw/commit/a1b7c62ddeb16c702455a45327ea4df07db7ed61)
+  - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
+- [ ] [<code>fix(discord): honor upload limits in slash replies (#215287)</code>](https://github.com/openclaw/openclaw/commit/5132f14ca78dc9737889be46ba54b89a3038156f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>test(doctor): guard the retained config import boundary before pruning (#213378)</code>](https://github.com/openclaw/openclaw/commit/f801001ae2fa159887d45d26e4a5a229d7ec2e6a)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>fix: keep group activity notices when Home stays idle (#215406)</code>](https://github.com/openclaw/openclaw/commit/c643f96733e698dcd50515f3f3c5980d79e2f34f)
+- [ ] [<code>fix: identify which run a background command resumes (#215089)</code>](https://github.com/openclaw/openclaw/commit/49646c92239631143e9cfc2771d7e92b46c15588)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: stop Workboard cards drifting after reload (#215435)</code>](https://github.com/openclaw/openclaw/commit/62ec385c25369d333b8b93d0a746064dd83f390a)
+- [ ] [<code>fix: reduce memory use while the Welcome mascot sleeps (#215229)</code>](https://github.com/openclaw/openclaw/commit/c51c7e2f3b5de121ddd71ee39fd2f0aeca8d3fad)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>subprocess</code></sub>
+- [ ] [<code>fix: keep Quick Chat model changes and history on the selected conversation (#215427)</code>](https://github.com/openclaw/openclaw/commit/5568b8837b1e2a55b884fd5f057367985111e74e)
+- [ ] [<code>Fix: keep publishing accounts available after a rejected push (#215392)</code>](https://github.com/openclaw/openclaw/commit/96d0280ac88e53291d3b91293d404d9f467c23c3)
+- [ ] [<code>fix(telemetry): align TTY stderr contract with piped stdin (#215408)</code>](https://github.com/openclaw/openclaw/commit/50063c2c4f2b9155fc182d7124620f04395785fe)
+- [ ] [<code>fix: keep chats waiting while their shared project clones (#215377)</code>](https://github.com/openclaw/openclaw/commit/3f812254ac739c4a6e36e6df2112611a8bb43961)
+- [ ] [<code>fix(workers): finish admitted reserve preparation across Control UI reloads (#215491)</code>](https://github.com/openclaw/openclaw/commit/ca7473a4909429c01cc62d70747a12bf3ce4efb8)
+- [ ] [<code>fix: reveal Chat Find matches in the other JSON view (#215448)</code>](https://github.com/openclaw/openclaw/commit/2db3d2b663151f910c8693a559c2413141137118)
+- [ ] [<code>docs(gateway): add the missing openclaw.approval events to the event list (#215362)</code>](https://github.com/openclaw/openclaw/commit/ef95f19d5ff6bf3b6bcbf01f4cb794e341a2e548)
+- [ ] [<code>docs(gateway): state that responses alone also serves /v1/models (#215447)</code>](https://github.com/openclaw/openclaw/commit/9d4034a63d2310f558adeda67c81f7d4b146c4e3)
+- [ ] [<code>fix: recover Crabbox staging after failure downloads (#215488)</code>](https://github.com/openclaw/openclaw/commit/f81193962be5636cca3faa19738fc370f7999ab4)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>fix: give agents one way to wait for subagent results (#215501)</code>](https://github.com/openclaw/openclaw/commit/deacb49e88e5ce47279504a524b5781ca7c4287b)
+- [ ] [<code>fix: restore the incognito memory privacy check (#215458)</code>](https://github.com/openclaw/openclaw/commit/6a4d5e2b3c7b82c25323e68cc0516b49b528c24d)
+- [ ] [<code>fix(sessions): stop cold transcript matches after a verified hit (#215513)</code>](https://github.com/openclaw/openclaw/commit/ef082df0e0171dcb2ac8fe91cf514278415cd364)
+- [ ] [<code>improve: load all eight priority Knowledge tools by default (#215482)</code>](https://github.com/openclaw/openclaw/commit/c60bc0e774d1d63dd6b4962832688fc67bcf60b3)
+- [ ] [<code>fix: stop update checks after a timeout or interruption (#215453)</code>](https://github.com/openclaw/openclaw/commit/f52ff8568774bcd2886bba2e44e7eb36e17e1b3e)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: make GitHub reads and searches directly available (#215459)</code>](https://github.com/openclaw/openclaw/commit/f0df91db92a1bb6def42a07fcae5908f51b4c6e2)
+- [ ] [<code>fix: preserve 1080p for Grok Imagine Video Lite (#215487)</code>](https://github.com/openclaw/openclaw/commit/47a27b7670a15468ba32e87442492146056cdc6f)
+- [ ] [<code>fix: let Doctor find legacy services in custom Linux config directories (#214775)</code>](https://github.com/openclaw/openclaw/commit/482b12cfe907f5573d41a89e6d1f091c656a9087)
+- [ ] [<code>fix: align delegation checks with explicit Full access (#215514)</code>](https://github.com/openclaw/openclaw/commit/6d162f7a684c1b812b731f97c841c6ea2eab7448)
+  - <sub>Keywords: <code>command</code></sub>
 
 #### [pick-colour-picker](https://github.com/stuartlangridge/ColourPicker): [e3e4c2bcec5d7285425582b92bb564c74be2cf77 → HEAD](https://github.com/stuartlangridge/ColourPicker/compare/e3e4c2bcec5d7285425582b92bb564c74be2cf77...HEAD)
 
