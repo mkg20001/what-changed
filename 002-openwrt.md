@@ -105,6 +105,9 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>CMakeLists: correctly reference the PkgConfig file</code>](https://git.openwrt.org/project/libubox.git/commit/184418767364cacbab01525b533a8717d5e117e1)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
+- [ ] [<code>CMakeLists: fix the PkgConfig file for out-of-tree builds</code>](https://git.openwrt.org/project/libubox.git/commit/859f7dc923ed3bc9c4f33f8acbd4487fcf1d0bf7)
+  - <sub>Files: <code>CMakeLists.txt</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [netifd](https://git.openwrt.org/project/netifd.git): [69a5afc9713adf31edbf3228a7a372ada7bba449 → HEAD](https://git.openwrt.org/project/netifd.git/compare/69a5afc9713adf31edbf3228a7a372ada7bba449...HEAD)
 
@@ -473,6 +476,9 @@
 - [ ] [<code>uclient-fetch: don't run the progress meter in spider mode</code>](https://git.openwrt.org/project/uclient.git/commit/74c07b12f7ab3a9420a41fb53fb050e66c533377)
 - [ ] [<code>uclient-fetch: handle init_request failure on the 204 resume retry</code>](https://git.openwrt.org/project/uclient.git/commit/daad21fa2c17cae54d37149bf27bb3dd78e50a3f)
 - [ ] [<code>CMakeLists: provide PkgConfig generation and install</code>](https://git.openwrt.org/project/uclient.git/commit/bdfafcd6f3004b8654575a0a06718904f6ae52b1)
+  - <sub>Files: <code>CMakeLists.txt</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>CMakeLists: fix the PkgConfig file for out-of-tree builds</code>](https://git.openwrt.org/project/uclient.git/commit/247c5fc54009fc6a2f073bf60813d07a4a0bf089)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 
