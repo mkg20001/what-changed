@@ -84,8 +84,11 @@
 - [ ] [<code>power applet: Name devices in the tooltip the same way as the menu</code>](https://github.com/linuxmint/cinnamon/commit/7d50e09eab716ae7fd7cd041f9f866caea615511)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>calendar applet: Don't add an empty pseudo class to the countdown label</code>](https://github.com/linuxmint/cinnamon/commit/d2679fbb2e8d68b64ae1bc84527ac85e414a2688)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>6.8.6</code>](https://github.com/linuxmint/cinnamon/commit/61fab8de672056441f17485d75631a02ae37ca14)
+  - <sub>Tags: <code>6.8.6</code> <code>master.lmde7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -97,7 +100,13 @@
   - <sub>Tags: <code>6.8.2</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Update Korean date/time format to use abbreviated weekday (#284)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/c03745ee406fa6a908c96b3185b8f342497629bb)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>6.8.3</code>](https://github.com/linuxmint/cinnamon-desktop/commit/139a3483106aa87ed1267db6e08e4e1ad01300da)
+  - <sub>Tags: <code>6.8.3</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update format (#285)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/3f33a10bd31268bbb7baf577b9dac604d298bc21)
+  - <sub>Tags: <code>master.mint27</code></sub>
+- [ ] [<code>l10n : Add kabyle locale (#286)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/a9cf8f644a0f65dbb0fad080583f93fc712a2a95)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
@@ -122,6 +131,10 @@
   - <sub>Tags: <code>6.8.3</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>csd-power: Emit DevicesChanged when the device list changes</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/d8389bd50a1f1d49e7edf23b2deb5db94767caa7)
+- [ ] [<code>6.8.4</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/466bf1ebf1db84f1dad204cb3d56d51202fc22b8)
+  - <sub>Tags: <code>6.8.4</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>csd-backlight: Prefer raw backlights attached to a drm connector</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/2c52f27a663fc6544025bf0c426a088340970484)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.2...HEAD)
@@ -194,6 +207,10 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>meta-shaped-texture.c: Reset pipelines when the texture size changes</code>](https://github.com/linuxmint/muffin/commit/8cd9339435ec770c465febaad0bfdb12583444b8)
 - [ ] [<code>place.c: Ignore off-screen requested positions on scaled X11 clients</code>](https://github.com/linuxmint/muffin/commit/45d9883e7653f057537b04420e20ca245c7f7806)
+- [ ] [<code>6.8.8</code>](https://github.com/linuxmint/muffin/commit/0b6e71ada714735d6117d5218d2cf2fface0654b)
+  - <sub>Tags: <code>6.8.8</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>x11: Fix "Adjust for TV" (underscan) not applying or updating correctly</code>](https://github.com/linuxmint/muffin/commit/b744724af55ebfd2d9bf56785724c5000ecf377b)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.5 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.5...HEAD)
@@ -212,8 +229,10 @@
 - [ ] [<code>icon-view-container: Snap to the nearest grid position</code>](https://github.com/linuxmint/nemo/commit/1253f324c771c5ed10e85de214550031089d26c1)
 - [ ] [<code>eel-editable-label.c: Use symbolic icons for the editable's menu.</code>](https://github.com/linuxmint/nemo/commit/093a3d31abb5595b19bc9229da593222e436a4d8)
 - [ ] [<code>6.8.6</code>](https://github.com/linuxmint/nemo/commit/6bb23eaa66f51a6dbc1d38b27e8dcde963a5e704)
-  - <sub>Tags: <code>6.8.6</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>6.8.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>centered-placement: handle stale grid marks when clearing for a selection (#3901)</code>](https://github.com/linuxmint/nemo/commit/8edbe7138eddabd9508920a10c71467a079c745a)
+  - <sub>Tags: <code>master.mint27</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
 
