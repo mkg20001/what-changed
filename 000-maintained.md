@@ -47,6 +47,10 @@
 - [ ] [<code>2.0.7</code>](https://github.com/xapp-project/clockenstein/commit/258a058806f9ead8c5a5a158e20afaed22d8a480)
   - <sub>Tags: <code>2.0.7</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Fix wrong strftime variable for month name</code>](https://github.com/xapp-project/clockenstein/commit/99f19faffdb86c9fe216fff2fbb1823325fba16b)
+- [ ] [<code>2.0.8</code>](https://github.com/xapp-project/clockenstein/commit/7ac4f13a8a867ee01692409eb90d2efa7d349fe8)
+  - <sub>Tags: <code>2.0.8</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 > Dropped common-licenses - no appropriate URL found OrderedDict({'attr_path': 'common-licenses', 'home_url': 'https://tracker.debian.org/pkg/base-files', 'src_url': 'http://deb.debian.org/debian/pool/main/b/base-files/base-files_13.tar.xz', 'urls': ['http://deb.debian.org/debian/pool/main/b/base-files/base-files_13.tar.xz'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
 
 > Dropped dart - no appropriate URL found OrderedDict({'attr_path': 'dart', 'home_url': 'https://dart.dev', 'src_url': None, 'urls': None, 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
@@ -2484,6 +2488,14 @@
 - [ ] [<code>locks: report holder identities in rw-spinlock deadlock fatals (#25323)</code>](https://github.com/netdata/netdata.git/commit/7e7038bb3e6a9e95aff1a10eceadb878d9af90f8)
 - [ ] [<code>windows: fix chart priorities, apps.plugin image lookups, and interrupt chart attribution (#25325)</code>](https://github.com/netdata/netdata.git/commit/bbf7858756ab885372407a0f4ac78ad40a077c5e)
 - [ ] [<code>windows.plugin: share stale-instance sweeps and remove dead code (#25326)</code>](https://github.com/netdata/netdata.git/commit/9bb1eeb0e9c77dc77f0db35839f8dcbf6fb8e9cc)
+- [ ] [<code>windows.plugin: define the AD charts in a table (#25328)</code>](https://github.com/netdata/netdata.git/commit/61a5fb5afd6b5b3c2e87386e3caef07763aec391)
+- [ ] [<code>build(deps): bump github.com/aws/aws-sdk-go-v2/service/resourcegroupstaggingapi from 1.42.2 to 1.42.3 in /src/go (#25337)</code>](https://github.com/netdata/netdata.git/commit/c6941913a1398e139429c2ded91626f8cc3c769e)
+- [ ] [<code>build(deps): bump golang.org/x/crypto from 0.59.0 to 0.60.0 in /src/go (#25347)</code>](https://github.com/netdata/netdata.git/commit/74d322d5280b0e2f074da0d457b12cd8d0eec41f)
+- [ ] [<code>build(deps): bump github.com/aws/aws-sdk-go-v2/service/rds from 1.134.0 to 1.136.0 in /src/go (#25338)</code>](https://github.com/netdata/netdata.git/commit/9bd583e21863ad60161ed611c591945fea750ae4)
+- [ ] [<code>build(deps): bump golang.org/x/sys from 0.50.0 to 0.51.0 in /src/go (#25343)</code>](https://github.com/netdata/netdata.git/commit/734dabe950d595ddec91b1e992d6144da231fa00)
+- [ ] [<code>build(deps): bump github.com/aws/smithy-go from 1.28.11 to 1.28.13 in /src/go (#25344)</code>](https://github.com/netdata/netdata.git/commit/667b069f996fa480a44ebbe1c377b75ac135f295)
+- [ ] [<code>build(deps): bump github.com/aws/aws-sdk-go-v2/service/s3 from 1.117.0 to 1.117.1 in /src/go (#25346)</code>](https://github.com/netdata/netdata.git/commit/f0e4165fee53a22f9af84bc0f1baac0313e9e002)
+- [ ] [<code>test(ebpf): stabilize DNS history journal mutation tests (#25345)</code>](https://github.com/netdata/netdata.git/commit/4c5930934557377a921840b857499be80f7bbf18)
 
 #### [netplan](https://github.com/canonical/netplan): [1.2.2 → HEAD](https://github.com/canonical/netplan/compare/1.2.2...HEAD)
 
@@ -5478,6 +5490,14 @@
 - [ ] [<code>fix(sdk): keep per-layer embeddings off the HTP host buffer on SM8650</code>](https://github.com/qualcomm/GenieX/commit/51d0187afda9d4da54fe4fd235603e2cd6b007ca)
 - [ ] [<code>docs(troubleshooting): add Windows section for stale NPU/GPU driver failures</code>](https://github.com/qualcomm/GenieX/commit/cbfa68c30202c4bf07152642c46d8516d3b5ad8b)
 - [ ] [<code>fix(python): split thinking when the prompt already opened <think></code>](https://github.com/qualcomm/GenieX/commit/8a57bae27d990ce40b04f6d34992dbb65cc7d8c6)
+- [ ] [<code>fix(sdk): keep UD- GGUF quant tags and sum all shard sizes</code>](https://github.com/qualcomm/GenieX/commit/b91a3c05e27581fb7ebae982d28425ad6479bc61)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>fix(sdk): remove every shard when removing a sharded quant</code>](https://github.com/qualcomm/GenieX/commit/1d931ed81f59dd977b0fa51345df1a0da40975f3)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>fix(sdk): skip untagged LoRA adapters and imatrix GGUFs</code>](https://github.com/qualcomm/GenieX/commit/ac2af13c369b04406eb6cf79cca77eee0be90218)
+- [ ] [<code>feat(sdk)!: expose llama.cpp load mode, lazy mode and repack per model</code>](https://github.com/qualcomm/GenieX/commit/2b96d434dd8063e72fe88eda46da19c2f727b1ce)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>perf(sdk): load llama.cpp models with mmap on Windows CPU by default</code>](https://github.com/qualcomm/GenieX/commit/9a4281f1253f997e837d272579c29295d6e0418c)
 > Dropped odoo17 - no appropriate URL found OrderedDict({'attr_path': 'odoo17', 'home_url': 'https://www.odoo.com/', 'src_url': 'https://nightly.odoo.com/17.0/nightly/src/odoo_17.0.20250506.zip', 'urls': ['https://nightly.odoo.com/17.0/nightly/src/odoo_17.0.20250506.zip'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
 
 > Dropped odoo18 - no appropriate URL found OrderedDict({'attr_path': 'odoo18', 'home_url': 'https://www.odoo.com/', 'src_url': 'https://nightly.odoo.com/18.0/nightly/src/odoo_18.0.20260420.tar.gz', 'urls': ['https://nightly.odoo.com/18.0/nightly/src/odoo_18.0.20260420.tar.gz'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
@@ -48964,6 +48984,44 @@
 - [ ] [<code>fix(ios): keep your place when a chat photo loads (#217275)</code>](https://github.com/openclaw/openclaw/commit/24a28f8805cf3cf1f1a8acf95c22694678875399)
 - [ ] [<code>improve: start replies faster in long compacted sessions (#217486)</code>](https://github.com/openclaw/openclaw/commit/937a501f4098d61fb82386737c7e7e49869b8b9b)
 - [ ] [<code>fix(ios): keep sessions visible when returning to a Gateway (#217217)</code>](https://github.com/openclaw/openclaw/commit/9d6ac6785ec3ce9a8c9623088648b97ceec57fdc)
+- [ ] [<code>fix: keep Agent Files actions aligned when a file path wraps (#216889)</code>](https://github.com/openclaw/openclaw/commit/6206991ba9d1b850b79a065e217f777c20a6c366)
+- [ ] [<code>fix(usage): keep the usage tables current and read the overview from them (#216959)</code>](https://github.com/openclaw/openclaw/commit/1368cc41a132c057fb3c78896621aa123ab76613)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(exec): stop parsing sqlite3 targets in gateway exec (#217533)</code>](https://github.com/openclaw/openclaw/commit/0b05080f208e12e519136b906b913a1246f7b51d)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(ui): keep the chat reading position still with one owner (#217329)</code>](https://github.com/openclaw/openclaw/commit/49fb3cc3fca83adec7cc54868f482d631e417fe0)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: resume sandboxed worktrees after child completion (#217517)</code>](https://github.com/openclaw/openclaw/commit/cad3290c5b32214beae701a853a7b8b04236e0fb)
+- [ ] [<code>fix: show compact model names in Control UI proof fixtures (#217532)</code>](https://github.com/openclaw/openclaw/commit/b6b4a5549adf1cfa367734cfda22cfa68201a3c6)
+- [ ] [<code>fix(auth): live Gateway auth reads, profile-id API-key updates, and 401 provenance (#217512)</code>](https://github.com/openclaw/openclaw/commit/0ef055d928648414612d76d2cbea02db71bf177c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(google): distinguish Ultra plan refusals from spent allowance (#217494)</code>](https://github.com/openclaw/openclaw/commit/21709ae54fe7596894fe42f78d0c83656f0bb4f9)
+- [ ] [<code>fix(media): don't resend generated media the message tool already delivered (#217520)</code>](https://github.com/openclaw/openclaw/commit/184cc203f565f24ceaf0799aaa04f5e5a2ae0789)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>feat(agents): accept bounded provider retry schedules (#217526)</code>](https://github.com/openclaw/openclaw/commit/5e2b2746be0379278a0a388dd86c8789b22308e6)
+- [ ] [<code>fix(ai): replay Chat Completions reasoning_opaque so Copilot Gemini keeps its thought state (#217529)</code>](https://github.com/openclaw/openclaw/commit/6160db086df0ae1bdf4f2a3604bce840f224d3ae)
+- [ ] [<code>perf(sessions): skip unused byte counts during cold cleanup (#217514)</code>](https://github.com/openclaw/openclaw/commit/50d788f52186cf531cb5a80fa15e6d07c924cfab)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(claude-cli): keep native WebSearch when a credential would auto-detect a search provider (#217536)</code>](https://github.com/openclaw/openclaw/commit/31bb6a6020f10e694f807b82e68633ac713738ab)
+- [ ] [<code>fix(ui): let readers retry a failed Changes read in Chat (#216916)</code>](https://github.com/openclaw/openclaw/commit/31196d16f7eb4522424e9603bc56f99ca7cda39f)
+- [ ] [<code>fix(ui): stop polling progress cards after a rejected read (#215077)</code>](https://github.com/openclaw/openclaw/commit/95c28d478cdb30b3c9a11acb22a2feba1d92d468)
+- [ ] [<code>feat: let users reorder models within each provider</code>](https://github.com/openclaw/openclaw/commit/7a03a785aa507652454e0d9695507d7cda5145ff)
+- [ ] [<code>fix(ai): release OpenAI continuation comparison copies (#217581)</code>](https://github.com/openclaw/openclaw/commit/a046c0303e027f130b89e70a91754434213d3250)
+- [ ] [<code>fix(google): recover plan auth and temporary request failures (#217537)</code>](https://github.com/openclaw/openclaw/commit/c519dd267ad28ed026f94286d54e7e237de7f64f)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix: let users retry a failed dashboard gallery read (#216727)</code>](https://github.com/openclaw/openclaw/commit/f7024d4859015ccf6d47e7d1bae1644e84fab565)
+- [ ] [<code>fix: warn before OAuth sign-ins expire (#217519)</code>](https://github.com/openclaw/openclaw/commit/e843b6b21a0a847bbba05e888345d7732337e0cb)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>docs(auth): document credential precedence and API-key rotation (#217607)</code>](https://github.com/openclaw/openclaw/commit/91252e4651f2e25d3d851d72768a6411ca096661)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: align Control UI progress backoff test with retryability (#217610)</code>](https://github.com/openclaw/openclaw/commit/074e6e94f11efa038c178bf8ae4334d5e6814c83)
+- [ ] [<code>fix: release disk space after archived session scans (#217538)</code>](https://github.com/openclaw/openclaw/commit/099803b820f9321346cb66b53f59d0a18c7c36a9)
+- [ ] [<code>fix: stop MCP App clicks disappearing during recovery (#217416)</code>](https://github.com/openclaw/openclaw/commit/3a48f2cc3105d1437ea4ccb5cb6d5ebd3b733b78)
+- [ ] [<code>fix: keep long Test provider labels inside the button (#216869)</code>](https://github.com/openclaw/openclaw/commit/8955fdb837c13cadbb28f0e9b823822af39eb0a3)
+- [ ] [<code>fix(ui): load native plugin catalogs beyond 64 entries</code>](https://github.com/openclaw/openclaw/commit/66065987a763b55042895f52dfa4a6866da74cb1)
+- [ ] [<code>fix: keep link URLs when copying chat equations (#217414)</code>](https://github.com/openclaw/openclaw/commit/adfa0ef7166c414355613af93e9cdbd759182f1c)
+- [ ] [<code>fix: keep the current model when adding a local provider (#216950)</code>](https://github.com/openclaw/openclaw/commit/45bfcecb1493af6d7b6d2e3a2df92fd6cd819878)
+- [ ] [<code>fix: keep your place when returning to the Dashboard gallery (#217123)</code>](https://github.com/openclaw/openclaw/commit/f64ae623ad8e1c89541dcba1cb6a824b9d3f3eef)
 
 #### [pick-colour-picker](https://github.com/stuartlangridge/ColourPicker): [e3e4c2bcec5d7285425582b92bb564c74be2cf77 → HEAD](https://github.com/stuartlangridge/ColourPicker/compare/e3e4c2bcec5d7285425582b92bb564c74be2cf77...HEAD)
 
@@ -49938,6 +49996,11 @@
 - [ ] [<code>1.0.6</code>](https://github.com/xapp-project/unfold/commit/ad218e45841119bde04b4185b261b988425488e9)
   - <sub>Tags: <code>1.0.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>sevenzip: Fix archive creation with file names starting with - or @</code>](https://github.com/xapp-project/unfold/commit/d1109de8c99f0f88861aad287e0027674a127b11)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>1.0.7</code>](https://github.com/xapp-project/unfold/commit/3992f49e59bfe7e563dfb47e4e73446de48ea442)
+  - <sub>Tags: <code>1.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [velocitty](https://github.com/xapp-project/velocitty): [refs/tags/1.1.1 → HEAD](https://github.com/xapp-project/velocitty/compare/refs/tags/1.1.1...HEAD)
 
@@ -49945,6 +50008,9 @@
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>tab: Fix startup crash with VTE older than 0.78. (#16)</code>](https://github.com/xapp-project/velocitty/commit/85c9b523c51f2731bcd022aa27ff6e0a0da25e37)
   - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>1.1.2</code>](https://github.com/xapp-project/velocitty/commit/a0bcad911ae0d04d5d86d49ec5f042d41848cd7d)
+  - <sub>Tags: <code>1.1.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [wg-friendly-peer-names](https://github.com/FlyveHest/wg-friendly-peer-names): [b0c3e1a95c843dc9c6432895105b839ef9b362fc → HEAD](https://github.com/FlyveHest/wg-friendly-peer-names/compare/b0c3e1a95c843dc9c6432895105b839ef9b362fc...HEAD)
 
@@ -49963,4 +50029,9 @@
 - [ ] [<code>Set icon for the window (#14)</code>](https://github.com/xapp-project/xepub/commit/634336da21ed7c7b6f3ca8bb320540f830450028)
 - [ ] [<code>1.0.7</code>](https://github.com/xapp-project/xepub/commit/f5816758eece1803557bc19eb7f441789e4f0dab)
   - <sub>Tags: <code>1.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Display books written in Latin-1 or UTF-16 correctly</code>](https://github.com/xapp-project/xepub/commit/a046a16ea0cb440d3fafa8adef126157d359f95c)
+- [ ] [<code>Fix accented characters shown as garbage</code>](https://github.com/xapp-project/xepub/commit/345ed42ff69e004dd56466c91160ea835b7161a7)
+- [ ] [<code>1.0.8</code>](https://github.com/xapp-project/xepub/commit/1258e671274ca66094eb2aefc27e26f11a934d50)
+  - <sub>Tags: <code>1.0.8</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
