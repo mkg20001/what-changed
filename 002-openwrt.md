@@ -302,6 +302,8 @@
 - [ ] [<code>bridge: sync the vlans of a configured port on its hotplug del</code>](https://git.openwrt.org/project/netifd.git/commit/43fd43b423c2d15add285450ff601a121a31a265)
 - [ ] [<code>device: ignore a uevent add of a link that is not listed yet</code>](https://git.openwrt.org/project/netifd.git/commit/c372d0aaab3c3dff1cf191443347951c92bf71e2)
 - [ ] [<code>device: remove the hotplug members of a master before freeing it</code>](https://git.openwrt.org/project/netifd.git/commit/bd6f4d48123b8056edbe93819bd398d52035cc7e)
+- [ ] [<code>device: add support for the Linux dummy device type</code>](https://git.openwrt.org/project/netifd.git/commit/680cf6bdc482596ec71d65804faf0cf9b6248b0f)
+  - <sub>Files: <code>CMakeLists.txt</code></sub>
 
 #### [ubus](https://git.openwrt.org/project/ubus.git): [60e04048a0e2f3e33651c19e62861b41be4c290f → HEAD](https://git.openwrt.org/project/ubus.git/compare/60e04048a0e2f3e33651c19e62861b41be4c290f...HEAD)
 
