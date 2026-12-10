@@ -84,11 +84,12 @@
 - [ ] [<code>power applet: Name devices in the tooltip the same way as the menu</code>](https://github.com/linuxmint/cinnamon/commit/7d50e09eab716ae7fd7cd041f9f866caea615511)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>calendar applet: Don't add an empty pseudo class to the countdown label</code>](https://github.com/linuxmint/cinnamon/commit/d2679fbb2e8d68b64ae1bc84527ac85e414a2688)
-  - <sub>Tags: <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>6.8.6</code>](https://github.com/linuxmint/cinnamon/commit/61fab8de672056441f17485d75631a02ae37ca14)
-  - <sub>Tags: <code>6.8.6</code> <code>master.lmde7</code></sub>
+  - <sub>Tags: <code>6.8.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>util.js: Use Gdm.goto_login_session_sync() instead gdmflexiserver</code>](https://github.com/linuxmint/cinnamon/commit/9c633d3e73f66c451a2463491054b8409449e519)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
