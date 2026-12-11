@@ -2514,6 +2514,11 @@
   - <sub>Keywords: <code>command</code> <code>exec</code></sub>
 - [ ] [<code>[ci skip] Update changelog and version for nightly build: v2.13.0-441-nightly.</code>](https://github.com/netdata/netdata.git/commit/bd450a199605c78e994cc81f407c122536e71e35)
 - [ ] [<code>chore(otelcol): update bundled Collector to v0.167.0 (#25367)</code>](https://github.com/netdata/netdata.git/commit/4dee2ab97f454bec72e6284736f95f581689dc26)
+- [ ] [<code>feat(ha): hold a group member in forced standby (#25371)</code>](https://github.com/netdata/netdata.git/commit/4a3ecc9ca082ca4bd965f9e4c1c2dd3968e72f1a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>feat(network-viewer): expose live TCP listener and connection queues (#25364)</code>](https://github.com/netdata/netdata.git/commit/dfc49eb96f0b8d68583d8383025059ccbfd93316)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>Regenerate integrations docs (#25374)</code>](https://github.com/netdata/netdata.git/commit/b6b3dcf60fb8c75fad55909861913165180907ea)
 
 #### [netplan](https://github.com/canonical/netplan): [1.2.2 → HEAD](https://github.com/canonical/netplan/compare/1.2.2...HEAD)
 
@@ -5470,6 +5475,7 @@
   - <sub>Tags: <code>v0.12.0</code></sub>
 - [ ] [<code>fix(sdk): retry NPU warmup at a smaller n_ubatch when HTP buffers fail to map</code>](https://github.com/qualcomm/GenieX/commit/285a7b511fc61095039276fc592299b5b5af2e2d)
 - [ ] [<code>fix(sdk): keep Gemma4 per-layer embeddings out of the HTP host buffer on IQ9</code>](https://github.com/qualcomm/GenieX/commit/404ca79f7e36d482fe845e4be6aa9373ab24871a)
+- [ ] [<code>fix(sdk): free the backend when an LLM or VLM load throws</code>](https://github.com/qualcomm/GenieX/commit/60905f7f6d7d1ea9f40e4b65d6dd1b1931154881)
 - [ ] [<code>fix(cli): stop waiting between download retries when the context is cancelled</code>](https://github.com/qualcomm/GenieX/commit/28b2eb6196c56279e8bc7d4b4537c5bd1c6c5ce8)
 - [ ] [<code>chore(sdk): bump llama.cpp to ee4671584</code>](https://github.com/qualcomm/GenieX/commit/93f023b8c33dd542f623c1e785c210655f857dc9)
 - [ ] [<code>feat(sdk): add Hexagon INT HMX and FWHT from llama.cpp to geniex CLI, all toolkits and geniex-bench (#1709)</code>](https://github.com/qualcomm/GenieX/commit/04825a3613e3e7277bcc7e18036bf63621df0ef1)
@@ -5518,6 +5524,9 @@
 - [ ] [<code>perf(sdk): load llama.cpp models with mmap on Windows CPU by default</code>](https://github.com/qualcomm/GenieX/commit/9a4281f1253f997e837d272579c29295d6e0418c)
 - [ ] [<code>perf(sdk): run IQ9 2-6 GiB layer splits on both NSPs at once</code>](https://github.com/qualcomm/GenieX/commit/76ff7e6affab9a7eca391be4e6b58c53fbc6c582)
 - [ ] [<code>fix(sdk): sum Liquid softmax with std::accumulate to clear Semgrep alert</code>](https://github.com/qualcomm/GenieX/commit/550e763e0a3e8296289e2faa0e00a61df81715f4)
+- [ ] [<code>Merge remote-tracking branch 'origin/main' into pr-1705</code>](https://github.com/qualcomm/GenieX/commit/b65e4efeb6982d022347e370653c9f90c4f8e470)
+  - <sub>Files: <code>CMakeLists.txt</code></sub>
+- [ ] [<code>fix(sdk): keep the owner's ctx live when the NPU warmup retry throws</code>](https://github.com/qualcomm/GenieX/commit/067a6588e879353e1eebd38e02a3d9a690446c5c)
 > Dropped odoo17 - no appropriate URL found OrderedDict({'attr_path': 'odoo17', 'home_url': 'https://www.odoo.com/', 'src_url': 'https://nightly.odoo.com/17.0/nightly/src/odoo_17.0.20250506.zip', 'urls': ['https://nightly.odoo.com/17.0/nightly/src/odoo_17.0.20250506.zip'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
 
 > Dropped odoo18 - no appropriate URL found OrderedDict({'attr_path': 'odoo18', 'home_url': 'https://www.odoo.com/', 'src_url': 'https://nightly.odoo.com/18.0/nightly/src/odoo_18.0.20260420.tar.gz', 'urls': ['https://nightly.odoo.com/18.0/nightly/src/odoo_18.0.20260420.tar.gz'], 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
@@ -49511,6 +49520,43 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>fix(acpx): apply thinking levels for every ACP agent that offers them (#218318)</code>](https://github.com/openclaw/openclaw/commit/f68b7fe25541db962d715d688d8852898b892e62)
 - [ ] [<code>fix: cancel MCP proxy requests without waiting for startup (#210521)</code>](https://github.com/openclaw/openclaw/commit/27fe099dbcfe43564961ea743fff337b5c4b843c)
+- [ ] [<code>feat(sessions): let administrators permanently purge an exact session (#218292)</code>](https://github.com/openclaw/openclaw/commit/eadf50c24b76adf3c5b24b37e9132863fd388ded)
+- [ ] [<code>fix: recognize newly installed skills on paired nodes (#218291)</code>](https://github.com/openclaw/openclaw/commit/d123db44a4a9ac55c2083eae97b9d55642f864c0)
+  - <sub>Keywords: <code>bin</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>fix: stop promising delivery for private harness replies</code>](https://github.com/openclaw/openclaw/commit/bd0420c433a4c4b95b6c5b7830ac67287f1ee8f4)
+- [ ] [<code>fix(telegram): keep canceled typing requests out of account cooldown (#217323)</code>](https://github.com/openclaw/openclaw/commit/2582411809c0a9842f5c8e8f139ec19dea43b275)
+- [ ] [<code>fix: keep Azure image generation on its configured API key (#218319)</code>](https://github.com/openclaw/openclaw/commit/f0386067ab22393693a5f7fc5c775764744b3e56)
+- [ ] [<code>improve: identify where completed chats get stuck</code>](https://github.com/openclaw/openclaw/commit/71e028c3f207a2258747650fcb7ea1ac6868896c)
+- [ ] [<code>fix: let Antigravity subagents and tool-limited chats use OpenClaw tools (#218262)</code>](https://github.com/openclaw/openclaw/commit/eb34baf8091f734e62460c226260befd6fb2f9d6)
+- [ ] [<code>fix(slack): return final answers to the DM after an acknowledgement (#218300)</code>](https://github.com/openclaw/openclaw/commit/f5b3af77cfb930fd6de7732a21763cede744a634)
+- [ ] [<code>fix: let /compact shrink Antigravity chats that use lossless-claw (#218139)</code>](https://github.com/openclaw/openclaw/commit/9d9ed3322ef79a8ca6ba28725ca0d9fada2f6545)
+- [ ] [<code>fix: let a mid-turn message stop the agent's remaining parallel tool calls (#218031)</code>](https://github.com/openclaw/openclaw/commit/b908424d53a333d48eca5afc4c1d05dc0f4c6754)
+- [ ] [<code>fix: stop replies on extra provider plugins failing as "plugin generation was superseded" (#218004)</code>](https://github.com/openclaw/openclaw/commit/38eb033700b446da1885a770cde5520b8d4eddc6)
+- [ ] [<code>fix: keep selected quotes on queued Telegram CLI replies (#218287)</code>](https://github.com/openclaw/openclaw/commit/45f10deec7892750e94f4b8ba0edecd3c93649c1)
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>fix: limit MCP clients to the tool names they were granted (#218313)</code>](https://github.com/openclaw/openclaw/commit/7ca94c2bb992a442da4f971d9473c5910df4dfcb)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>feat(sessions): detach opted-in archived cold sessions (#218304)</code>](https://github.com/openclaw/openclaw/commit/ec142a611005bee5aed61033975fce89a0429bf7)
+- [ ] [<code>feat: link to plugin categories and shelves on the Plugins page (#218219)</code>](https://github.com/openclaw/openclaw/commit/4878caeabf20cba0e2d9cf532b8e2d73d47be586)
+- [ ] [<code>fix(auto-reply): rebind queued follow-up thinking policies to the published generation (#216549)</code>](https://github.com/openclaw/openclaw/commit/7d4f39ae242dfff2183288cbccefaabd14e50721)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(slack): preserve context across rapid Agent View replies (#218331)</code>](https://github.com/openclaw/openclaw/commit/5836555f8cba29f117d27226fc50745946da0841)
+- [ ] [<code>fix: keep screenshots when forking an active Claude chat (#218323)</code>](https://github.com/openclaw/openclaw/commit/c557ed6f130cc47b753b46bdffe454e8d2548bdb)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: keep titles working in Codex-routed sessions (#218347)</code>](https://github.com/openclaw/openclaw/commit/01e724c5ca1d3fbef9a4910bef661428a1c7c81d)
+- [ ] [<code>fix(ai): keep pre-response call failures out of turn usage completeness (#218340)</code>](https://github.com/openclaw/openclaw/commit/16318024d693287a7a06e78b8fa958ef74cb86ed)
+- [ ] [<code>fix(agents): tell an agent polling a wake-armed command to stop after two empty polls (#218355)</code>](https://github.com/openclaw/openclaw/commit/b88e5a5ed03fe56914a74f5e555c7621a2b7448e)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(acpx): report live context occupancy and attemptUsage for native ACP turns (#214198)</code>](https://github.com/openclaw/openclaw/commit/b5045180d7147915d4d1bad68e819cbd92441c29)
+- [ ] [<code>fix(gateway): treat plugin install acceptedSurfaceAt re-stamps as reload no-ops (#218352)</code>](https://github.com/openclaw/openclaw/commit/574b4f053a8330ce7f2bc1bc73fdd69305135df5)
+- [ ] [<code>fix: keep the selected Claude account in plugin forks (#218317)</code>](https://github.com/openclaw/openclaw/commit/3924218be33169b522e3872917ef127ad00dd8e6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: restore Gateway CI coverage for reconnects and profile outages (#218322)</code>](https://github.com/openclaw/openclaw/commit/d10e86f77401b00e6515e845b7bf2a6fe403916e)
+- [ ] [<code>refactor(ui): route chat transcript scrollTop writes through one writer (#218221)</code>](https://github.com/openclaw/openclaw/commit/6f7d039ecafc40cea11e42ebeb6e425506cde5eb)
+- [ ] [<code>fix(sessions): preserve file-backed history during purge (#218351)</code>](https://github.com/openclaw/openclaw/commit/4a71df87d6a1134a8ce9d75c23026bd4a53d2053)
+- [ ] [<code>fix: keep subagent spawns working after a Gateway reload (#218333)</code>](https://github.com/openclaw/openclaw/commit/c18b34ed87b4a36cd94c758b8d23e3513c44bfa5)
+- [ ] [<code>fix: let admitted recaps and cron updates finish when access changes mid-run (#218365)</code>](https://github.com/openclaw/openclaw/commit/0c80766faf600852ef28627a7a5e813b82b58303)
+- [ ] [<code>refactor(ui): drop the near-bottom follow flag and restore's private frame loop (#218375)</code>](https://github.com/openclaw/openclaw/commit/b9ce75874b441e23dba378f919b3aadfbb130a3b)
 
 #### [pick-colour-picker](https://github.com/stuartlangridge/ColourPicker): [e3e4c2bcec5d7285425582b92bb564c74be2cf77 → HEAD](https://github.com/stuartlangridge/ColourPicker/compare/e3e4c2bcec5d7285425582b92bb564c74be2cf77...HEAD)
 
