@@ -304,6 +304,11 @@
 - [ ] [<code>device: remove the hotplug members of a master before freeing it</code>](https://git.openwrt.org/project/netifd.git/commit/bd6f4d48123b8056edbe93819bd398d52035cc7e)
 - [ ] [<code>device: add support for the Linux dummy device type</code>](https://git.openwrt.org/project/netifd.git/commit/680cf6bdc482596ec71d65804faf0cf9b6248b0f)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
+- [ ] [<code>Revert "interface-ip: skip offlink handling on point-to-point links"</code>](https://git.openwrt.org/project/netifd.git/commit/a51b1d36e4ca09ef2e3cc68d7d88f5de32977069)
+- [ ] [<code>system: add a query for point-to-point devices</code>](https://git.openwrt.org/project/netifd.git/commit/2a06409e72a4e1c696d224d1a4b74b548ba97e01)
+- [ ] [<code>interface-ip: guard the prefix of an offlink address by input device</code>](https://git.openwrt.org/project/netifd.git/commit/b35b59c6745913dd4029a75c86de02ce0fb04f0f)
+- [ ] [<code>interface-ip: add the link_prefix route attribute</code>](https://git.openwrt.org/project/netifd.git/commit/b15cc129192ba8637b9fcab18ce69de90734254c)
+- [ ] [<code>interface-ip: add no destination rule for an offlink address</code>](https://git.openwrt.org/project/netifd.git/commit/9cc9a5aa75fb138de1a4663bf7352d5a51327371)
 
 #### [ubus](https://git.openwrt.org/project/ubus.git): [60e04048a0e2f3e33651c19e62861b41be4c290f → HEAD](https://git.openwrt.org/project/ubus.git/compare/60e04048a0e2f3e33651c19e62861b41be4c290f...HEAD)
 
