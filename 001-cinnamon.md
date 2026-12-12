@@ -90,6 +90,8 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>util.js: Use Gdm.goto_login_session_sync() instead gdmflexiserver</code>](https://github.com/linuxmint/cinnamon/commit/9c633d3e73f66c451a2463491054b8409449e519)
 - [ ] [<code>inhibit@cinnamon.org: Fix broken applet sync (#14222)</code>](https://github.com/linuxmint/cinnamon/commit/f1e4ff2f34178613ad9e0aa12aef675c0c2637d6)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>cinnamon-screenshot: Flatten alpha before saving as JPEG</code>](https://github.com/linuxmint/cinnamon/commit/27cb3f564d9b98f17ec00a06541f0a4469f04846)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 
