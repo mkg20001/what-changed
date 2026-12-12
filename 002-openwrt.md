@@ -524,3 +524,5 @@
 - [ ] [<code>ustream-openssl: handle allocation failure in debug setup</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/8ba042d2f9acaa1b3614d0ac4e9d98f882cd152f)
 - [ ] [<code>ustream-openssl: report decodable error codes to notify_error</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/daedb1d3bb7dfa55905fd841ac10bd75f9426c8c)
 - [ ] [<code>ustream-mbedtls: use non-deprecated TLS version configuration API</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/cea28c5bc43ae80c3531c98f4e4dc67b7dcf0ebb)
+- [ ] [<code>ustream-mbedtls: add Mbed TLS 4.x support</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/9dc8f4ebf3d736dbcb50d474b73f11de696e32fa)
+  - <sub>Files: <code>CMakeLists.txt</code></sub>
