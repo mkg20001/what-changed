@@ -570,6 +570,18 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>chore: improve chat list item context menu UX</code>](https://github.com/krille-chan/fluffychat/commit/ff6db589433e6478807530fdc6fe0919eb1a6572)
 - [ ] [<code>feat: better room creation UX with invite list</code>](https://github.com/krille-chan/fluffychat/commit/5c9e383311b4e2e64a2455c1ef1f55ce03919e49)
+- [ ] [<code>chore: follow up iOS notifications</code>](https://github.com/krille-chan/fluffychat/commit/2c71e036e4838e69f8de03baed67e09a0a4efb00)
+- [ ] [<code>chore: follow up new spaces ux</code>](https://github.com/krille-chan/fluffychat/commit/552d7bb32c61d15b208cd541f046404dd7c07824)
+- [ ] [<code>fix: open chat on tap on iOS</code>](https://github.com/krille-chan/fluffychat/commit/ca57821697582bcd2f31c457aa25508314e308ee)
+- [ ] [<code>chore: follow up add localization for poll notifications</code>](https://github.com/krille-chan/fluffychat/commit/82a28eea3ce68a905421fef99c82c08473e6326d)
+- [ ] [<code>chore: follow up more NSE localizations</code>](https://github.com/krille-chan/fluffychat/commit/6fc85660b41b67599a8de7edac7c82afd2a50499)
+- [ ] [<code>Merge pull request #4115 from krille-chan/krille/minor-fixes-26-12-13</code>](https://github.com/krille-chan/fluffychat/commit/b07afe993a02eaf88051b95c6615e54a10574b61)
+  - <sub>Tags: <code>rc2.12.0-1</code></sub>
+- [ ] [<code>feat: enable iOS notification actions</code>](https://github.com/krille-chan/fluffychat/commit/d20c02b370571016b37a401d6aab388d0fd36088)
+- [ ] [<code>feat: enable notification actions for macOS</code>](https://github.com/krille-chan/fluffychat/commit/3f7e149b1e1c8449a9bde020ce877e3c5b0e7606)
+- [ ] [<code>feat: add profile pictures for notifications on macOS</code>](https://github.com/krille-chan/fluffychat/commit/1d3dcefedca2808511f591b772d4efa94ec74af0)
+- [ ] [<code>feat: enable web notifications</code>](https://github.com/krille-chan/fluffychat/commit/3f4586ca9e036fd357caecd8ecefbe46cc2dbf05)
+- [ ] [<code>refactor: minor notification improvements</code>](https://github.com/krille-chan/fluffychat/commit/21c40405560e7a73a3aa55ed1634c563707b667e)
 
 #### [fluffychat-web](https://github.com/krille-chan/fluffychat): [refs/tags/v2.11.5 → HEAD](https://github.com/krille-chan/fluffychat/compare/refs/tags/v2.11.5...HEAD)
 
@@ -738,6 +750,18 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>chore: improve chat list item context menu UX</code>](https://github.com/krille-chan/fluffychat/commit/ff6db589433e6478807530fdc6fe0919eb1a6572)
 - [ ] [<code>feat: better room creation UX with invite list</code>](https://github.com/krille-chan/fluffychat/commit/5c9e383311b4e2e64a2455c1ef1f55ce03919e49)
+- [ ] [<code>chore: follow up iOS notifications</code>](https://github.com/krille-chan/fluffychat/commit/2c71e036e4838e69f8de03baed67e09a0a4efb00)
+- [ ] [<code>chore: follow up new spaces ux</code>](https://github.com/krille-chan/fluffychat/commit/552d7bb32c61d15b208cd541f046404dd7c07824)
+- [ ] [<code>fix: open chat on tap on iOS</code>](https://github.com/krille-chan/fluffychat/commit/ca57821697582bcd2f31c457aa25508314e308ee)
+- [ ] [<code>chore: follow up add localization for poll notifications</code>](https://github.com/krille-chan/fluffychat/commit/82a28eea3ce68a905421fef99c82c08473e6326d)
+- [ ] [<code>chore: follow up more NSE localizations</code>](https://github.com/krille-chan/fluffychat/commit/6fc85660b41b67599a8de7edac7c82afd2a50499)
+- [ ] [<code>Merge pull request #4115 from krille-chan/krille/minor-fixes-26-12-13</code>](https://github.com/krille-chan/fluffychat/commit/b07afe993a02eaf88051b95c6615e54a10574b61)
+  - <sub>Tags: <code>rc2.12.0-1</code></sub>
+- [ ] [<code>feat: enable iOS notification actions</code>](https://github.com/krille-chan/fluffychat/commit/d20c02b370571016b37a401d6aab388d0fd36088)
+- [ ] [<code>feat: enable notification actions for macOS</code>](https://github.com/krille-chan/fluffychat/commit/3f7e149b1e1c8449a9bde020ce877e3c5b0e7606)
+- [ ] [<code>feat: add profile pictures for notifications on macOS</code>](https://github.com/krille-chan/fluffychat/commit/1d3dcefedca2808511f591b772d4efa94ec74af0)
+- [ ] [<code>feat: enable web notifications</code>](https://github.com/krille-chan/fluffychat/commit/3f4586ca9e036fd357caecd8ecefbe46cc2dbf05)
+- [ ] [<code>refactor: minor notification improvements</code>](https://github.com/krille-chan/fluffychat/commit/21c40405560e7a73a3aa55ed1634c563707b667e)
 > Dropped flutter - no appropriate URL found OrderedDict({'attr_path': 'flutter', 'home_url': 'https://flutter.dev', 'src_url': None, 'urls': None, 'kind': 'github', 'to_rev': 'HEAD', 'url': '', 'from_rev': ''})
 
 
@@ -50853,6 +50877,780 @@
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>refactor(process): remove remaining process source comments (#220248)</code>](https://github.com/openclaw/openclaw/commit/84b91de43c86710965168527040f5c50e3624010)
   - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(logging): remove remaining logging source comments (#220250)</code>](https://github.com/openclaw/openclaw/commit/380032279dc0e7e8ca3374742228f94aa51422c9)
+- [ ] [<code>refactor(outbound): remove remaining outbound source comments (#220252)</code>](https://github.com/openclaw/openclaw/commit/9d5a83b1f02dcdc09a5920e553f81362e20747fb)
+- [ ] [<code>refactor(cron): remove cron store source comments (#220262)</code>](https://github.com/openclaw/openclaw/commit/f025c0b91abc6736c2c8e94ce8e210334fdd076c)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cron): remove cron run store source comments (#220263)</code>](https://github.com/openclaw/openclaw/commit/807d3f97b3ce516cc65c54095b4f38e7fedf5c55)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cron): remove cron service scheduling source comments (#220266)</code>](https://github.com/openclaw/openclaw/commit/15b02b3a9767d15bb0f0deb4f336f87fa8910a03)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cron): remove cron service operations source comments (#220268)</code>](https://github.com/openclaw/openclaw/commit/4563341835bd1bd80fb00a64b20056c66a3e5eef)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cron): remove cron service runtime source comments (#220271)</code>](https://github.com/openclaw/openclaw/commit/a6b8645f5dadc924631c1036acd8a08b6275ca76)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: release waiting replies when a turn stops before its status is sent (#219880)</code>](https://github.com/openclaw/openclaw/commit/41f8c9cbc26ae081fa10eb00fda0d43abfd298a5)
+- [ ] [<code>refactor(cron): remove isolated cron run preparation source comments (#220273)</code>](https://github.com/openclaw/openclaw/commit/2dd691502641ca9476f999feefabc4d704b14f52)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cron): remove isolated cron run source comments (#220274)</code>](https://github.com/openclaw/openclaw/commit/e270eddb19ce8626e0e1b1f2d6be01b47c891abe)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cron): remove isolated cron agent source comments (#220277)</code>](https://github.com/openclaw/openclaw/commit/14691b62ee337fde37ab57d7d9d114219040f70e)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cron): remove cron execution paths source comments (#220278)</code>](https://github.com/openclaw/openclaw/commit/ada90a5be49436ec54d8143b0ebef17ea0420af6)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cron): remove cron session and delivery source comments (#220279)</code>](https://github.com/openclaw/openclaw/commit/6cbe7b2fc4d7b23ccaa54b387bf16d9ee960dc75)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cron): remove cron job and schedule contracts source comments (#220280)</code>](https://github.com/openclaw/openclaw/commit/79f5d75dcc1e69bca7252686bcc38b62883878e3)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cron): remove cron service entrypoint source comments (#220282)</code>](https://github.com/openclaw/openclaw/commit/95a6036c0cfa578c06d054a90ec1302a2ac33d71)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(cron): remove cron runtime source comments (#220284)</code>](https://github.com/openclaw/openclaw/commit/f597f21505ea614084c5f4903c3151672a51d8ff)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(secrets): remove secret store source comments (#220286)</code>](https://github.com/openclaw/openclaw/commit/8160e9eecd4ccc103a1e2e92f3a8a3e98f2355e9)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(secrets): remove credential runtime routing source comments (#220287)</code>](https://github.com/openclaw/openclaw/commit/030476cade7ef72dc1290efd73dcc8af45441b2b)
+- [ ] [<code>refactor(secrets): remove credential runtime source comments (#220290)</code>](https://github.com/openclaw/openclaw/commit/4ad0db4c556d5ff90ee65f14414022d997dc5667)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(secrets): remove secret resolution source comments (#220292)</code>](https://github.com/openclaw/openclaw/commit/7bfe5e1f2b56a24357654c452993bcd045aa5553)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(secrets): remove secret management source comments (#220294)</code>](https://github.com/openclaw/openclaw/commit/1f49508e80c204979357ea21c48097e342b522c0)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(node): remove node worker workspace source comments (#220295)</code>](https://github.com/openclaw/openclaw/commit/72717eac07799dabe1c8b4089a2cbcc04d6bb4d8)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(node): remove node worker lifecycle source comments (#220297)</code>](https://github.com/openclaw/openclaw/commit/4945e5c4db9de915b1248a6dfb46e4889b38a728)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(node): remove node worker source comments (#220298)</code>](https://github.com/openclaw/openclaw/commit/e4189dc01461ea99765ad67a8b97eed5302fc335)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(node): remove node invocation source comments (#220299)</code>](https://github.com/openclaw/openclaw/commit/97c9f2120f545fb2da23d18be9abaf996a5e85be)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(node): remove node host connection source comments (#220300)</code>](https://github.com/openclaw/openclaw/commit/94d3f8f715fc8c86a7c39de504e3bf1427b85279)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(node): remove node host runtime source comments (#220301)</code>](https://github.com/openclaw/openclaw/commit/5fea12e1daad8f9709d47591c9bd34f441dc39c3)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: let Antigravity chats use show_widget and every other OpenClaw tool (#220021)</code>](https://github.com/openclaw/openclaw/commit/52d036416a7e1c3a4e2f9bc0511f278221070f09)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(secrets): remove secret egress proxy source comments (#220302)</code>](https://github.com/openclaw/openclaw/commit/70c5e800f256f4f87d16f2c8370cb72af57824cb)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(cron): remove remaining cron source comments (#220303)</code>](https://github.com/openclaw/openclaw/commit/e6334e96ec63e5412f3336257fbd06f8afa619df)
+- [ ] [<code>refactor(secrets): remove remaining secret management source comments (#220304)</code>](https://github.com/openclaw/openclaw/commit/f0b9e6cd0833119c19c99508cc1eb62f85daaa05)
+- [ ] [<code>refactor(node): remove remaining node host source comments (#220305)</code>](https://github.com/openclaw/openclaw/commit/e5a257e35868e49af21ea9e49ef2425c43da1a25)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>test(ui): remove duplicate New Session project retry e2e (#219856)</code>](https://github.com/openclaw/openclaw/commit/1391a41282daf8284ceff2dc99da0e27f9291333)
+- [ ] [<code>refactor: simplify how CLI turns resume and finish replies (#220073)</code>](https://github.com/openclaw/openclaw/commit/06f58d06a6682d5b8fb17bccd710e0a7329cf2bd)
+- [ ] [<code>fix(github): keep concurrent public searches responsive (#220211)</code>](https://github.com/openclaw/openclaw/commit/a9fafb05b5bfb535a78c1fe92709fc3457b3f5e0)
+- [ ] [<code>refactor(config): remove configuration schema source comments (#220308)</code>](https://github.com/openclaw/openclaw/commit/c2bd21f7e04fee3ea42b8d22961b77b28c6fd3ae)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(config): remove configuration validators source comments (#220310)</code>](https://github.com/openclaw/openclaw/commit/720e415c2ac6edc8f2906e22f275367078afa424)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(config): remove configuration types source comments (#220311)</code>](https://github.com/openclaw/openclaw/commit/80b0ae2d99a9e18a86d43038d8b0e5b0aad52e20)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(config): remove configuration entrypoint source comments (#220312)</code>](https://github.com/openclaw/openclaw/commit/acdad76a3b0add26bd55bcef49a416160ffafa99)
+- [ ] [<code>refactor(config): remove configuration writes source comments (#220314)</code>](https://github.com/openclaw/openclaw/commit/5c3d13b5883026e8d1f032cc2a49e0ceced9e3d4)
+- [ ] [<code>fix(release): stop rechecking accepted child receipts during FRV (#216507)</code>](https://github.com/openclaw/openclaw/commit/c3989f02ecf3f9ee25413ea7142b5ce0c0aba0c5)
+  - <sub>Keywords: <code>bin</code> <code>exec</code></sub>
+- [ ] [<code>refactor(config): remove configuration reads and observation source comments (#220316)</code>](https://github.com/openclaw/openclaw/commit/181d96be7f642698f173610744f463875c29da67)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(config): remove configuration IO source comments (#220317)</code>](https://github.com/openclaw/openclaw/commit/0f1e6a18044367f0df7c9f5ff06f17ddfa4d2093)
+- [ ] [<code>fix(release): avoid Docker ZIP transfers during receipt recovery (#216233)</code>](https://github.com/openclaw/openclaw/commit/955add623c7ea9e67a23ea62b11960f21a16f4a7)
+- [ ] [<code>refactor(config): remove configuration validation and migrations source comments (#220318)</code>](https://github.com/openclaw/openclaw/commit/6fcb4d8a6217dafb51d0a21791505d0c10dc1521)
+  - <sub>Keywords: <code>bin</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(config): remove configuration mutations source comments (#220319)</code>](https://github.com/openclaw/openclaw/commit/aafc08b552ddc98b1e5f97d0f295b743683ea2fc)
+- [ ] [<code>refactor(config): remove configuration includes and source resolution source comments (#220321)</code>](https://github.com/openclaw/openclaw/commit/0ba7c81539e33730bdc76905a703497b7f29dca5)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(config): remove plugin and channel configuration source comments (#220323)</code>](https://github.com/openclaw/openclaw/commit/9a989d5a7ecf64142e2f3bf0d4164d6ac1f8dc5c)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(config): remove runtime configuration state source comments (#220324)</code>](https://github.com/openclaw/openclaw/commit/629cb02cdb9812383c3d102090d2ab80087412c1)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>fix: keep workspace file links the attachment policy rejects openable in chat (#220009)</code>](https://github.com/openclaw/openclaw/commit/5eb0dd008febfa655ea65d2bbc2b2715a0694ff4)
+- [ ] [<code>refactor(config): remove model configuration source comments (#220325)</code>](https://github.com/openclaw/openclaw/commit/3a52daa60e48519e996f99acc2240069ab1be54b)
+- [ ] [<code>refactor(config): remove feature configuration source comments (#220326)</code>](https://github.com/openclaw/openclaw/commit/08969339859afc1f1bcc725626c569405cb6a5b2)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>improve: shrink translation files and CI checkouts (#220195)</code>](https://github.com/openclaw/openclaw/commit/0e2d0aaeb55558b12653970c62fd5e9ed0842f73)
+- [ ] [<code>refactor(config): remove configuration helpers source comments (#220327)</code>](https://github.com/openclaw/openclaw/commit/ae7ea490075ff5fce44da352ba257f5f8dbcecf8)
+- [ ] [<code>refactor(sessions): remove session controller operations source comments (#220328)</code>](https://github.com/openclaw/openclaw/commit/f8b427a84440144b4b306be703bf9fd741f2822b)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session controller fixtures source comments (#220329)</code>](https://github.com/openclaw/openclaw/commit/16654edc44668e0edfb9a1f7010a8ddd75f4c1a3)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session controller source comments (#220331)</code>](https://github.com/openclaw/openclaw/commit/10db42f263335413f6bba72d3a4074f84f09fa2a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(ci): clear Settings asset and Markdown lint failures (#220203)</code>](https://github.com/openclaw/openclaw/commit/e13b01402dae11aff856176699af2f038929c1df)
+- [ ] [<code>refactor(sessions): remove session state and turns source comments (#220333)</code>](https://github.com/openclaw/openclaw/commit/736568edafbe4d5f6aa15bec6a9821784e915fa2)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session message and transcript source comments (#220334)</code>](https://github.com/openclaw/openclaw/commit/15677e00d962ffa02af0d0691a2e8d78d959b445)
+- [ ] [<code>refactor(sessions): remove session runtime source comments (#220335)</code>](https://github.com/openclaw/openclaw/commit/b6b4427844d5d16013c60d23d9f2c48d24a5f137)
+- [ ] [<code>fix(ci): reduce Plugin Prerelease queueing during Full Release Validation (#217213)</code>](https://github.com/openclaw/openclaw/commit/df65e901da3b408f956ac4906a42ba870c32f1c8)
+- [ ] [<code>refactor(sessions): remove session helpers source comments (#220336)</code>](https://github.com/openclaw/openclaw/commit/862e3c3586ed4911c3ded0a75729da7a37ef57bd)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(config): remove remaining configuration source comments (#220337)</code>](https://github.com/openclaw/openclaw/commit/12bd0d06c1c5e5a738303cdf1dc8f333964155d1)
+- [ ] [<code>refactor(sessions): remove remaining session source comments (#220338)</code>](https://github.com/openclaw/openclaw/commit/3cadfbe3f45429ee785c6804714f5036b589ab8c)
+- [ ] [<code>fix(sandbox): drain remote upload input to EOF (#219315)</code>](https://github.com/openclaw/openclaw/commit/8263fbc31ecf2b1e24b0294da7b410db46a39e10)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>fix(lint): restore cron SQL guardrail directives (#220345)</code>](https://github.com/openclaw/openclaw/commit/5cf3d986e5a8b452e547376ddc5cfd3eeb883ef5)
+- [ ] [<code>refactor(sessions): remove SQLite accessor transcripts source comments (#220343)</code>](https://github.com/openclaw/openclaw/commit/d3df4733bfb78f8d1c613277c970b16f6f6ea19a)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sessions): remove SQLite accessor entry operations source comments (#220347)</code>](https://github.com/openclaw/openclaw/commit/47a6a808f0568717e92f4c1fb487d66ae8b5f2f8)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove SQLite accessor maintenance and reclamation source comments (#220348)</code>](https://github.com/openclaw/openclaw/commit/1c45a1f64a8de68ba6f4cdf74fb1f2b5f2c263c6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove SQLite accessor history and archives source comments (#220349)</code>](https://github.com/openclaw/openclaw/commit/a2afd8f7dfdb658056afae19dd1834d1d3c624f3)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(sessions): remove SQLite accessor workers and storage boundaries source comments (#220350)</code>](https://github.com/openclaw/openclaw/commit/01ba7f8e96a2cfafdbfa3ae22d097e32003d50b7)
+- [ ] [<code>refactor(sessions): remove SQLite accessor lifecycle and authority source comments (#220351)</code>](https://github.com/openclaw/openclaw/commit/fd054ba62068e696beedc073cf39bc22fd00ad2f)
+  - <sub>Keywords: <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sessions): remove SQLite accessor routing and session metadata source comments (#220352)</code>](https://github.com/openclaw/openclaw/commit/05aead6f4300355b302a22fd95963a04b8b1add7)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(sessions): remove SQLite accessor data reads and writes source comments (#220353)</code>](https://github.com/openclaw/openclaw/commit/a72daad2b49e110d855d5a1ab8ef4e99704673fe)
+- [ ] [<code>refactor(sessions): remove session accessor APIs and fixtures source comments (#220354)</code>](https://github.com/openclaw/openclaw/commit/d77b04f2880a09a61a4b8072b2a68c04aea02652)
+- [ ] [<code>refactor(sessions): remove transcript reconciliation and hydration source comments (#220355)</code>](https://github.com/openclaw/openclaw/commit/62810810b3148b2d2c7ec3e31a568f126d8c800f)
+- [ ] [<code>refactor(sessions): remove transcript retrieval and search source comments (#220357)</code>](https://github.com/openclaw/openclaw/commit/a236218111028cc3349d9569d254e5934cdfffc4)
+- [ ] [<code>refactor(sessions): remove transcript writing and encoding source comments (#220358)</code>](https://github.com/openclaw/openclaw/commit/f6b3bdfefe81589a1440aa8816bc6f8f35bd4cbb)
+- [ ] [<code>refactor(sessions): remove transcript storage contracts (1 of 2) source comments (#220361)</code>](https://github.com/openclaw/openclaw/commit/c8b343f48c49648757ef259c6d615d2b3da80eb4)
+- [ ] [<code>refactor(sessions): remove transcript storage contracts (2 of 2) source comments (#220364)</code>](https://github.com/openclaw/openclaw/commit/5cc172e7d4882f43fb8e2e3ead9f5bcc662dd277)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session actor state and commands source comments (#220365)</code>](https://github.com/openclaw/openclaw/commit/4aa7bb572f33fed6230d3048b194ce0581f9d6ca)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session actor storage and projection (1 of 2) source comments (#220367)</code>](https://github.com/openclaw/openclaw/commit/c57efa94d70c544cdd2a8c21a06c982dcbec77d8)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session actor storage and projection (2 of 2) source comments (#220368)</code>](https://github.com/openclaw/openclaw/commit/cb86b64ec63fc18b6b8696641da339d48d1b8773)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session actors and fixtures source comments (#220369)</code>](https://github.com/openclaw/openclaw/commit/cc76d74113b0e5a3d864ce1a057f183597938583)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session entry creation and updates source comments (#220370)</code>](https://github.com/openclaw/openclaw/commit/92e4893b59c091c956cf8350e10abc35356123e8)
+- [ ] [<code>refactor(sessions): remove session entry reads and metadata (1 of 2) source comments (#220371)</code>](https://github.com/openclaw/openclaw/commit/58291729f526034a104436b29df02c5b031dfded)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session entry reads and metadata (2 of 2) source comments (#220372)</code>](https://github.com/openclaw/openclaw/commit/a5c5c73d8767d3adf30fb4943b16b04b1e9dfa9e)
+- [ ] [<code>refactor(sessions): remove session cold storage source comments (#220373)</code>](https://github.com/openclaw/openclaw/commit/c3fe46a5483c27d7ddd3444805ac1c11005cb09e)
+- [ ] [<code>refactor(sessions): remove session pending input state source comments (#220374)</code>](https://github.com/openclaw/openclaw/commit/77c2e08214265c87a290a9fea63f28c1df53862a)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(sessions): remove session history and archival source comments (#220375)</code>](https://github.com/openclaw/openclaw/commit/3cbf739486d34e22dd375c476d33058a777ca2b5)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sessions): remove session cleanup and storage budgets source comments (#220376)</code>](https://github.com/openclaw/openclaw/commit/ad83b753459b694237e9bc2af6f5a78ca1329c80)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session turns and messages (1 of 2) source comments (#220378)</code>](https://github.com/openclaw/openclaw/commit/b594b416bb3617a6ace99774ef91032cebb3b24d)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sessions): remove session turns and messages (2 of 2) source comments (#220379)</code>](https://github.com/openclaw/openclaw/commit/0409db3f400d9d0a9e174d97f82fcb436f8427a6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session store migration and startup (1 of 2) source comments (#220382)</code>](https://github.com/openclaw/openclaw/commit/dc2d0b58a7106e3dd612ad0907654406ec364d61)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session store migration and startup (2 of 2) source comments (#220383)</code>](https://github.com/openclaw/openclaw/commit/cb1b039955334529ff3873abff0bf6403d82bd48)
+- [ ] [<code>refactor(sessions): remove conversation routing and delivery state source comments (#220385)</code>](https://github.com/openclaw/openclaw/commit/c002cbc5e8f4432a31af98e75d0728363440bba8)
+- [ ] [<code>fix(plugins): enable forced reinstalls of uninstalled plugins (#218865)</code>](https://github.com/openclaw/openclaw/commit/51b299e6cb46e6c61855b108637ad488a22049dd)
+- [ ] [<code>refactor(sessions): remove session identity and creation (1 of 2) source comments (#220389)</code>](https://github.com/openclaw/openclaw/commit/be36bef0943edc55a798ae05dc7b8a139f855027)
+- [ ] [<code>refactor(sessions): remove session identity and creation (2 of 2) source comments (#220391)</code>](https://github.com/openclaw/openclaw/commit/de41ed87e5b1decc4dccf7bdff0f5872a91186cf)
+- [ ] [<code>fix(gateway): keep the Gateway running while drift targets are unresolved (#218846)</code>](https://github.com/openclaw/openclaw/commit/62af326a0dc902c8083867e815a28a6ef53f1945)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove session storage helpers (1 of 2) source comments (#220393)</code>](https://github.com/openclaw/openclaw/commit/fe6f42cee49e3942fefd9d1d1580510e02383f32)
+- [ ] [<code>refactor(sessions): remove session storage helpers (2 of 2) source comments (#220395)</code>](https://github.com/openclaw/openclaw/commit/b217a32aa89281f1d6618de5519256cb12daffc7)
+- [ ] [<code>refactor(sessions): remove storage helpers and adjacent records (1 of 2) source comments (#220398)</code>](https://github.com/openclaw/openclaw/commit/383c6748216d52f321c78b28545928c3baa88ecd)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sessions): remove storage helpers and adjacent records (2 of 2) source comments (#220401)</code>](https://github.com/openclaw/openclaw/commit/99f2fa9748a2c4590fcaa9c9f971cb6952c8852e)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sessions): name the cold-storage budget rule (#220403)</code>](https://github.com/openclaw/openclaw/commit/6326d9cf2238142c40a899bb70b08834dde05a18)
+- [ ] [<code>refactor(commands): remove Doctor configuration source comments (#220408)</code>](https://github.com/openclaw/openclaw/commit/c68c9bb066bff22f1dd74131bd3a99a0286ff2f9)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor session repair (1 of 3) source comments (#220409)</code>](https://github.com/openclaw/openclaw/commit/23ef718460c15c454e53a891a1a0dc0ba473d1bd)
+- [ ] [<code>refactor(commands): remove Doctor session repair (2 of 3) source comments (#220411)</code>](https://github.com/openclaw/openclaw/commit/aed1da850bb4ff0a6c98adabf3c817fd4df8824f)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor session repair (3 of 3) source comments (#220412)</code>](https://github.com/openclaw/openclaw/commit/5e87443aca40be31d3630f689506cad6ac97da3b)
+- [ ] [<code>refactor(commands): remove Doctor maintenance and recovery source comments (#220413)</code>](https://github.com/openclaw/openclaw/commit/bd7db31f622dd4e1ec815106cd916959977577c0)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor database and migration (1 of 2) source comments (#220416)</code>](https://github.com/openclaw/openclaw/commit/651eaa58c94bdda744ad883a9d5ad9ec468752ad)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor database and migration (2 of 2) source comments (#220419)</code>](https://github.com/openclaw/openclaw/commit/e0217c379dd419406eb93ee09e0df7d64774a65f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor authentication and gateway (1 of 2) source comments (#220422)</code>](https://github.com/openclaw/openclaw/commit/e3f76aa7f177e760c72a57013b97cc32b0e5d79c)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor authentication and gateway (2 of 2) source comments (#220425)</code>](https://github.com/openclaw/openclaw/commit/04f4d639e645e0b9fdb77948a6d1ee13ccdf4a72)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor agent, model, and memory source comments (#220427)</code>](https://github.com/openclaw/openclaw/commit/adc9cfdbcfea9aebce0e17a8fd840ca70af80986)
+- [ ] [<code>refactor(commands): remove Doctor update and installation source comments (#220428)</code>](https://github.com/openclaw/openclaw/commit/e58b7515fb720ba4a2aaeb6efc3cc3d600d47ab4)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor lint commands source comments (#220430)</code>](https://github.com/openclaw/openclaw/commit/d5ebdd2615f4f5309cb5c3440cd55db0ef3b12df)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor legacy configuration adapters (1 of 2) source comments (#220433)</code>](https://github.com/openclaw/openclaw/commit/fec6ad73cca27957e6aabd5acaea68fac4bb0785)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor legacy configuration adapters (2 of 2) source comments (#220434)</code>](https://github.com/openclaw/openclaw/commit/63a5d45d48c75e3b63cc5030be18655e13a9e347)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor plugin repair adapters (1 of 2) source comments (#220436)</code>](https://github.com/openclaw/openclaw/commit/8775158013e2da92d669b7cc90fa0328c941dc9e)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor plugin repair adapters (2 of 2) source comments (#220438)</code>](https://github.com/openclaw/openclaw/commit/d31068e3bccd5e9594d237d9c5eb6fda8a0e3b0f)
+- [ ] [<code>refactor(commands): remove Doctor shared repair helpers (1 of 2) source comments (#220440)</code>](https://github.com/openclaw/openclaw/commit/3a991b6bddc777d676b0ce5d8e8ea39a3c20e1e7)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor shared repair helpers (2 of 2) source comments (#220443)</code>](https://github.com/openclaw/openclaw/commit/b2b26869d857c1548b5ef339baa8506664c9a901)
+  - <sub>Keywords: <code>bin</code> <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor cron repair source comments (#220447)</code>](https://github.com/openclaw/openclaw/commit/196f00a80feae9057aec7a5eb0a217ffbef5f820)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor command handlers (1 of 2) source comments (#220449)</code>](https://github.com/openclaw/openclaw/commit/f0f642fb6326f153cd85709ae2286021f0b4b532)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove Doctor command handlers (2 of 2) source comments (#220451)</code>](https://github.com/openclaw/openclaw/commit/316c31de05c022f4fb6f223f2f7f67de70911c3c)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(commands): remove onboarding commands (1 of 2) source comments (#220453)</code>](https://github.com/openclaw/openclaw/commit/010a466c06f6d6d21b3c2c203ba917ccab92fca3)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove onboarding commands (2 of 2) source comments (#220455)</code>](https://github.com/openclaw/openclaw/commit/5f20fe503cf9f37cfe45d5a5c026df12d974eb46)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove model commands (1 of 2) source comments (#220457)</code>](https://github.com/openclaw/openclaw/commit/155e2920401f0fdb78be234fb4a19daef07bdea8)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove model commands (2 of 2) source comments (#220460)</code>](https://github.com/openclaw/openclaw/commit/648a774de8a7dd1b265f493afa3c966d703ddd96)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove status and health commands (1 of 2) source comments (#220462)</code>](https://github.com/openclaw/openclaw/commit/ee4a5235a7123afbb57dda3a8be48f38b7bd1a47)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove status and health commands (2 of 2) source comments (#220463)</code>](https://github.com/openclaw/openclaw/commit/acc84a6ef5cdbd3de406fafcff5e5286144bd3a3)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove agent and session commands (1 of 2) source comments (#220465)</code>](https://github.com/openclaw/openclaw/commit/11ddeef57db15588c723c11facafb47f1781735d)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove agent and session commands (2 of 2) source comments (#220467)</code>](https://github.com/openclaw/openclaw/commit/7f79f659c0c20f80cc940de88647f4959a12bca8)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove channel commands and setup source comments (#220470)</code>](https://github.com/openclaw/openclaw/commit/99f26bfb60d598679494f4085a6aa4ad2828b69f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove backup and migration commands (1 of 2) source comments (#220472)</code>](https://github.com/openclaw/openclaw/commit/cd99e4298fe287d44ec86580ad74aabb2abed0b0)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(commands): remove backup and migration commands (2 of 2) source comments (#220473)</code>](https://github.com/openclaw/openclaw/commit/7a003da85f4b069eb863c668eb0bc95a2e0ecdd1)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove gateway and daemon commands source comments (#220474)</code>](https://github.com/openclaw/openclaw/commit/b7fb1913e623ddd095148a6d7b3a6c638f649f49)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(commands): remove update and installation commands source comments (#220476)</code>](https://github.com/openclaw/openclaw/commit/f5bd10ba6c4723d18bdd26d1575efca46a31c0c9)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(commands): remove command helpers and fixtures source comments (#220478)</code>](https://github.com/openclaw/openclaw/commit/ea8b9a4c71b65a210b64140c1a8de58060bdb8f9)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater status and reporting source comments (#220482)</code>](https://github.com/openclaw/openclaw/commit/0e89cdee6e4dd3669cfa4de49ff2b77309bcb2f6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater database validation and rollback source comments (#220486)</code>](https://github.com/openclaw/openclaw/commit/1ca07122dd7a156e1ce685f4eb683dad521e136a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater recovery and cleanup source comments (#220488)</code>](https://github.com/openclaw/openclaw/commit/ee08e27e594ec89e9392922c2875e134c92de1e2)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater package and install flows source comments (#220489)</code>](https://github.com/openclaw/openclaw/commit/f7b9820f51751f32321906843f65b34d4d74b2c9)
+  - <sub>Keywords: <code>bin</code> <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater activation and finalization (1 of 2) source comments (#220490)</code>](https://github.com/openclaw/openclaw/commit/b6eae09a6ef03a3842ef559a14a9f02140ccf167)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater activation and finalization (2 of 2) source comments (#220493)</code>](https://github.com/openclaw/openclaw/commit/30dfb709550e580f6b0bd23ebec5256f9d77f946)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove updater execution and compatibility (1 of 2) source comments (#220494)</code>](https://github.com/openclaw/openclaw/commit/ad6aaa9c3c3e37eb0b6f401ab1f0fbc000b57fc0)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(cli): remove updater execution and compatibility (2 of 2) source comments (#220496)</code>](https://github.com/openclaw/openclaw/commit/d045c1560ffdde04ed16d6b6ef9d103a8f8fe231)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove legacy updater bridge (1 of 4) source comments (#220498)</code>](https://github.com/openclaw/openclaw/commit/7eb189f2a84c480a00a60d5b58025590bf199e78)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cli): remove legacy updater bridge (2 of 4) source comments (#220500)</code>](https://github.com/openclaw/openclaw/commit/de410988e00f501fcd9a91a4aa5df06073522670)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(cli): remove legacy updater bridge (3 of 4) source comments (#220503)</code>](https://github.com/openclaw/openclaw/commit/dfdeea6890f3ceb0c4b524c4317bc27a5fbc26e8)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cli): remove legacy updater bridge (4 of 4) source comments (#220506)</code>](https://github.com/openclaw/openclaw/commit/d12e78bdefefdb2ba13051d05de9929e8cc5d6ed)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cli): remove Gateway CLI (1 of 2) source comments (#220508)</code>](https://github.com/openclaw/openclaw/commit/30a3ec8f2d88915036dd2431ab5aa0b6771c6dfa)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove Gateway CLI (2 of 2) source comments (#220509)</code>](https://github.com/openclaw/openclaw/commit/e640a56bdd716ec803efa94a5af34612a762ed10)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove daemon CLI (1 of 2) source comments (#220510)</code>](https://github.com/openclaw/openclaw/commit/9cf046a5e32484b142a154a417a5ebecf4fe1bb3)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cli): remove daemon CLI (2 of 2) source comments (#220512)</code>](https://github.com/openclaw/openclaw/commit/ce3f1ae64ac04bcf157024b6f53b90d7db232021)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cli): remove CLI program and command registration (1 of 2) source comments (#220513)</code>](https://github.com/openclaw/openclaw/commit/64dd386c21ec6347af9f6d80d51cd47c2a840f2b)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove CLI program and command registration (2 of 2) source comments (#220515)</code>](https://github.com/openclaw/openclaw/commit/76537a2dc7a6f8de1a3652039226c3b13aad8d0e)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove plugin and skill CLI (1 of 2) source comments (#220518)</code>](https://github.com/openclaw/openclaw/commit/288564b0040c28d4ee817bc8b54be898165a1de4)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cli): remove plugin and skill CLI (2 of 2) source comments (#220520)</code>](https://github.com/openclaw/openclaw/commit/dd6ff597595ba32ce36743919724b13acfbbc484)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove configuration and profiles CLI source comments (#220523)</code>](https://github.com/openclaw/openclaw/commit/57e980d2232972c746f785eca31c896f94b31a4f)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cli): remove capability, exec, and process CLI (1 of 2) source comments (#220525)</code>](https://github.com/openclaw/openclaw/commit/a9186f64539a86898035171ea269a498d2f9f4ba)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(cli): remove capability, exec, and process CLI (2 of 2) source comments (#220526)</code>](https://github.com/openclaw/openclaw/commit/bcfa9b80bdeaba020c640ac6ce68172f7e4b3300)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cli): remove connections, devices, and messaging CLI (1 of 2) source comments (#220527)</code>](https://github.com/openclaw/openclaw/commit/dbc242fb05d162d128b49835a72566e0dbcf5aac)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove connections, devices, and messaging CLI (2 of 2) source comments (#220528)</code>](https://github.com/openclaw/openclaw/commit/8f9f46464ec89b18af2aa14238e35afa6a0edc20)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove update, cron, and state CLI (1 of 2) source comments (#220529)</code>](https://github.com/openclaw/openclaw/commit/22c6081a3e1ad171ac50750906a8f0197e728983)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(cli): remove update, cron, and state CLI (2 of 2) source comments (#220530)</code>](https://github.com/openclaw/openclaw/commit/32f5bb778754797daef9f0c7b4c69e6e3f7bde67)
+  - <sub>Keywords: <code>bin</code> <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove CLI help, logging, and command output (1 of 2) source comments (#220531)</code>](https://github.com/openclaw/openclaw/commit/63c393c30fe07cd064dd76ccff35a097f920fb55)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cli): remove CLI help, logging, and command output (2 of 2) source comments (#220532)</code>](https://github.com/openclaw/openclaw/commit/dfa2c6d6a2af4637183f8dca3037cfd82fc09d32)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(cli): remove CLI helpers and fixtures (1 of 3) source comments (#220533)</code>](https://github.com/openclaw/openclaw/commit/1d11e8b69e4c2b07b49df66feebfb6caa3af44d1)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(cli): remove CLI helpers and fixtures (2 of 3) source comments (#220535)</code>](https://github.com/openclaw/openclaw/commit/27bac8ccfa999228b269a4d3b9763b731d243639)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(cli): remove CLI helpers and fixtures (3 of 3) source comments (#220539)</code>](https://github.com/openclaw/openclaw/commit/734b90777115ed796e43a73399d432eeee92e9b3)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(process): simplify command shutdown and output accounting (#219888)</code>](https://github.com/openclaw/openclaw/commit/51d94e770e25568d1c81fedbe4f3d5a5fa155270)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin manifest parsing and validation source comments (#220546)</code>](https://github.com/openclaw/openclaw/commit/01d577116df49f84a31990a701d4669215c24005)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin loader source comments (#220547)</code>](https://github.com/openclaw/openclaw/commit/cade12c94a29ee2b5481218e75a15b2784be6adc)
+- [ ] [<code>refactor(plugins): remove plugin registry source comments (#220548)</code>](https://github.com/openclaw/openclaw/commit/1d5ebefcfdae810050977f2d8c007c20151becf6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin discovery and activation source comments (#220549)</code>](https://github.com/openclaw/openclaw/commit/f04ad196ebaaf7987fe6a62ebaa8af9400fd04b3)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove bundled plugin discovery and contracts (1 of 2) source comments (#220551)</code>](https://github.com/openclaw/openclaw/commit/d01b0204c52080d0b4a358f14a2236495b7754c9)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove bundled plugin discovery and contracts (2 of 2) source comments (#220552)</code>](https://github.com/openclaw/openclaw/commit/0da1393b6ec14d561cbfcbdef7a9025415194852)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin installation (1 of 2) source comments (#220553)</code>](https://github.com/openclaw/openclaw/commit/2394d6e3a1312c019414ca2027c2778a318e917f)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin installation (2 of 2) source comments (#220554)</code>](https://github.com/openclaw/openclaw/commit/45ffb66953543bc2ebc69d1f83330f2ee7bc5d3c)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove installed plugin metadata source comments (#220555)</code>](https://github.com/openclaw/openclaw/commit/33882d48e88fc86221670154e47691031daeb704)
+- [ ] [<code>refactor(plugins): remove plugin updates and recovery (1 of 2) source comments (#220556)</code>](https://github.com/openclaw/openclaw/commit/91742a85117475de9ec6b00d63a79456f9f2e352)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>feat(control-ui): edit allowed hosts without re-entering a protected secret (#219357)</code>](https://github.com/openclaw/openclaw/commit/a7f7489f51ae5f28a9c0b1feaa814fe70e38ad75)
+- [ ] [<code>refactor(plugins): remove plugin updates and recovery (2 of 2) source comments (#220558)</code>](https://github.com/openclaw/openclaw/commit/c69089934bebd3cea9d67b8f5e10b5be26178b18)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove provider authentication source comments (#220560)</code>](https://github.com/openclaw/openclaw/commit/80122852edbc5fab210cd0ec0acf8efc53ab7bc1)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove provider catalog discovery and metadata source comments (#220561)</code>](https://github.com/openclaw/openclaw/commit/2f2417061c6759111561a97e858d7e3f559a7ab7)
+  - <sub>Keywords: <code>subprocess</code></sub>
+- [ ] [<code>refactor(plugins): remove provider runtime and policy (1 of 2) source comments (#220562)</code>](https://github.com/openclaw/openclaw/commit/629d48a77dbb5dcb75d2ed45a9e4cbbd2af7a1d1)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove provider runtime and policy (2 of 2) source comments (#220564)</code>](https://github.com/openclaw/openclaw/commit/73a50ddf0405f901b2b4b19239f9581d58266591)
+- [ ] [<code>refactor(plugins): remove plugin source and provenance source comments (#220565)</code>](https://github.com/openclaw/openclaw/commit/e37cef1a6d534200478ac77b9899b889982b9a90)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin generation and instances source comments (#220566)</code>](https://github.com/openclaw/openclaw/commit/41604783892742d80d205d1fb6a63e657bba3128)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin metadata and module loading (1 of 2) source comments (#220567)</code>](https://github.com/openclaw/openclaw/commit/f1f1d149e3f1f5315e3665468ded8094ead4f5c2)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin metadata and module loading (2 of 2) source comments (#220568)</code>](https://github.com/openclaw/openclaw/commit/661e955f438bf100fb8a3ba67de6573ebd39d26d)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin runtime, scope, and lifecycle source comments (#220569)</code>](https://github.com/openclaw/openclaw/commit/24a87546ddb5298d54cf108297bd492eff4fb2ad)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin runtime services (1 of 2) source comments (#220573)</code>](https://github.com/openclaw/openclaw/commit/4375fa505afb2cd61c2d81ed54c6201405222550)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin runtime services (2 of 2) source comments (#220575)</code>](https://github.com/openclaw/openclaw/commit/fb782baae231c3d52a0f2c54b9c1f0d5c0f77fc5)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin API types and entrypoints (1 of 2) source comments (#220577)</code>](https://github.com/openclaw/openclaw/commit/bf78f5ab3241e734c50a53429112ac99ca2f3193)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin API types and entrypoints (2 of 2) source comments (#220579)</code>](https://github.com/openclaw/openclaw/commit/2b73f873ba5d443c25015b700604d09926aeed80)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin boundaries and fixtures source comments (#220580)</code>](https://github.com/openclaw/openclaw/commit/97f36ade8639902c0378b16881c61b5990352cea)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin hooks and lifecycle events (1 of 2) source comments (#220581)</code>](https://github.com/openclaw/openclaw/commit/527a58ad7537d389ade1e3c3894e06057237f3f1)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin hooks and lifecycle events (2 of 2) source comments (#220582)</code>](https://github.com/openclaw/openclaw/commit/de624c552334f94ec4fad15bc9e3f6cb6c675421)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin service and Gateway bindings (1 of 3) source comments (#220583)</code>](https://github.com/openclaw/openclaw/commit/6c05f7f12cad404739533a2484357214f1dcb4f9)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin service and Gateway bindings (2 of 3) source comments (#220584)</code>](https://github.com/openclaw/openclaw/commit/abfa932faf27f96291f711e2815112d5cce7997a)
+- [ ] [<code>refactor(plugins): remove plugin service and Gateway bindings (3 of 3) source comments (#220585)</code>](https://github.com/openclaw/openclaw/commit/13f0ddcd6fbec346b6fb3b8555a11dd6a87d18f4)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin tools and HTTP (1 of 2) source comments (#220586)</code>](https://github.com/openclaw/openclaw/commit/41d8e5dc605b9acb4dbd1c25c4dd5284ee8d2afa)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin tools and HTTP (2 of 2) source comments (#220587)</code>](https://github.com/openclaw/openclaw/commit/749a782cbea9ef63c3a75508552e333603aa9f60)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin memory and embedding source comments (#220588)</code>](https://github.com/openclaw/openclaw/commit/515873682dfcf2dcd9bf05a3d183b75a17349197)
+- [ ] [<code>refactor(plugins): remove plugin configuration and management (1 of 2) source comments (#220590)</code>](https://github.com/openclaw/openclaw/commit/d62cc09728d971d743dcda0f04eb8c525c5090ea)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin configuration and management (2 of 2) source comments (#220592)</code>](https://github.com/openclaw/openclaw/commit/db3f138ab84cc0674b52249d5b70895d34e284b5)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin contract coverage source comments (#220593)</code>](https://github.com/openclaw/openclaw/commit/1880fdf4ba052d161770cfe8f6438d4d5b9abed6)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin helpers and fixtures (1 of 2) source comments (#220594)</code>](https://github.com/openclaw/openclaw/commit/148f17fb86a53736bd9ad4b7e63110c3e6565a60)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(plugins): remove plugin helpers and fixtures (2 of 2) source comments (#220595)</code>](https://github.com/openclaw/openclaw/commit/dd0afe43f1d08522e460ee5457a19e6945ad4cd4)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove channel SDK source comments (#220598)</code>](https://github.com/openclaw/openclaw/commit/a788291cf3d5a8bd24c772e5bd7ebfd2c846f2f0)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove provider auth and setup SDK source comments (#220599)</code>](https://github.com/openclaw/openclaw/commit/7f4b950ff1038a70ae72c9817214590efb0ae683)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove provider runtime and catalog SDK (1 of 2) source comments (#220600)</code>](https://github.com/openclaw/openclaw/commit/b97baf8fee414acd49e9319d6afefa9cda19b422)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sdk): remove provider runtime and catalog SDK (2 of 2) source comments (#220601)</code>](https://github.com/openclaw/openclaw/commit/9ee8ebba08b2eb3be598f838fee83eb09a6e43d1)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove session SDK (1 of 2) source comments (#220602)</code>](https://github.com/openclaw/openclaw/commit/5d604b8c39368cbc35093b1bcdf660afe329e4e5)
+- [ ] [<code>refactor(sdk): remove session SDK (2 of 2) source comments (#220603)</code>](https://github.com/openclaw/openclaw/commit/802fba0e309b9b5d5c50536670b30c8baf4dbef3)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sdk): remove agent and harness SDK source comments (#220604)</code>](https://github.com/openclaw/openclaw/commit/474adbd6a34719b34870d070a62ca406e00b99d3)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sdk): remove approval, credentials, and policy SDK (1 of 2) source comments (#220605)</code>](https://github.com/openclaw/openclaw/commit/cebd2ad5d9815134e04170e20ad633ca87cec38c)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sdk): remove approval, credentials, and policy SDK (2 of 2) source comments (#220606)</code>](https://github.com/openclaw/openclaw/commit/981e19df8db19f51cdfb6c30be7918ce7fd99a81)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sdk): remove memory, persistence, and SQLite SDK source comments (#220607)</code>](https://github.com/openclaw/openclaw/commit/532ef9441fc461b4279e7aa6e2436dd2527eca70)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove media and meeting SDK source comments (#220608)</code>](https://github.com/openclaw/openclaw/commit/15219fae2a6ce40ad3de3db6a42bc2667ded7cbe)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sdk): remove runtime and plugin entry SDK source comments (#220609)</code>](https://github.com/openclaw/openclaw/commit/da2758123603bb01879fa4cbd215224bfcc1eaaf)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove command, Gateway, and tool SDK (1 of 2) source comments (#220610)</code>](https://github.com/openclaw/openclaw/commit/a63b780c6862ac1416ab95b56c5bca6bcbaefd4f)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove command, Gateway, and tool SDK (2 of 2) source comments (#220611)</code>](https://github.com/openclaw/openclaw/commit/e3c21124616701455321e77e6ae4a4018cb3627d)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sdk): remove SDK test helpers (1 of 2) source comments (#220612)</code>](https://github.com/openclaw/openclaw/commit/08016cbe903237ad21c239622a0e70c2d1b68003)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(sdk): remove SDK test helpers (2 of 2) source comments (#220613)</code>](https://github.com/openclaw/openclaw/commit/3be43476eeeabc5939717d2c556728b8d71f22be)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(sdk): remove SDK shared helpers (1 of 2) source comments (#220614)</code>](https://github.com/openclaw/openclaw/commit/64a9760de63bf19b8d8dfd4ff3927e4593643924)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(sdk): remove SDK shared helpers (2 of 2) source comments (#220615)</code>](https://github.com/openclaw/openclaw/commit/63e21359571a497b8e67fbc8065c811b032fd445)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply directives and command parsing source comments (#220617)</code>](https://github.com/openclaw/openclaw/commit/020d688965602e5a12449855aa76aa3bf29ec463)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove session export handlers and scripts source comments (#220618)</code>](https://github.com/openclaw/openclaw/commit/101296aec30561e69b90806661250c650369c3d0)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove session and agent commands source comments (#220619)</code>](https://github.com/openclaw/openclaw/commit/47419a2651026096b6a5b75db4f98b946693512d)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove configuration and model commands source comments (#220620)</code>](https://github.com/openclaw/openclaw/commit/f9507e4be0497de596be4a9e3faccdd9f25cb2c0)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply command handlers (1 of 2) source comments (#220621)</code>](https://github.com/openclaw/openclaw/commit/4c19221456824f945a9dd59457006b5f54b978b3)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply command handlers (2 of 2) source comments (#220622)</code>](https://github.com/openclaw/openclaw/commit/dbd62c4b7866f74435ef31cb6f40df48048a9f95)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove agent run lifecycle (1 of 3) source comments (#220623)</code>](https://github.com/openclaw/openclaw/commit/98bac0cf854b0c8041a05803070c89f8adc5b11f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove agent run lifecycle (2 of 3) source comments (#220625)</code>](https://github.com/openclaw/openclaw/commit/1ec721649575848b1f0924e3adf52fc7099fa623)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove agent run lifecycle and reply integration (3 of 3) source comments (#220626)</code>](https://github.com/openclaw/openclaw/commit/94b6f7a86242282a2b3656dc34b9043459b963bf)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply dispatch (1 of 2) source comments (#220627)</code>](https://github.com/openclaw/openclaw/commit/a6d37aaf9edef89ab3e482206ef4a6e314acaee2)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply dispatch (2 of 2) source comments (#220628)</code>](https://github.com/openclaw/openclaw/commit/d9c6ae6511cfa29519b1fab312e491d35482f0d4)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply preparation (1 of 2) source comments (#220629)</code>](https://github.com/openclaw/openclaw/commit/81cd47d8f7da452141e05fc796927a8f8cb11290)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply preparation (2 of 2) source comments (#220630)</code>](https://github.com/openclaw/openclaw/commit/fe1ad500f0a9995afdd884d9de7e3c662a4efe3e)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply rendering and delivery (1 of 2) source comments (#220631)</code>](https://github.com/openclaw/openclaw/commit/818c94dfc10baf042020a755162f9c93c3aa8a46)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply rendering and delivery (2 of 2) source comments (#220632)</code>](https://github.com/openclaw/openclaw/commit/8195f114926e478f02ca0669388bccbe99e8ff01)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply session lifecycle and event handling (1 of 2) source comments (#220634)</code>](https://github.com/openclaw/openclaw/commit/787d26faedaebf3140016f19c64b00de09811904)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply session lifecycle and event handling (2 of 2) source comments (#220635)</code>](https://github.com/openclaw/openclaw/commit/5e9d3e56931124369d3d4ced18e3493e7d3cec6b)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply queue and follow-ups (1 of 2) source comments (#220636)</code>](https://github.com/openclaw/openclaw/commit/47a9668f1062547cbdcc08018971df0690a5df9a)
+- [ ] [<code>refactor(auto-reply): remove reply queue and follow-ups (2 of 2) source comments (#220637)</code>](https://github.com/openclaw/openclaw/commit/ab45fb0411ef4673fcb127e82329271378be702a)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply routing and source handling (1 of 2) source comments (#220638)</code>](https://github.com/openclaw/openclaw/commit/373fb0d30c0ee59dd5ae11c2ec36f40c3a0466a0)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply routing and source handling (2 of 2) source comments (#220640)</code>](https://github.com/openclaw/openclaw/commit/133044ef02f70a9b4e0ec13e0afe6a391c2953b9)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply models, prompts, and state source comments (#220641)</code>](https://github.com/openclaw/openclaw/commit/36e8b4fb655dcd029ce175a8476141d5b4c77aaf)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(auto-reply): remove reply helpers and fixtures source comments (#220642)</code>](https://github.com/openclaw/openclaw/commit/097ca54ee9d31fedb35e51c2f78c4c250aa99958)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove auto-reply shared helpers (1 of 2) source comments (#220643)</code>](https://github.com/openclaw/openclaw/commit/4a63cb945a6e63b6aef9649b54cd42e7baa009e6)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(auto-reply): remove auto-reply shared helpers (2 of 2) source comments (#220644)</code>](https://github.com/openclaw/openclaw/commit/15145b1ff2908e3b961c407542fdb17e90c87ae7)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>style(export): remove session stylesheet comments (#220645)</code>](https://github.com/openclaw/openclaw/commit/3afd7191e0116043406970d32b23eb50597b9a81)
+- [ ] [<code>refactor(state): remove state workers source comments (#220647)</code>](https://github.com/openclaw/openclaw/commit/e6755d9d037d5d67a276c28242661450d9c09052)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(state): remove state reads source comments (#220648)</code>](https://github.com/openclaw/openclaw/commit/b2b99e2e1c78a72a201c908edfbf5e240778bd32)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(state): remove state leases 1 source comments (#220649)</code>](https://github.com/openclaw/openclaw/commit/1425242b36fa1c40941982fe5a04e6b24f21956c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(state): remove state leases 2 source comments (#220651)</code>](https://github.com/openclaw/openclaw/commit/b704c797e6aa64a49b4fb9bff2993045232c17b9)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(state): remove agent execution source comments (#220652)</code>](https://github.com/openclaw/openclaw/commit/7e991758ca20a247acec02beb80e945620503c8e)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(state): remove database preflight source comments (#220654)</code>](https://github.com/openclaw/openclaw/commit/bbf47b136f01ad8056262d8ee534052f099d2c24)
+- [ ] [<code>refactor(state): remove agent storage 1 source comments (#220655)</code>](https://github.com/openclaw/openclaw/commit/2981a05fa9d1244c0c7290d06e65e17ac25246c7)
+- [ ] [<code>refactor(state): remove agent storage 2 source comments (#220656)</code>](https://github.com/openclaw/openclaw/commit/f71ec2e1edbc765af3eaba21bf98621ad057bd99)
+- [ ] [<code>refactor(state): remove agent storage 3 source comments (#220657)</code>](https://github.com/openclaw/openclaw/commit/a0ac54b2416a2f1befe62046841816105976a113)
+- [ ] [<code>refactor(state): remove shared storage 1 source comments (#220658)</code>](https://github.com/openclaw/openclaw/commit/954bdb3f14df132525e4843a97defc7138e21c89)
+- [ ] [<code>refactor(state): remove shared storage 2 source comments (#220660)</code>](https://github.com/openclaw/openclaw/commit/19b534b6cd18a9bf45e3e434e122d1913f17ee05)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
+- [ ] [<code>refactor(state): remove shared storage 3 source comments (#220661)</code>](https://github.com/openclaw/openclaw/commit/06ac093585904333de1ade494c6291f70f95750a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(state): remove shared storage 4 source comments (#220662)</code>](https://github.com/openclaw/openclaw/commit/52f74140995eec4c1de09abb9706c44eb15eb9af)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(state): remove schema handling 1 source comments (#220663)</code>](https://github.com/openclaw/openclaw/commit/b99bf12d02773ea88af4202a38425d1055b4c0aa)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(state): remove schema handling 2 source comments (#220664)</code>](https://github.com/openclaw/openclaw/commit/8b1eb14f2d4a94e0ebcb38e78b1fe1fa966c4973)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(state): remove agent state 1 source comments (#220665)</code>](https://github.com/openclaw/openclaw/commit/469ac7a1d1f93d9f902b967737195c862352cb6a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(state): remove agent state 2 source comments (#220666)</code>](https://github.com/openclaw/openclaw/commit/bcfbf164d7c51b0970dbd8cf40046242a11e159d)
+- [ ] [<code>refactor(state): remove user profiles 1 source comments (#220667)</code>](https://github.com/openclaw/openclaw/commit/af551b3c289c1eba5b8e4f1a5e368ffae615b907)
+- [ ] [<code>refactor(state): remove user profiles 2 source comments (#220668)</code>](https://github.com/openclaw/openclaw/commit/487833075302e6087967f19d656dbb1f066484c7)
+- [ ] [<code>refactor(state): remove GitHub state source comments (#220670)</code>](https://github.com/openclaw/openclaw/commit/ae784100e3b9e21e4cfc1e9bd4ab12a8b3646253)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(state): remove secret table source comments (#220671)</code>](https://github.com/openclaw/openclaw/commit/71faf5a413b272a762d3de4b28df2e5c72c80f2f)
+- [ ] [<code>refactor(state): remove state records source comments (#220673)</code>](https://github.com/openclaw/openclaw/commit/7fd661dce7a36a62fea2c9bfb53e386aa073f0ef)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(state): remove state helpers 1 source comments (#220674)</code>](https://github.com/openclaw/openclaw/commit/65c35a61906afbb9a96ea66edb0c61f91c232622)
+- [ ] [<code>refactor(state): remove state helpers 2 source comments (#220675)</code>](https://github.com/openclaw/openclaw/commit/8dda1270fd71417c57a2c1e6e861aec9900d4e8b)
+- [ ] [<code>refactor(state): remove TeamClaw placement fixture source comments (#220676)</code>](https://github.com/openclaw/openclaw/commit/c3e68f3c15b89887120a17e379413b401e3c17f5)
+- [ ] [<code>refactor(state): remove agent SQLite schema comments (#220679)</code>](https://github.com/openclaw/openclaw/commit/ab00acac901de30234c6119258dcded0815d0676)
+- [ ] [<code>refactor(state): remove shared SQLite schema comments (#220680)</code>](https://github.com/openclaw/openclaw/commit/2cdab7aa3a0871056e144faca8c109f50237fb1c)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(postgres-sync): remove PostgreSQL sync source comments (#220681)</code>](https://github.com/openclaw/openclaw/commit/273c5e90fdaf49e6448b848e1936fc81b2e6d31a)
+- [ ] [<code>refactor(database): remove database port source comments (#220682)</code>](https://github.com/openclaw/openclaw/commit/802653e066793ed20e6fe0b0640f77022fce02f3)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(database): remove database engine 1 source comments (#220683)</code>](https://github.com/openclaw/openclaw/commit/5ba7d0d405217dd1b11362f56130029230ed87d3)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(database): remove database engine 2 source comments (#220684)</code>](https://github.com/openclaw/openclaw/commit/80c0fee396aab9ef6e3c95b026b0479a2b9f9d7f)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(database): remove database engine 3 source comments (#220685)</code>](https://github.com/openclaw/openclaw/commit/e638251bc3826cb407ef0c36da8ba482182f31a0)
+- [ ] [<code>refactor(database): remove database engine 4 source comments (#220688)</code>](https://github.com/openclaw/openclaw/commit/eb6f57e569bfc96e7b7462a0dc06a67845ed5ff7)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(database): remove SQLite workers 1 source comments (#220690)</code>](https://github.com/openclaw/openclaw/commit/20dff94e77c8e0d2a3561e39119cce50914fd88a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(database): remove SQLite workers 2 source comments (#220691)</code>](https://github.com/openclaw/openclaw/commit/db583c41b8e4b7b84b3bcf4636a738eaf925745c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(database): remove SQLite reads 1 source comments (#220692)</code>](https://github.com/openclaw/openclaw/commit/3ca5f345b409d8dc9267a7a2fabf9ddeaf0e2eba)
+  - <sub>Keywords: <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(database): remove SQLite reads 2 source comments (#220694)</code>](https://github.com/openclaw/openclaw/commit/12be19b6257b58e707be388370bafbe2933b970e)
+- [ ] [<code>refactor(database): remove SQLite snapshots 1 source comments (#220695)</code>](https://github.com/openclaw/openclaw/commit/c39a606a68a8dffef923401f40cfd8d874d0ae02)
+- [ ] [<code>refactor(database): remove SQLite snapshots 2 source comments (#220697)</code>](https://github.com/openclaw/openclaw/commit/f4b87aa394729fd391a00dbb2df2574a76d8e976)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(database): remove SQLite schema source comments (#220698)</code>](https://github.com/openclaw/openclaw/commit/5a48d449d9e453d5c99445ca88529cd63e8f84c2)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(database): remove SQLite admission 1 source comments (#220701)</code>](https://github.com/openclaw/openclaw/commit/731470332192f114f0a35212b216c852c91a753f)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(database): remove SQLite admission 2 source comments (#220702)</code>](https://github.com/openclaw/openclaw/commit/567325ae88071f91fa8f6132ff7072da9c515f41)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(database): remove SQLite runtime 1 source comments (#220703)</code>](https://github.com/openclaw/openclaw/commit/921fd4f05d60ec75b8f8d0ff971430805d38d392)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(database): remove SQLite runtime 2 source comments (#220704)</code>](https://github.com/openclaw/openclaw/commit/ba5858d128910cba7c1e1d10366bfd38897a48e8)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove server lifecycle 1 source comments (#220709)</code>](https://github.com/openclaw/openclaw/commit/56f05f6b8a630090593d44194647eb9731cdfd74)
+- [ ] [<code>refactor(gateway): remove server lifecycle 2 source comments (#220710)</code>](https://github.com/openclaw/openclaw/commit/9d7e0fb349c84d8fa7c5b25f8f1ebace073848aa)
+- [ ] [<code>fix(ci): sync the environment-name inventory after cleanup (#220346)</code>](https://github.com/openclaw/openclaw/commit/ded40173b5478056f75c01274de80296513dd434)
+- [ ] [<code>refactor(gateway): remove WebSocket transport 1 source comments (#220711)</code>](https://github.com/openclaw/openclaw/commit/8611daac7734d5daa6025ec5db55c067b064009d)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove WebSocket transport 2 source comments (#220713)</code>](https://github.com/openclaw/openclaw/commit/95b8fbca6ea1b616f5a3e9518099f10abb832b7a)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove chat RPC 1 source comments (#220714)</code>](https://github.com/openclaw/openclaw/commit/52a4aceb6eacced0e0a938cb019c7734f3734708)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove chat RPC 2 source comments (#220715)</code>](https://github.com/openclaw/openclaw/commit/043a040e2e796fbcbdb01566788ff1b8e309d672)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove chat RPC 3 source comments (#220716)</code>](https://github.com/openclaw/openclaw/commit/1ed2968bf3443fc5c30dedaafb27ac6de60c716b)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove chat RPC 4 source comments (#220717)</code>](https://github.com/openclaw/openclaw/commit/aff731c068c8273bc4df20c16faab9989ffc86a5)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove chat RPC 5 source comments (#220719)</code>](https://github.com/openclaw/openclaw/commit/aa62ea8b90052a55e839fb240be8797287d4a02f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session RPC 1 source comments (#220720)</code>](https://github.com/openclaw/openclaw/commit/9607c3ad1a7d1f8e2f9dcf217af66b6a4f2bd405)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session RPC 2 source comments (#220721)</code>](https://github.com/openclaw/openclaw/commit/b97d799061de6c2df611e5b179cc1f878480166e)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove session RPC 3 source comments (#220722)</code>](https://github.com/openclaw/openclaw/commit/bd125777e33d37b249974e25773c0877f3b0263d)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session RPC 4 source comments (#220723)</code>](https://github.com/openclaw/openclaw/commit/98134ff1d235a948abf44e382ea9b2f8adc9f459)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove session RPC 5 source comments (#220724)</code>](https://github.com/openclaw/openclaw/commit/b67776bb14deb9a09f4f24abfc7da9942f2162f6)
+- [ ] [<code>refactor(gateway): remove session RPC 6 source comments (#220725)</code>](https://github.com/openclaw/openclaw/commit/be2701771539d04f522b22156678155c789c3807)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove agent RPC 1 source comments (#220726)</code>](https://github.com/openclaw/openclaw/commit/acb190c89e3ce517304bdfbed83bcc211b08468d)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove agent RPC 2 source comments (#220728)</code>](https://github.com/openclaw/openclaw/commit/e492087c4bbd538e54307eed5f552d5fefaf70ea)
+- [ ] [<code>refactor(gateway): remove model and usage RPC 1 source comments (#220729)</code>](https://github.com/openclaw/openclaw/commit/08282c2e0736b46f5adb6db27ffafa923742e770)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove model and usage RPC 2 source comments (#220730)</code>](https://github.com/openclaw/openclaw/commit/be9f307b131141f77d4943619c5c85b399ba6bb4)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove scheduled work RPC 1 source comments (#220731)</code>](https://github.com/openclaw/openclaw/commit/61b3b77f874bd1596ffcaeb13f34ed16ffa91906)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove scheduled work RPC 2 source comments (#220732)</code>](https://github.com/openclaw/openclaw/commit/7d0c0f8683571c0508a9ba3a157f794059824d8f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove operator RPC 1 source comments (#220733)</code>](https://github.com/openclaw/openclaw/commit/39083689f8c4e556f906d4785a2c00389a8ffc55)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove operator RPC 2 source comments (#220734)</code>](https://github.com/openclaw/openclaw/commit/6dc738db08d44c2db88822c82735d9461afa923b)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove integration RPC 1 source comments (#220735)</code>](https://github.com/openclaw/openclaw/commit/532652f80823c21e7d167fce816dd6d807531c5d)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove integration RPC 2 source comments (#220736)</code>](https://github.com/openclaw/openclaw/commit/59363836f609ba38b640d16c42723bcb6a00f59d)
+- [ ] [<code>refactor(gateway): remove integration RPC 3 source comments (#220737)</code>](https://github.com/openclaw/openclaw/commit/5ba33b042cfeb329df7f5865ead6db83132281b5)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace RPC 1 source comments (#220738)</code>](https://github.com/openclaw/openclaw/commit/0b70174db5e2b716b07e7ee489972d1934cf9f03)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace RPC 2 source comments (#220739)</code>](https://github.com/openclaw/openclaw/commit/a686e483cd0a7b97fb54d917f6cdd6f21a250dd5)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace RPC 3 source comments (#220740)</code>](https://github.com/openclaw/openclaw/commit/91e13bde132b65ec986a1f308e69dc2d2a449407)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove supporting RPC 1 source comments (#220741)</code>](https://github.com/openclaw/openclaw/commit/68f32da90336ef06e31512de988d14d2c8ac93e8)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove supporting RPC 2 source comments (#220742)</code>](https://github.com/openclaw/openclaw/commit/e630e85d8cc4362ef143b06b3423f5609e22542a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove supporting RPC 3 source comments (#220743)</code>](https://github.com/openclaw/openclaw/commit/39497c8b1f163d3686fee667bb32d2ac47a80c24)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove runtime startup 1 source comments (#220744)</code>](https://github.com/openclaw/openclaw/commit/d5607c7eaeab98515d13dac9baa71860cfeb3a42)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove runtime startup 2 source comments (#220745)</code>](https://github.com/openclaw/openclaw/commit/88ed5503695e407f63e9cb92abbdd8d87e0a9b05)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove runtime startup 3 source comments (#220746)</code>](https://github.com/openclaw/openclaw/commit/6f3204333f0eb6826fc8cbb2ed22c7d4e54db674)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove plugin runtime 1 source comments (#220747)</code>](https://github.com/openclaw/openclaw/commit/fa48d71b14cac1a00b7349f0038f7b09ba263667)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove plugin runtime 2 source comments (#220748)</code>](https://github.com/openclaw/openclaw/commit/756b0dd5f1105042075563475d70bc47d31b102d)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove reload and shutdown 1 source comments (#220749)</code>](https://github.com/openclaw/openclaw/commit/9d470cb4e101d8a5366aba87498c8cf2dc32fff6)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove reload and shutdown 2 source comments (#220750)</code>](https://github.com/openclaw/openclaw/commit/410cb7e6b4b7738c7347eef448c62775ae1610d7)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove transport 1 source comments (#220751)</code>](https://github.com/openclaw/openclaw/commit/527831b4568cb0cd238890bfefcba5abff4b674c)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove transport 2 source comments (#220752)</code>](https://github.com/openclaw/openclaw/commit/eabde6c78eb9d6ae7fe187ec9728770a3ae6be27)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove worker runtime 1 source comments (#220753)</code>](https://github.com/openclaw/openclaw/commit/21fa7d76dfe66fec115160f656501fda04a666c2)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove worker runtime 2 source comments (#220754)</code>](https://github.com/openclaw/openclaw/commit/b5f15a76f0261c034764a899dae7a4464a16f25a)
+  - <sub>Keywords: <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove session delivery 1 source comments (#220755)</code>](https://github.com/openclaw/openclaw/commit/92ed4ed7019114eb2164ba8739e766819f9e8ee5)
+- [ ] [<code>refactor(gateway): remove session delivery 2 source comments (#220756)</code>](https://github.com/openclaw/openclaw/commit/a636b80bd9aed1e4aa6d40b5cd1873af55fa081c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session delivery 3 source comments (#220757)</code>](https://github.com/openclaw/openclaw/commit/7ab0ac1b8b6612be49ce38ed680edf23e65b3c90)
+- [ ] [<code>refactor(gateway): remove integration fixtures 1 source comments (#220758)</code>](https://github.com/openclaw/openclaw/commit/96940bcf87bac69467f29fbcef90539e6ba1ea48)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 2 source comments (#220759)</code>](https://github.com/openclaw/openclaw/commit/8780152d505fa1fbe8b9a77c873744ed2355f77e)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 3 source comments (#220760)</code>](https://github.com/openclaw/openclaw/commit/442698e6ad8d8b5b3026df0d0c594aa0db5f6c26)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 4 source comments (#220761)</code>](https://github.com/openclaw/openclaw/commit/86e308679df8f04b8cde5e65eb626d9b2d57c9b9)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 5 source comments (#220762)</code>](https://github.com/openclaw/openclaw/commit/5bada26fe057c365fc8934fbf2171f3c2c080def)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 6 source comments (#220763)</code>](https://github.com/openclaw/openclaw/commit/54986d11ae86b46307c448b17994b1426a990529)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 7 source comments (#220764)</code>](https://github.com/openclaw/openclaw/commit/025038c4418338a15ade5d4b11ca72e4063839df)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove integration fixtures 8 source comments (#220766)</code>](https://github.com/openclaw/openclaw/commit/00d76fa8ac764007a245d7d6dbcbde1b7d68ffda)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove server support source comments (#220767)</code>](https://github.com/openclaw/openclaw/commit/6c759b1cffa365d818afa56422909d13467c98f6)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove worker placement 1 source comments (#220769)</code>](https://github.com/openclaw/openclaw/commit/d0e82ad15032b38727059be4b9fddc07509bcf9a)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove worker placement 2 source comments (#220770)</code>](https://github.com/openclaw/openclaw/commit/e78404a5961d13bbefeb512adf44ac657fd9db7d)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove worker placement 3 source comments (#220771)</code>](https://github.com/openclaw/openclaw/commit/e3126c61b1d14363d1422dafdccfa744127a69ef)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove worker turn 1 source comments (#220772)</code>](https://github.com/openclaw/openclaw/commit/a1836d07afd050c1830c3372c8bef882b5cc793b)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove worker turn 2 source comments (#220773)</code>](https://github.com/openclaw/openclaw/commit/6312b0533c10f852da14a1ade1c7cf5a02e80c55)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove worker turn 3 source comments (#220774)</code>](https://github.com/openclaw/openclaw/commit/db73d58c4b13e4fdc4c17b080439b68ade8c876f)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace 1 source comments (#220775)</code>](https://github.com/openclaw/openclaw/commit/2cd84f9eff0b103c1054394edc8b94a6811d63cd)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace 2 source comments (#220776)</code>](https://github.com/openclaw/openclaw/commit/94c235a26abe592c238c4bf8d4d071c22710e07d)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace 3 source comments (#220777)</code>](https://github.com/openclaw/openclaw/commit/f74829cf7f3afb896fbbd5c9820efd9ec5dca592)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove workspace 4 source comments (#220778)</code>](https://github.com/openclaw/openclaw/commit/6d1caec1de2be146c3b2c07421bd88e212dc1e9e)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove worker node 1 source comments (#220780)</code>](https://github.com/openclaw/openclaw/commit/369ac16ee3d629f68b43d555485af393cc8c46a6)
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code> <code>subprocess</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove worker node 2 source comments (#220782)</code>](https://github.com/openclaw/openclaw/commit/8ad918b27927ae4b6e87c815c9309613099ae7d5)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove environment 1 source comments (#220783)</code>](https://github.com/openclaw/openclaw/commit/c43846de3cd75495a31382ec788b9181b0990f2d)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove environment 2 source comments (#220784)</code>](https://github.com/openclaw/openclaw/commit/7aab5a0e06259283393a3f6466be3e7e4aa31a43)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove repository operations source comments (#220785)</code>](https://github.com/openclaw/openclaw/commit/2626708ced7cca1933768e214b95d91aa13b806d)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove preparation and state 1 source comments (#220786)</code>](https://github.com/openclaw/openclaw/commit/77fea7d805bdb8ee7af45c26c9bbb232f9ba7d72)
+  - <sub>Keywords: <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove preparation and state 2 source comments (#220787)</code>](https://github.com/openclaw/openclaw/commit/45a3da151f37728be2580e15dc277c18b0112bbc)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove worker support source comments (#220788)</code>](https://github.com/openclaw/openclaw/commit/4c940072072dc79a7694179ebbc1a58fc8f5c015)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>chore(chat): test Unicode tag boundaries and streamed reply IDs (#219709)</code>](https://github.com/openclaw/openclaw/commit/45cd6486fccc1bae52ce75d26fce632d7bfed533)
+- [ ] [<code>refactor(gateway): remove session row projection 1 source comments (#220790)</code>](https://github.com/openclaw/openclaw/commit/4a9389d5cb2a0ba473dc7b37bfd96829f2f9cea5)
+- [ ] [<code>refactor(gateway): remove session row projection 2 source comments (#220791)</code>](https://github.com/openclaw/openclaw/commit/eb8f53621799d493e9610f0edb10d80d29e8b14b)
+- [ ] [<code>refactor(gateway): remove session row projection 3 source comments (#220792)</code>](https://github.com/openclaw/openclaw/commit/366dd5e0da32b09fa9a1fdcb0d7e3b2f19b05e69)
+- [ ] [<code>refactor(gateway): remove agent turn 1 source comments (#220793)</code>](https://github.com/openclaw/openclaw/commit/c54c6c59253dbfc220581f047ff637a8f56cc726)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove agent turn 2 source comments (#220794)</code>](https://github.com/openclaw/openclaw/commit/c38d10c00c1c33834446ebe07dd2fea0e70fa45e)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove session lifecycle 1 source comments (#220795)</code>](https://github.com/openclaw/openclaw/commit/966e94fd7feee559b882615e7444395f8017e5dd)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove session lifecycle 2 source comments (#220796)</code>](https://github.com/openclaw/openclaw/commit/1168b1540d249eda97c11d9dc976ca9d303b1c77)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove session storage 1 source comments (#220797)</code>](https://github.com/openclaw/openclaw/commit/8ad8abefe4ac8398ffce6a0dc076f85d61c5cadb)
+- [ ] [<code>refactor(gateway): remove session storage 2 source comments (#220798)</code>](https://github.com/openclaw/openclaw/commit/4dbf56dd3e5a29f02d0c85301fb8745f0055584c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session history 1 source comments (#220799)</code>](https://github.com/openclaw/openclaw/commit/97638b238e8fbaa21d2996ab8dde5df7a44a7252)
+- [ ] [<code>refactor(gateway): remove session history 2 source comments (#220800)</code>](https://github.com/openclaw/openclaw/commit/e5bbb88d80d020b8a8cf3c73bfd6dfe5ee4181c1)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove session sharing 1 source comments (#220801)</code>](https://github.com/openclaw/openclaw/commit/e6be148cc7c7f3d622222a88d672fd9d92af6770)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session sharing 2 source comments (#220802)</code>](https://github.com/openclaw/openclaw/commit/31f54394e1a469865cede59708f568e4d204267c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session catalog 1 source comments (#220803)</code>](https://github.com/openclaw/openclaw/commit/e1aad5b04eab976f12585efe95738ba8138802cf)
+- [ ] [<code>refactor(gateway): remove session catalog 2 source comments (#220804)</code>](https://github.com/openclaw/openclaw/commit/f288f30cf265bfe26d718685f93b6933f6a5bd2c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove session support 1 source comments (#220805)</code>](https://github.com/openclaw/openclaw/commit/b0c291dc436e33c60114f8388dd64e5317ef9f77)
+- [ ] [<code>refactor(gateway): remove session support 2 source comments (#220806)</code>](https://github.com/openclaw/openclaw/commit/43eb031a2448ce4706144a2c14246a8a7fe92e15)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove OpenClaw ID authority source comments (#220811)</code>](https://github.com/openclaw/openclaw/commit/0ebb3b4e0555a3fd4a3260b73be8ae81f2808b47)
+- [ ] [<code>refactor(gateway): remove OpenClaw ID service source comments (#220812)</code>](https://github.com/openclaw/openclaw/commit/3b2a8f82d47cf4b980845df5dc2929c4a7124a5f)
+- [ ] [<code>refactor(gateway): remove OpenClaw ID membership source comments (#220813)</code>](https://github.com/openclaw/openclaw/commit/72522af3b5435250ba7778ce9422933559045b26)
+- [ ] [<code>refactor(gateway): remove OpenClaw ID transport 1 source comments (#220814)</code>](https://github.com/openclaw/openclaw/commit/1ca5d2dd9a5e23c74d7773dfcc99d31ebfbcf524)
+- [ ] [<code>refactor(gateway): remove OpenClaw ID transport 2 source comments (#220815)</code>](https://github.com/openclaw/openclaw/commit/54bda337c706581eebe1a2a2e2adefa79b446ad7)
+- [ ] [<code>refactor(gateway): remove operator admission 1 source comments (#220816)</code>](https://github.com/openclaw/openclaw/commit/11aeb0a0c4e70ee225e0a5cac5606828615c8cc1)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove operator admission 2 source comments (#220817)</code>](https://github.com/openclaw/openclaw/commit/f604967d1eaef3b44f81aa39585d817161730711)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove operator admission 3 source comments (#220818)</code>](https://github.com/openclaw/openclaw/commit/247bff41bcb85ab25e27a427a065b2e9358fcaff)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove method registry source comments (#220819)</code>](https://github.com/openclaw/openclaw/commit/8d9e13d50fce31d4202ec87885f77735f45cc210)
+- [ ] [<code>refactor(gateway): remove identity and device authentication source comments (#220820)</code>](https://github.com/openclaw/openclaw/commit/5d3eca66fb86c55d6fc2ca27f53d1f4e9d4f569a)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove Control UI gateway 1 source comments (#220823)</code>](https://github.com/openclaw/openclaw/commit/ca2be9b90c010d42c8b65c8f33d2d312ea4eb3f8)
+- [ ] [<code>refactor(gateway): remove Control UI gateway 2 source comments (#220825)</code>](https://github.com/openclaw/openclaw/commit/6571fc9dacfe78fcb752969977abc0e4694faaf1)
+- [ ] [<code>refactor(gateway): remove Control UI gateway 3 source comments (#220826)</code>](https://github.com/openclaw/openclaw/commit/f1dc5ea322a0f4609dc68403b33ef763b54fa9b8)
+  - <sub>Keywords: <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove GitHub gateway 1 source comments (#220827)</code>](https://github.com/openclaw/openclaw/commit/33a4a14257e6bcf173e814dfa48f6946f28ac36e)
+  - <sub>Keywords: <code>command</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove GitHub gateway 2 source comments (#220828)</code>](https://github.com/openclaw/openclaw/commit/6af9f704f0876200f4bd1b1b63ce47fdd84ed9b8)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>subprocess</code></sub>
+- [ ] [<code>refactor(gateway): remove GitHub gateway 3 source comments (#220829)</code>](https://github.com/openclaw/openclaw/commit/541fb1c0f50324ab5ff77d874c7967cff91f86da)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway runtime support 1 source comments (#220831)</code>](https://github.com/openclaw/openclaw/commit/345e030a705ebe6d7c969ef7a13dd959f1233b1a)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway runtime support 2 source comments (#220832)</code>](https://github.com/openclaw/openclaw/commit/50bd7dd769eaa376907b2f419afc6e71a8ce449e)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway runtime support 3 source comments (#220833)</code>](https://github.com/openclaw/openclaw/commit/9865f29eaeda0d8ed33080f42df7affe6ae544c6)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway runtime support 4 source comments (#220834)</code>](https://github.com/openclaw/openclaw/commit/84bc9a9119528ec77b4174403dc5916d459e42d8)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway runtime support 5 source comments (#220835)</code>](https://github.com/openclaw/openclaw/commit/d4ee5bd0e14ffb00ebafa26837c9a9eb1c5f9144)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove voice and desktop gateway 1 source comments (#220836)</code>](https://github.com/openclaw/openclaw/commit/2bcc2c5d6eb4569e22b3256a22a61fd7ae5a04b6)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove voice and desktop gateway 2 source comments (#220837)</code>](https://github.com/openclaw/openclaw/commit/19f652e55f3edf2b9bf2d501d3902f59879b3a85)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove voice and desktop gateway 3 source comments (#220838)</code>](https://github.com/openclaw/openclaw/commit/19314156899069581a7f836208e6c2055659c24c)
+- [ ] [<code>refactor(gateway): remove voice and desktop gateway 4 source comments (#220841)</code>](https://github.com/openclaw/openclaw/commit/2d14f4dff6b3d3fb974cd45e1c7103cecefdc3db)
+- [ ] [<code>refactor(gateway): remove client and HTTP gateway 1 source comments (#220842)</code>](https://github.com/openclaw/openclaw/commit/efc7e505afd67d839bf5bf9a00c31ff91ddd7f3c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove client and HTTP gateway 2 source comments (#220843)</code>](https://github.com/openclaw/openclaw/commit/636b58266b8b34f961063b01f305adfeba650d12)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove node and managed gateway 1 source comments (#220844)</code>](https://github.com/openclaw/openclaw/commit/6e5324133f721b9bfb9d12bbd4ab0deb2c55ac67)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove node and managed gateway 2 source comments (#220845)</code>](https://github.com/openclaw/openclaw/commit/1ab7cf3bf9a705de64038aef1abdcdab9daeca80)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove node and managed gateway 3 source comments (#220846)</code>](https://github.com/openclaw/openclaw/commit/f5cf8092ddc2ce84a5647ad19a383616d174c9ba)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: keep unfinished steps in progress updates so work can continue (#220208)</code>](https://github.com/openclaw/openclaw/commit/5ba59b26b40d20ed8abbc30800e61eb9d074857a)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove channel and chat gateway 1 source comments (#220847)</code>](https://github.com/openclaw/openclaw/commit/c9386c0098b6be63940f99f26d414ed822a58600)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>refactor(gateway): remove channel and chat gateway 2 source comments (#220848)</code>](https://github.com/openclaw/openclaw/commit/01bf00694fbb4405a451ad0ef385ff88af7d2b08)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove channel and chat gateway 3 source comments (#220849)</code>](https://github.com/openclaw/openclaw/commit/009f8e4a0169532466fe3889c6b6ce371aadf8fe)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove scheduled and operator services 1 source comments (#220850)</code>](https://github.com/openclaw/openclaw/commit/1facdc3390cca3c4c5a1b20c9a084599a29f5174)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove scheduled and operator services 2 source comments (#220851)</code>](https://github.com/openclaw/openclaw/commit/9da41802756f401f3c2304eba8a9e57c53fcb31e)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove plugin and MCP gateway 1 source comments (#220852)</code>](https://github.com/openclaw/openclaw/commit/3f0ea2bfa981011402e235c9ccc572a4f937cccd)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove plugin and MCP gateway 2 source comments (#220853)</code>](https://github.com/openclaw/openclaw/commit/7d71f17579bd7f33a3b36f2f9c2106c13746c374)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway support 1 source comments (#220854)</code>](https://github.com/openclaw/openclaw/commit/2ac60b414892c15f6befeb4fe9b3f0a131944942)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway support 2 source comments (#220855)</code>](https://github.com/openclaw/openclaw/commit/f4ad56cb58daedb3eaed64747f24c090ff681521)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway support 3 source comments (#220856)</code>](https://github.com/openclaw/openclaw/commit/31ae967e2dd7da3f4b60853aefc1b6b80d5795dd)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway support 4 source comments (#220857)</code>](https://github.com/openclaw/openclaw/commit/65cb30e4d31ef5816b54964311c9ee90ac75774a)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>refactor(gateway): remove gateway support 5 source comments (#220858)</code>](https://github.com/openclaw/openclaw/commit/f1448071ffe7d0a19a882a85fe3a0da277df6611)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>fix(ci): align guards after source cleanup (#220452)</code>](https://github.com/openclaw/openclaw/commit/cf086712b7d33d198d4fa7e70495b7df42232598)
 
 #### [pick-colour-picker](https://github.com/stuartlangridge/ColourPicker): [e3e4c2bcec5d7285425582b92bb564c74be2cf77 → HEAD](https://github.com/stuartlangridge/ColourPicker/compare/e3e4c2bcec5d7285425582b92bb564c74be2cf77...HEAD)
 
@@ -51217,6 +52015,8 @@
 - [ ] [<code>Use crypto for unique names in e2e tests</code>](https://github.com/Awesome-Technologies/synapse-admin/commit/f72c5fbb9b283a9618af24f07c2e78523ad2b05e)
 - [ ] [<code>Migrate linting to ESLint 10 flat config (#848)</code>](https://github.com/Awesome-Technologies/synapse-admin/commit/61e8e0f8652bdc68424e387adeea397ae4b7b370)
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Enforce no-explicit-any outside of tests</code>](https://github.com/Awesome-Technologies/synapse-admin/commit/a504a3566489bce5d130b8a32ddecf2f5657ee78)
+- [ ] [<code>Enable noImplicitAny, noUnusedLocals and noUnusedParameters</code>](https://github.com/Awesome-Technologies/synapse-admin/commit/d331e94fa4e8d1e7ee6abde90db84e38d441335f)
 
 #### [tartube](https://github.com/axcore/tartube): [refs/tags/v2.5.231 → HEAD](https://github.com/axcore/tartube/compare/refs/tags/v2.5.231...HEAD)
 
