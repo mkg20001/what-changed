@@ -30,6 +30,8 @@
 
 #### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.0...HEAD)
 
+- [ ] [<code>main.c: Wait for the compositor to exit when logging out of Wayland</code>](https://github.com/linuxmint/cinnamon-session/commit/2d7ea13d8ad74067020ae34cc7199f8464db54d2)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.4...HEAD)
 
@@ -69,6 +71,7 @@
 
 - [ ] [<code>x11: Fix "Adjust for TV" (underscan) not applying or updating correctly</code>](https://github.com/linuxmint/muffin/commit/b744724af55ebfd2d9bf56785724c5000ecf377b)
 - [ ] [<code>meta-seat-native.c: Fix keyboard LED sync</code>](https://github.com/linuxmint/muffin/commit/844c1d998f590b84d72e264f6f467bd12139eaf4)
+- [ ] [<code>main.c: Release logind session control before exiting</code>](https://github.com/linuxmint/muffin/commit/ab124865c61a6985d3f6a960034cae38f4bd6332)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.6 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.6...HEAD)
