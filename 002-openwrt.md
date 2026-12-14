@@ -488,6 +488,8 @@
 - [ ] [<code>CMakeLists: fix the PkgConfig file for out-of-tree builds</code>](https://git.openwrt.org/project/uclient.git/commit/247c5fc54009fc6a2f073bf60813d07a4a0bf089)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>uclient-http: increase read buffer size to 16 KiB</code>](https://git.openwrt.org/project/uclient.git/commit/23cfbb7414aa5c9d87af23ab3daf3f5f0c56a956)
+- [ ] [<code>uclient-http: fail when a header line does not fit into the read buffer</code>](https://git.openwrt.org/project/uclient.git/commit/33d346a888bd55b785b55722373b8ba1708e74f2)
 
 #### [udebug](https://git.openwrt.org/project/udebug.git): [5327524e715332daaebf6b04c155d2880d230979 → HEAD](https://git.openwrt.org/project/udebug.git/compare/5327524e715332daaebf6b04c155d2880d230979...HEAD)
 
