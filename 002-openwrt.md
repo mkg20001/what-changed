@@ -534,3 +534,4 @@
 - [ ] [<code>ustream-mbedtls: add Mbed TLS 4.x support</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/9dc8f4ebf3d736dbcb50d474b73f11de696e32fa)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
 - [ ] [<code>ustream-openssl: write until all data is consumed</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/b73250808101955484ac77f542909503a31043cc)
+- [ ] [<code>ustream-ssl: do not send pending data to a peer rejected after connect</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/56be6cb483d6dc241a46a01b477e45af062123dd)
