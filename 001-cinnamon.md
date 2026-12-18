@@ -77,9 +77,12 @@
 
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.13 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.13...HEAD)
 
+- [ ] [<code>Cinnamon: Fix automount dialog style</code>](https://github.com/linuxmint/mint-l-theme/commit/f96be143e99b61f69c8e8e7467df70e3483e9b3b)
 
 #### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.9 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.9...HEAD)
 
+- [ ] [<code>Cinnamon Mint-X/Y: Fix automount dialog style</code>](https://github.com/linuxmint/mint-themes/commit/a5ae367e35f639668f49e02180293aa6e0f4a26e)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.2 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.2...HEAD)
 
@@ -147,8 +150,10 @@
 
 - [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xapp/commit/bf7fa6ac5bd0f44ab47e869018cc56987e599983)
 - [ ] [<code>3.4.5</code>](https://github.com/linuxmint/xapp/commit/0b3e2655ea8dec1002da6ec2b212e6ebc2243487)
-  - <sub>Tags: <code>3.4.5</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>3.4.5</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>xapp-status-icon.c: Cancel pending async calls on dispose</code>](https://github.com/linuxmint/xapp/commit/d5324577bf84c32b47f932df48e3c1449b5f68e2)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [xdg-desktop-portal-xapp](https://github.com/linuxmint/xdg-desktop-portal-xapp): [1.2.4 → HEAD](https://github.com/linuxmint/xdg-desktop-portal-xapp/compare/1.2.4...HEAD)
 
