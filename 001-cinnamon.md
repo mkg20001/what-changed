@@ -26,13 +26,8 @@
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
 
-#### [cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop): [refs/tags/6.8.3 → HEAD](https://github.com/linuxmint/cinnamon-desktop/compare/refs/tags/6.8.3...HEAD)
+#### [cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-desktop/compare/refs/tags/6.8.4...HEAD)
 
-- [ ] [<code>Update format (#285)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/3f33a10bd31268bbb7baf577b9dac604d298bc21)
-- [ ] [<code>l10n : Add kabyle locale (#286)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/a9cf8f644a0f65dbb0fad080583f93fc712a2a95)
-- [ ] [<code>6.8.4</code>](https://github.com/linuxmint/cinnamon-desktop/commit/7f9c45ef583baf881b2ddf8647dc9b3cf28d7936)
-  - <sub>Tags: <code>6.8.4</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
