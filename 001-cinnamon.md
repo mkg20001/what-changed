@@ -35,21 +35,11 @@
 #### [cinnamon-screensaver](https://github.com/linuxmint/cinnamon-screensaver): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-screensaver/compare/refs/tags/6.8.2...HEAD)
 
 
-#### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.0...HEAD)
+#### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.1...HEAD)
 
-- [ ] [<code>main.c: Wait for the compositor to exit when logging out of Wayland</code>](https://github.com/linuxmint/cinnamon-session/commit/2d7ea13d8ad74067020ae34cc7199f8464db54d2)
-  - <sub>Tags: <code>master.mint22</code></sub>
-- [ ] [<code>6.8.1</code>](https://github.com/linuxmint/cinnamon-session/commit/1833d84585a855120a6f2e008df582b46c463b3a)
-  - <sub>Tags: <code>6.8.1</code> <code>master.lmde7</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
-#### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.4...HEAD)
+#### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.5 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.5...HEAD)
 
-- [ ] [<code>csd-backlight: Prefer raw backlights attached to a drm connector</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/2c52f27a663fc6544025bf0c426a088340970484)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code></sub>
-- [ ] [<code>6.8.5</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/27c16fca163cd44cce7baaa381353461da5f106c)
-  - <sub>Tags: <code>6.8.5</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.3 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.3...HEAD)
 
@@ -85,14 +75,8 @@
 #### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.9 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.9...HEAD)
 
 
-#### [muffin](https://github.com/linuxmint/muffin): [6.8.8 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.8...HEAD)
+#### [muffin](https://github.com/linuxmint/muffin): [6.8.9 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.9...HEAD)
 
-- [ ] [<code>x11: Fix "Adjust for TV" (underscan) not applying or updating correctly</code>](https://github.com/linuxmint/muffin/commit/b744724af55ebfd2d9bf56785724c5000ecf377b)
-- [ ] [<code>meta-seat-native.c: Fix keyboard LED sync</code>](https://github.com/linuxmint/muffin/commit/844c1d998f590b84d72e264f6f467bd12139eaf4)
-- [ ] [<code>main.c: Release logind session control before exiting</code>](https://github.com/linuxmint/muffin/commit/ab124865c61a6985d3f6a960034cae38f4bd6332)
-- [ ] [<code>6.8.9</code>](https://github.com/linuxmint/muffin/commit/479957e9a7a2e6e13eb3a90fe75b4731d181acf2)
-  - <sub>Tags: <code>6.8.9</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>window: Don't unstick a window when a transient changes workspace</code>](https://github.com/linuxmint/muffin/commit/b97f3732c3fd35646c79e1520b310f0759b93526)
 - [ ] [<code>x11: Restore monitor size check (#932)</code>](https://github.com/linuxmint/muffin/commit/0941abcaf6e44fa7418608fce6cdfa0cdc529528)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
@@ -154,36 +138,8 @@
 #### [xdg-desktop-portal-xapp](https://github.com/linuxmint/xdg-desktop-portal-xapp): [1.2.4 → HEAD](https://github.com/linuxmint/xdg-desktop-portal-xapp/compare/1.2.4...HEAD)
 
 
-#### [xreader](https://github.com/linuxmint/xreader): [4.6.12 → HEAD](https://github.com/linuxmint/xreader/compare/4.6.12...HEAD)
+#### [xreader](https://github.com/linuxmint/xreader): [4.8.0 → HEAD](https://github.com/linuxmint/xreader/compare/4.8.0...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xreader/commit/d40a3ba240e25e25a7dc00f6a25af04fa4650886)
-- [ ] [<code>4.6.13</code>](https://github.com/linuxmint/xreader/commit/3870681f24216569f27a29f62e09b5fa98bab3de)
-  - <sub>Tags: <code>4.6.13</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>comics: Do not trust the size of archive entries</code>](https://github.com/linuxmint/xreader/commit/3bc34dfaa903bbd69e0a9fd6179c01c44f613db3)
-- [ ] [<code>synctex: Reject negative tags and lines</code>](https://github.com/linuxmint/xreader/commit/6b24d85cb0e54b338357f8c98af965d88758ca0c)
-- [ ] [<code>synctex: Do not read out of bounds in forward search</code>](https://github.com/linuxmint/xreader/commit/2e752ddc15044eddc9f6912937b86cb03e81416e)
-- [ ] [<code>dvi: Fix buffer overflow reading the TFM font family</code>](https://github.com/linuxmint/xreader/commit/8d8ee49fa4ab6a8cbe5c1be9a7ef371ce51c9e9b)
-- [ ] [<code>dvi: Check fread() results in mdvi-lib</code>](https://github.com/linuxmint/xreader/commit/342d4e3c497d58ce19ee4ec381e833806aa16e23)
-- [ ] [<code>dvi: Fix out-of-bounds write in mdvi read_string()</code>](https://github.com/linuxmint/xreader/commit/f80e89ab8ed598ccad4a03bd2e4629e1ce389293)
-- [ ] [<code>dvi: Reject invalid VF packet lengths</code>](https://github.com/linuxmint/xreader/commit/83e4ea0c62aa4feba0ac814ec02180812ed7d798)
-- [ ] [<code>dvi: Validate the tables of TFM and OFM font files</code>](https://github.com/linuxmint/xreader/commit/2da01194886292e8ea57e41f8ec4ab233fcbd575)
-- [ ] [<code>dvi: Reject VF fonts without characters</code>](https://github.com/linuxmint/xreader/commit/6fb782c5d8f041511a65b59efae771fd8eef5a94)
-- [ ] [<code>dvi: Fix stack overflow on a truncated PK preamble</code>](https://github.com/linuxmint/xreader/commit/e3b0c2aeecf531542754ba7183b70a330df90b04)
-- [ ] [<code>dvi: Detect short reads in the DVI reader</code>](https://github.com/linuxmint/xreader/commit/9a9f905f15fac5226b1886bd3448a1f98161f6da)
-- [ ] [<code>dvi: Fix out-of-bounds read parsing DVI color specials</code>](https://github.com/linuxmint/xreader/commit/103cee0691c81299b95ddc05236d01d57bca951c)
-- [ ] [<code>dvi: Fix an endless font search</code>](https://github.com/linuxmint/xreader/commit/08fe761a73670a87b2934935ab4d7ffd088c0a5b)
-- [ ] [<code>dvi: Validate packed glyphs of PK fonts</code>](https://github.com/linuxmint/xreader/commit/1aea4f011b71b0ddebf1d4d864ea5c0a1c8bc69c)
-- [ ] [<code>ev-application: Escape field codes in the arguments passed to ev_spawn</code>](https://github.com/linuxmint/xreader/commit/3866d220e6e578e2d63a5378013cb7db77c86702)
-- [ ] [<code>ev-sidebar-annotations: Escape annotation text shown in the sidebar</code>](https://github.com/linuxmint/xreader/commit/fd6b02fb3571e79704be0aa85a85c42675f46fb9)
-- [ ] [<code>thumbnailer: Initialize locale to fix comics with non-ASCII filenames</code>](https://github.com/linuxmint/xreader/commit/af265042ba4656bc11d2e38cf7ca13a93db6186b)
-- [ ] [<code>djvu: Implement the text interface</code>](https://github.com/linuxmint/xreader/commit/228a1359160971798f4593ccb3d6d20d9fff1f51)
-- [ ] [<code>comics: Speed up opening comic book archives</code>](https://github.com/linuxmint/xreader/commit/f8df452e00a22b51500ddeb68c3aaa720373a40e)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>comics: Stop reading image headers after 256 kB</code>](https://github.com/linuxmint/xreader/commit/9e347a09b29161a73b4d8548d67551ad4113b9ec)
-- [ ] [<code>4.8.0</code>](https://github.com/linuxmint/xreader/commit/4662afa332b283225a1c7f3b952f0ad5ee4db2ac)
-  - <sub>Tags: <code>4.8.0</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xviewer](https://github.com/linuxmint/xviewer): [3.4.21 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.21...HEAD)
 
