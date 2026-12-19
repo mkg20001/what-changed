@@ -21,7 +21,9 @@
 - [ ] [<code>cinnamon-looking-glass: Add window backend column to window list.</code>](https://github.com/linuxmint/cinnamon/commit/d0864b1777143734c9b4559c3227a1a97f429226)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>backgrounds: Don't drop slideshow rotations when connectors are renamed</code>](https://github.com/linuxmint/cinnamon/commit/fea4cc29dd283efbb124e4dd4b5b68c3d3b6fb3b)
+- [ ] [<code>cs_default.py: Don't 'apply' existing values when loading the view</code>](https://github.com/linuxmint/cinnamon/commit/9da20f268f4b72c822e7bbaf2317d065443d0bd6)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
