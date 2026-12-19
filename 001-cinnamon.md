@@ -94,6 +94,7 @@
   - <sub>Tags: <code>6.8.9</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>window: Don't unstick a window when a transient changes workspace</code>](https://github.com/linuxmint/muffin/commit/b97f3732c3fd35646c79e1520b310f0759b93526)
+- [ ] [<code>x11: Restore monitor size check (#932)</code>](https://github.com/linuxmint/muffin/commit/0941abcaf6e44fa7418608fce6cdfa0cdc529528)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.6 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.6...HEAD)
