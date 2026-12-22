@@ -538,3 +538,4 @@
   - <sub>Files: <code>CMakeLists.txt</code></sub>
 - [ ] [<code>ustream-openssl: write until all data is consumed</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/b73250808101955484ac77f542909503a31043cc)
 - [ ] [<code>ustream-ssl: do not send pending data to a peer rejected after connect</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/56be6cb483d6dc241a46a01b477e45af062123dd)
+- [ ] [<code>ustream-openssl: fix build with OpenSSL 4.1</code>](https://git.openwrt.org/project/ustream-ssl.git/commit/52fb242b17e0aa797833bf59a63f496c1ad266bb)
