@@ -108,6 +108,15 @@
 - [ ] [<code>CMakeLists: fix the PkgConfig file for out-of-tree builds</code>](https://git.openwrt.org/project/libubox.git/commit/859f7dc923ed3bc9c4f33f8acbd4487fcf1d0bf7)
   - <sub>Files: <code>CMakeLists.txt</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>jshn.sh: fix invocation of jshn in JSON script</code>](https://git.openwrt.org/project/libubox.git/commit/5d57ce232304606e7de333874c05247757aa5f3a)
+- [ ] [<code>jshn.sh: export all JSON elements to subshell environment</code>](https://git.openwrt.org/project/libubox.git/commit/8a87e1e4b9f2e8ab7e8521ee79f8e2649b92d17a)
+- [ ] [<code>jshn.sh: simplify JSON init and cleanup functions</code>](https://git.openwrt.org/project/libubox.git/commit/e8871df4d781a456500c4f60529fa27b8fbe1f33)
+- [ ] [<code>jshn.sh: add missing unset of JSON variables to cleanup</code>](https://git.openwrt.org/project/libubox.git/commit/da36bda71e49ab9a8c73031c4179112d8f5e8cf8)
+- [ ] [<code>jshn.sh: add purge function to clean entire JSON environment</code>](https://git.openwrt.org/project/libubox.git/commit/444bbfe284bc2eae79ccb4e4465e617705111fbd)
+- [ ] [<code>jshn.sh: prevent JSON_CUR from becoming null</code>](https://git.openwrt.org/project/libubox.git/commit/e179c7fcfbbbb46962d12e12ae8d562db185a42e)
+- [ ] [<code>jshn.sh: remove bashisms from JSON script</code>](https://git.openwrt.org/project/libubox.git/commit/b6dd114badd84a8fe303cbee3fa2d0c6c4aeb3b0)
+- [ ] [<code>jshn: fix usage syntax helper text</code>](https://git.openwrt.org/project/libubox.git/commit/e6f2dcde40fbf746e78f8c36531c0f7ec6a42583)
+- [ ] [<code>jshn: parse all parameter options before execution</code>](https://git.openwrt.org/project/libubox.git/commit/c21ce7944b896140582be55c58739e8febc50341)
 
 #### [netifd](https://git.openwrt.org/project/netifd.git): [69a5afc9713adf31edbf3228a7a372ada7bba449 → HEAD](https://git.openwrt.org/project/netifd.git/compare/69a5afc9713adf31edbf3228a7a372ada7bba449...HEAD)
 
