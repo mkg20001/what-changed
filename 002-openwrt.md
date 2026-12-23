@@ -321,6 +321,9 @@
 - [ ] [<code>proto-ext: add an optional id to host dependencies</code>](https://git.openwrt.org/project/netifd.git/commit/eb9f4c9a6907061096f3341010a16a387857c236)
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>proto-ext: avoid host routes through the protocol interface</code>](https://git.openwrt.org/project/netifd.git/commit/814b3b9b29961f1c2956cb3e15d7249538a72bf9)
+- [ ] [<code>interface: keep the update flags of a queued event</code>](https://git.openwrt.org/project/netifd.git/commit/7c7ad153819041b0a31cee222f85335b06f6ec28)
+- [ ] [<code>device: do not depend on a parent that is not there</code>](https://git.openwrt.org/project/netifd.git/commit/afc7f67c5c428a9b4e79e2f23f55bfd833c57dd2)
+- [ ] [<code>interface-ip: report a route whose gateway changed</code>](https://git.openwrt.org/project/netifd.git/commit/58202c3dcd34f5dab9e9ecc60ef82adcbae29d36)
 
 #### [ubus](https://git.openwrt.org/project/ubus.git): [60e04048a0e2f3e33651c19e62861b41be4c290f → HEAD](https://git.openwrt.org/project/ubus.git/compare/60e04048a0e2f3e33651c19e62861b41be4c290f...HEAD)
 
