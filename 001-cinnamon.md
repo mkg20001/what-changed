@@ -96,12 +96,8 @@
 #### [pix](https://github.com/linuxmint/pix): [3.4.15 → HEAD](https://github.com/linuxmint/pix/compare/3.4.15...HEAD)
 
 
-#### [python313Packages.python-xapp](https://github.com/linuxmint/python3-xapp): [3.0.6 → HEAD](https://github.com/linuxmint/python3-xapp/compare/3.0.6...HEAD)
+#### [python313Packages.python-xapp](https://github.com/linuxmint/python3-xapp): [3.0.7 → HEAD](https://github.com/linuxmint/python3-xapp/compare/3.0.7...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/python3-xapp/commit/58634c79d3e2c5620f80c54c2a9ab848c70056d8)
-- [ ] [<code>3.0.7</code>](https://github.com/linuxmint/python3-xapp/commit/1e2e85a905bfc8a310d4f3b37630f8149bfd9984)
-  - <sub>Tags: <code>3.0.7</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [warpinator](https://github.com/linuxmint/warpinator): [2.0.10 → HEAD](https://github.com/linuxmint/warpinator/compare/2.0.10...HEAD)
 
