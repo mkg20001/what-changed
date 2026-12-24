@@ -18,6 +18,9 @@
 
 #### [cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-desktop/compare/refs/tags/6.8.4...HEAD)
 
+- [ ] [<code>org.cinnamon.desktop.screensaver: Mark unused keys</code>](https://github.com/linuxmint/cinnamon-desktop/commit/b950fefa1b672332ed064c17c8eb044b54bb4c94)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>command</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
@@ -96,7 +99,7 @@
 #### [pix](https://github.com/linuxmint/pix): [3.4.15 → HEAD](https://github.com/linuxmint/pix/compare/3.4.15...HEAD)
 
 
-#### [python313Packages.python-xapp](https://github.com/linuxmint/python3-xapp): [3.0.7 → HEAD](https://github.com/linuxmint/python3-xapp/compare/3.0.7...HEAD)
+#### [python314Packages.python-xapp](https://github.com/linuxmint/python3-xapp): [3.0.7 → HEAD](https://github.com/linuxmint/python3-xapp/compare/3.0.7...HEAD)
 
 
 #### [warpinator](https://github.com/linuxmint/warpinator): [2.0.10 → HEAD](https://github.com/linuxmint/warpinator/compare/2.0.10...HEAD)
