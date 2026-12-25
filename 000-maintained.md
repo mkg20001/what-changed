@@ -3759,6 +3759,7 @@
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Regenerate integrations docs (#25815)</code>](https://github.com/netdata/netdata.git/commit/106fd9a1bbc928c681129da5da8b48c36d7444f2)
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>[ci skip] Update changelog and version for nightly build: v2.13.0-857-nightly.</code>](https://github.com/netdata/netdata.git/commit/0253586e42e95cb2430da6e5f766278987cd938e)
 
 #### [netplan](https://github.com/canonical/netplan): [1.2.2 → HEAD](https://github.com/canonical/netplan/compare/1.2.2...HEAD)
 
@@ -63043,6 +63044,67 @@
 - [ ] [<code>fix: keep npm installs from adding two extra OpenTelemetry copies (#232342)</code>](https://github.com/openclaw/openclaw/commit/6412819ee70e70ec69fe009d1b7bcc42de82183d)
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>fix(ci): keep provider failure reader internal (#232355)</code>](https://github.com/openclaw/openclaw/commit/aa4e3363c525f9259e5405ac5d7004932be90575)
+- [ ] [<code>fix(cli): show when status reports leave entries out (#232351)</code>](https://github.com/openclaw/openclaw/commit/10c2ede549979f4c353aae01a78cfe9b29c890aa)
+- [ ] [<code>fix(ci): wait for Activity before testing people hovercards (#232359)</code>](https://github.com/openclaw/openclaw/commit/eabc1ffc82ae0b872d460fc4d93cac24549e9fee)
+- [ ] [<code>fix(webchat): show a link when a finished video is too large to attach (#232285)</code>](https://github.com/openclaw/openclaw/commit/cb9a0e12c691c0416f0d94c109f701de88e66dab)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(skills): prefer literal skill names before folding separators (#232382)</code>](https://github.com/openclaw/openclaw/commit/674411e8ebec8c161922d37a7cfd0193cb6649f1)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(test): share session and stream setup in Qwen payload tests (#232216)</code>](https://github.com/openclaw/openclaw/commit/ced9f3527dea3a4383bd6700bbb852543b0b3f31)
+- [ ] [<code>fix(cli): keep setup, resume and account hints on the selected profile (#232392)</code>](https://github.com/openclaw/openclaw/commit/a84ccaa956a4f3b77f009703a068abb435afb9f3)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>docs: say that daily and idle resets keep the session id (#232387)</code>](https://github.com/openclaw/openclaw/commit/9a01f7b66af27ed7120ed88d64acd75de1d04131)
+- [ ] [<code>fix(android): pause progress after chat work finishes (#231192)</code>](https://github.com/openclaw/openclaw/commit/9d183658f7bd0f83b028eec9c7d5411eb795535c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(google): share Gemini CLI auth and prompt test setup (#232338)</code>](https://github.com/openclaw/openclaw/commit/5a211ec399e9fe4837c580426bfc084c09043cd7)
+- [ ] [<code>fix(agents): state the conversation list and session preview limits (#232409)</code>](https://github.com/openclaw/openclaw/commit/d01b71567f6727e0fabe11f6f5f4744c0bc1cce6)
+- [ ] [<code>fix(feishu): check that table values fit before writing cells (#232412)</code>](https://github.com/openclaw/openclaw/commit/ac78406a3e237e584caf3eeae7c48c798f942d9d)
+- [ ] [<code>fix: keep other chats replying while helper results are saved in a long chat (#232357)</code>](https://github.com/openclaw/openclaw/commit/785132e2d8f0e3474381f1e75d853b3b5167f872)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: stop commands an automation left running when you delete it (#232131)</code>](https://github.com/openclaw/openclaw/commit/3625a430391be6d2745461b68f304b402b06c335)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(cli): explain when saved settings wait for a Gateway restart (#232416)</code>](https://github.com/openclaw/openclaw/commit/3c96824ff353b962309950a89792621193ef4411)
+- [ ] [<code>improve: reduce PostgreSQL writes when refreshing agent cache entries (#232367)</code>](https://github.com/openclaw/openclaw/commit/3d7c1cb3d2cb4deb0a4b1e92e250671af5ccb5b8)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(vydra): return the hosted link when a finished video is too large to save (#232411)</code>](https://github.com/openclaw/openclaw/commit/c9d3f64a31ac86460956569249c6183ba4d70dfd)
+- [ ] [<code>fix(cli): recognize positional channels after the setup option terminator (#232299)</code>](https://github.com/openclaw/openclaw/commit/f74da6d4057bc113705d4fef7f9792c7550c5ec9)
+- [ ] [<code>fix(secrets): let agent commands reach Gemini Live through the egress proxy (#232394)</code>](https://github.com/openclaw/openclaw/commit/bd85d3f4cc5a2a517c8062c862334df56a384025)
+- [ ] [<code>fix(cli): honor --json for skills install (#232317)</code>](https://github.com/openclaw/openclaw/commit/f5c03e1e8ea82623de1d6f19af20690d588ed0b4)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>refactor(codex): share prompt projection test setup (#232344)</code>](https://github.com/openclaw/openclaw/commit/f369d73b12aefccd4e026de8203bcaf4f3977d8b)
+- [ ] [<code>fix(runway): honor 1080p requests for Veo videos (#232385)</code>](https://github.com/openclaw/openclaw/commit/efecbb5ab5f8517c0750b0a739887549b14f20fe)
+- [ ] [<code>fix(ui): keep held keys from answering a new prompt (#232429)</code>](https://github.com/openclaw/openclaw/commit/8a46fa4605405178855a6d5c506d90bedd8288b8)
+- [ ] [<code>docs(backup): say where agent chats are stored and which backups include them (#232427)</code>](https://github.com/openclaw/openclaw/commit/3ce020b38a1e6107ee96983b68db1228c589ef7b)
+- [ ] [<code>refactor(discord): simplify voice transcript test setup (#232365)</code>](https://github.com/openclaw/openclaw/commit/02848bbfbce8dd09cd36fd32c4a1d0bda27de106)
+- [ ] [<code>fix(ui): keep confirmations and filters in reach on zoomed phones (#232434)</code>](https://github.com/openclaw/openclaw/commit/d3192661735bb3c6eb4182f034f12730b578b467)
+- [ ] [<code>fix(voice-call,gateway): preserve surrogate pairs when truncating strings</code>](https://github.com/openclaw/openclaw/commit/f35d7bc428e8233f15f4ad8818befa5b827accba)
+- [ ] [<code>fix(cron): fold Greek final sigma in automation and run-history search</code>](https://github.com/openclaw/openclaw/commit/cf7e96e69d63037f4d3cd26b3cb787b0ef70161d)
+- [ ] [<code>fix(sessions): publish each cold-storage detachment count as it is acknowledged</code>](https://github.com/openclaw/openclaw/commit/5a1f3a12fb9d17db4238ce317483b1a00f3c0214)
+- [ ] [<code>fix(hooks): honor JSON output when enabling and disabling hooks (#232333)</code>](https://github.com/openclaw/openclaw/commit/81c193be77efb9f039b0b50e1f941540b784e767)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>improve: reduce database writes for lease renewals and meeting transcripts (#232379)</code>](https://github.com/openclaw/openclaw/commit/f5bf255f332f6599427e888c1d7e701a61a90455)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(ui): show device and wiki dates and usage numbers in the selected language (#232437)</code>](https://github.com/openclaw/openclaw/commit/fb267980e3d8d49e41a8629ffe02ff97af8177c9)
+- [ ] [<code>refactor(cli): share foreground update setup across activation tests (#232364)</code>](https://github.com/openclaw/openclaw/commit/ea3d8d482042a6cc5896aabe20e5b5af53c16f06)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: honor the Gemini API key selected for a chat (#232441)</code>](https://github.com/openclaw/openclaw/commit/5108d87ef4c0477d594417a7b3c14d77c9c721ed)
+- [ ] [<code>fix: restore cold Android builds and require release approvals (#232312)</code>](https://github.com/openclaw/openclaw/commit/4106cf1d115d6b2089e82f5a322d7191f84a0bd4)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>exec</code></sub>
+- [ ] [<code>fix(sqlite): prevent stale WAL writes during Gateway shutdown (#232177)</code>](https://github.com/openclaw/openclaw/commit/0eb67308d770e90e9f5a8d50a88e88f06f7306c6)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(video): return hosted links for oversized Alibaba and Qwen videos (#232454)</code>](https://github.com/openclaw/openclaw/commit/775d0498cd1ef94ae4b134b0e0ad10dcf25edc9c)
+- [ ] [<code>docs: explain remote Gateway selection and ACP turn limits (#232464)</code>](https://github.com/openclaw/openclaw/commit/ab7a5f8c3bd2a60495407508781b4fdd7bae002c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix(cli): honor --json for mcp unset (#232403)</code>](https://github.com/openclaw/openclaw/commit/84636e04e8fc65c569ecbd3e2c1e0b20d418c7a5)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: no "No answer was returned" after the file has arrived (#232120)</code>](https://github.com/openclaw/openclaw/commit/ff9b892401d7795f0e39b930c8d29178b19f51da)
+- [ ] [<code>fix(cli): require a message for cron add --light-context (#232315)</code>](https://github.com/openclaw/openclaw/commit/d4458659d206ac8cede88be8de5e35195b294660)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>feat: trace Gateway requests down to PostgreSQL statements</code>](https://github.com/openclaw/openclaw/commit/b9d70a0fa4264658f66b25f117cbfdb0691e93fd)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>feat: let admins upgrade OpenClaw ID through Tailscale or Cloudflare Access (#232295)</code>](https://github.com/openclaw/openclaw/commit/87c872f2a2c50f51ea5a94beece21bbb993addc8)
+- [ ] [<code>refactor(cli): share offline audio and video test fixtures (#232397)</code>](https://github.com/openclaw/openclaw/commit/26c49471c55a24cc59e398035f93a46a83657846)
+  - <sub>Keywords: <code>command</code></sub>
 
 #### [pick-colour-picker](https://github.com/stuartlangridge/ColourPicker): [e3e4c2bcec5d7285425582b92bb564c74be2cf77 → HEAD](https://github.com/stuartlangridge/ColourPicker/compare/e3e4c2bcec5d7285425582b92bb564c74be2cf77...HEAD)
 
