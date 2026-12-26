@@ -3838,6 +3838,7 @@
   - <sub>Keywords: <code>exec</code></sub>
 - [ ] [<code>fix(database): preserve gaps after missing percentage readings (#25858)</code>](https://github.com/netdata/netdata.git/commit/db37f5bdf3ed293614feb2050cca71509636ffa9)
 - [ ] [<code>Regenerate integrations docs (#25863)</code>](https://github.com/netdata/netdata.git/commit/d8b3ebdaf884b9f9b3ef25de6cac2eba84eb896d)
+- [ ] [<code>[ci skip] Update changelog and version for nightly build: v2.13.0-907-nightly.</code>](https://github.com/netdata/netdata.git/commit/0f98fe307ce9635bb8fea51861b38c7a2131605a)
 
 #### [netplan](https://github.com/canonical/netplan): [1.2.2 → HEAD](https://github.com/canonical/netplan/compare/1.2.2...HEAD)
 
@@ -63524,6 +63525,58 @@
 - [ ] [<code>fix(test): wait for tooltips to close before dismissing the drawer (#233079)</code>](https://github.com/openclaw/openclaw/commit/929cbdface3f909b5ff88f8dc12d81a322dbd452)
 - [ ] [<code>test(agents): drain host database writers before catalog reader probes (#232935)</code>](https://github.com/openclaw/openclaw/commit/c7d53999b115fdd607daa4f11c62dbac3e2b3d8a)
 - [ ] [<code>test(ui): await wizard controls before checking Gateway owner input (#232936)</code>](https://github.com/openclaw/openclaw/commit/4ae7a171056fc75622fe0a25e108e22b21c88310)
+- [ ] [<code>test(gateway): start Codex settlement proof after provider receipt (#233082)</code>](https://github.com/openclaw/openclaw/commit/d781e6d17f49db287c307e572aa567f0392cddbb)
+- [ ] [<code>fix: keep a private CA when a node or Gateway service is reinstalled (#233053)</code>](https://github.com/openclaw/openclaw/commit/b932edb3d45a3a7c95b39714a64173e0bd042402)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
+- [ ] [<code>fix: keep the scheduled dependency check green for the Codex audio store type (#233086)</code>](https://github.com/openclaw/openclaw/commit/db6999f458d6a2b62fde0be82307b0fc62cd3d04)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>fix(backup): retry scratch reclaimed before admission (#233083)</code>](https://github.com/openclaw/openclaw/commit/3c5de080cccdfd61a37f249cfc1494b8e17cd655)
+- [ ] [<code>fix: keep automations started during a chat turn from failing on their first MCP call (#211967)</code>](https://github.com/openclaw/openclaw/commit/5b873363aa6e00bb6ed9b425c9a25db0f1dc9038)
+- [ ] [<code>fix: stop reporting a scheduled run as stuck while its sub-agent works (#231624)</code>](https://github.com/openclaw/openclaw/commit/2f6f7667076f6116d68831d74e331e557849f535)
+- [ ] [<code>fix(test): stop chat history tests from failing later sidebar tests (#233097)</code>](https://github.com/openclaw/openclaw/commit/58d7039d3d39800d13f892aeb9367969ba319d45)
+- [ ] [<code>fix: show agents together with their chats when the sidebar opens (#233094)</code>](https://github.com/openclaw/openclaw/commit/000bcb6ddecef908e25acf930bcfa42309201a4d)
+- [ ] [<code>fix(sqlite): reopen a database whose descriptor retires during admission (#233102)</code>](https://github.com/openclaw/openclaw/commit/7bb1dfa3590c751186a1555e5534d07e35ec0b4d)
+- [ ] [<code>fix: keep memory search answering while an added folder is indexed (#233033)</code>](https://github.com/openclaw/openclaw/commit/5c61ff9fe5cdd92dd91e0224201e5692f8956163)
+- [ ] [<code>fix(ci): distinguish sidebar capture from handoff (#233112)</code>](https://github.com/openclaw/openclaw/commit/78c40e3675cd1f0f5546d441e3c0f769249df132)
+- [ ] [<code>fix: keep waiting background results when a reset fails, and say when access was lost (#233105)</code>](https://github.com/openclaw/openclaw/commit/6d317a3074340f6091e42810010e251d055be8c2)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix: open the Android message menu where you hold a long answer (#233087)</code>](https://github.com/openclaw/openclaw/commit/83713cc3ecc652761f06fb9c6f1bfecebd32bca7)
+- [ ] [<code>fix(backup): keep backups from failing when cleanup runs at the same time (#233074)</code>](https://github.com/openclaw/openclaw/commit/7fc51d68d26b0dc1357faa8d99949e693ed1d574)
+- [ ] [<code>fix: save Knowledge activity once per search instead of once per result</code>](https://github.com/openclaw/openclaw/commit/ab6135fc3e059f91e03491ee144008df52692cf1)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(sessions): keep other chats responsive while deleting a long chat (#232781)</code>](https://github.com/openclaw/openclaw/commit/f9cef3592e2895c40fb424f7dbad741107014e04)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: avoid recounting long chats after a prompt edit and a new reply</code>](https://github.com/openclaw/openclaw/commit/e93c81633af1c3a2dbdd9a4934f81afc0a76fa83)
+- [ ] [<code>fix: let backups restored through /var/tmp on macOS start again (#233121)</code>](https://github.com/openclaw/openclaw/commit/ca6f8568160a6f87733d436a1ed202e38a5351ff)
+- [ ] [<code>fix(android): open one menu when you hold a word in a code block (#233084)</code>](https://github.com/openclaw/openclaw/commit/eda2fd74d8b757e886799a5e18d23af00c8509d0)
+- [ ] [<code>fix(skills): keep the --as name when reinstalling a renamed skill (#233129)</code>](https://github.com/openclaw/openclaw/commit/824717131565c8fa1e9fcd053ccd2b6517dd2325)
+- [ ] [<code>perf(sessions): use identity index in readVisibleTranscriptStats (#233138)</code>](https://github.com/openclaw/openclaw/commit/fbce5160cc81dbabfad3ac2cd959c737ee062a21)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>test(gateway): wait for the held turn before reading its chat history (#233143)</code>](https://github.com/openclaw/openclaw/commit/682f52710a5ebe680ce37f0f0479887f2dcfa2b5)
+- [ ] [<code>fix: say when an npx copy is missing its platform helper instead of failing setup (#230217)</code>](https://github.com/openclaw/openclaw/commit/603dc07e78c836d6e05e7031f66d22cc66003a9a)
+  - <sub>Keywords: <code>command</code> <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>fix: open the Android app faster when no browser sign-in is saved (#233137)</code>](https://github.com/openclaw/openclaw/commit/8e67edf212e01a64cfaf6537be9a72a6d81ddfc1)
+- [ ] [<code>fix(sessions): keep Code Mode replay incremental after large saves (#233120)</code>](https://github.com/openclaw/openclaw/commit/ae7980a8b46bd4276494d4b546234d2d4457b0c3)
+- [ ] [<code>fix(ci): await sidebar roster initialization (#233161)</code>](https://github.com/openclaw/openclaw/commit/39f4f1ff44e05c30ca286cbac46e36bde6715267)
+- [ ] [<code>fix: stop plugin reloads from freezing the Gateway twice (#233132)</code>](https://github.com/openclaw/openclaw/commit/f8c5c0a9654b722d257ad93484740cf5418ceea8)
+- [ ] [<code>fix(test): load the roster store before sidebar roster tests start waiting (#233158)</code>](https://github.com/openclaw/openclaw/commit/a12bb8e867bc5ce61db1a8908a87478336672b4d)
+- [ ] [<code>perf(sessions): read saved tool rankings faster in very long chats (#233130)</code>](https://github.com/openclaw/openclaw/commit/bc5d5f49874564eb2791e95c2aee7bda381f6334)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>fix(agents): keep costly Code Mode replays when many chats use the store (#233136)</code>](https://github.com/openclaw/openclaw/commit/a87da41a830d1db44665abc8aa35039513e911e1)
+- [ ] [<code>fix: show what a goal is waiting for</code>](https://github.com/openclaw/openclaw/commit/8717e64d0811619279610abd51e507a5d8b4121a)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>fix(subagents): persist terminal events queued during Gateway suspension (#197335)</code>](https://github.com/openclaw/openclaw/commit/1614b84ab13e700119b09c414dcba2cb0e8fba34)
+- [ ] [<code>fix(telegram): answer messages sent right after stopping (#232974)</code>](https://github.com/openclaw/openclaw/commit/a9bc2d8356745fffc20c1db97425e49401146865)
+- [ ] [<code>refactor(sqlite): remove unused maintenance-pages reclamation plan (#233167)</code>](https://github.com/openclaw/openclaw/commit/e1c3ad69bfdcd1b31f0bfb9003a8e4ac1bb81901)
+- [ ] [<code>fix: finish OpenClaw ID setup without a manual refresh (#233055)</code>](https://github.com/openclaw/openclaw/commit/6baecc15f4d74081bb29cc727c287600bb76627e)
+- [ ] [<code>fix: deliver background results after an automatic reset (#233140)</code>](https://github.com/openclaw/openclaw/commit/6e124e40639a972603aaa089c942f70fb4361df5)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>improve: recommend Kimi K3.2 Flash after Pro (#233172)</code>](https://github.com/openclaw/openclaw/commit/46cf85384276bd1cc8db0a9ea2c622b375aefc6b)
+- [ ] [<code>perf(sqlite): skip close-time WAL truncate in cold worker-commit (#233169)</code>](https://github.com/openclaw/openclaw/commit/0f4f9b4627e5da8ee9dca977b604ed17aa487390)
+- [ ] [<code>fix: speak the result in a voice call when the work finishes late (#232806)</code>](https://github.com/openclaw/openclaw/commit/da5bbfea88d58d29dd048e53b94d7b54e36d58ef)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>fix: keep failed scheduled commands from posting NO_REPLY (#203603)</code>](https://github.com/openclaw/openclaw/commit/c4868102ba71bd22d82260ad01c182c629264b9a)
+  - <sub>Keywords: <code>command</code></sub>
 
 #### [pick-colour-picker](https://github.com/stuartlangridge/ColourPicker): [e3e4c2bcec5d7285425582b92bb564c74be2cf77 → HEAD](https://github.com/stuartlangridge/ColourPicker/compare/e3e4c2bcec5d7285425582b92bb564c74be2cf77...HEAD)
 
